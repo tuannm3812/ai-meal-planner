@@ -168,6 +168,11 @@ the hand-offs by watching the log; its header says how to run it.
   Proposal and brand directions: https://claude.ai/artifact/G6u3yyorQwSTfVoXBoWjnu and
   https://claude.ai/artifact/TVCREvoW1BcsCFTa9ScWSS. The showcase keeps Kitchen green for now.
 
+- 2026-12-19: a balance that misses after rounding is solved again in whole 5 g steps
+  (DEC-46), and the default body temperature is the training median for the workout's
+  length, not 37 °C (DEC-47). The workout check meets the targets for 144 of 144, the
+  pinned USDA wider check 148 of 152 (`docs/7_meal_quality.md` §8).
+
 ## Open risks
 
 - `.streamlit/secrets.toml` is now gitignored (PR #7). Local

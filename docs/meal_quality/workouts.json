@@ -4,7 +4,8 @@
     "calorie_model_sha256": "33a154b3d5807af1e2dd53ee69dc250e3f9a4429bfed90260e27671eac168c95",
     "meal_corpus_sha256": "cebde36f88214e2bb08e21243f64c99046e13c131ea038931209dc2d4423b33c",
     "meal_count": 76,
-    "retriever": "tfidf_vector_retriever_v0.1"
+    "retriever": "tfidf_vector_retriever_v0.1",
+    "nutrition_source": "local_tables"
   },
   "summary": {
     "plans": 144,
@@ -14,27 +15,28 @@
     "scaled_plans": 144,
     "within_tolerance": 144,
     "within_calorie_target": 144,
-    "meets_targets": 143,
-    "median_deviation": 0.0058,
-    "p90_deviation": 0.0249,
-    "max_deviation": 0.0521,
+    "meets_targets": 144,
+    "median_deviation": 0.0054,
+    "p90_deviation": 0.0256,
+    "max_deviation": 0.0454,
     "rescaled": 0,
-    "scale_clamped": 35,
+    "scale_clamped": 36,
     "target_share_of_budget": {
-      "min": 0.188,
+      "min": 0.186,
       "max": 0.292
     },
     "macros_in_range": {
       "protein": 144,
-      "carbs": 143,
+      "carbs": 144,
       "fat": 144
     },
-    "all_macros_in_range": 143,
+    "all_macros_in_range": 144,
     "with_estimated_ingredients": 144,
+    "with_usda_ingredients": 0,
     "weak_matches": 0,
     "daily_budget_kcal": {
       "min": 1200.0,
-      "max": 4521.1
+      "max": 4566.9
     }
   },
   "plans": [
@@ -64,6 +66,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -92,6 +95,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -120,6 +124,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -148,6 +153,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -176,6 +182,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -204,6 +211,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -232,6 +240,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -260,6 +269,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -288,6 +298,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -316,6 +327,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -344,6 +356,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -372,6 +385,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -400,6 +414,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -428,6 +443,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -456,6 +472,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -484,6 +501,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -512,6 +530,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -540,6 +559,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -568,6 +588,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -596,6 +617,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -624,6 +646,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -652,6 +675,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -680,6 +704,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -708,27 +733,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / older sedentary woman, losing / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
-      "verified_kcal": 376.4,
-      "calorie_deviation": 0.004232804232804293,
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
+      "verified_kcal": 369.9,
+      "calorie_deviation": 0.010962566844919848,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
       "scale_factor": 0.65,
       "scale_clamped": true,
-      "protein_g": 25.8,
+      "protein_g": 25.7,
       "macro_percent": {
-        "protein": 27.899432278994325,
-        "carbs": 47.039740470397405,
-        "fat": 25.060827250608273
+        "protein": 28.24951909865348,
+        "carbs": 46.27644957405881,
+        "fat": 25.47403132728772
       },
       "macros_in_range": {
         "protein": true,
@@ -736,21 +762,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / older sedentary woman, losing / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
       "verified_kcal": 374.6,
-      "calorie_deviation": 0.008994708994708934,
+      "calorie_deviation": 0.001604278074866371,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.89,
+      "scale_factor": 0.88,
       "scale_clamped": false,
       "protein_g": 29.2,
       "macro_percent": {
@@ -764,55 +791,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / older sedentary woman, losing / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
-      "verified_kcal": 385.8,
-      "calorie_deviation": 0.020634920634920666,
-      "within_tolerance": true,
-      "within_calorie_target": true,
-      "meets_targets": false,
-      "rescaled": false,
-      "scale_factor": 0.65,
-      "scale_clamped": false,
-      "protein_g": 28.8,
-      "macro_percent": {
-        "protein": 29.530889515508846,
-        "carbs": 42.55319148936171,
-        "fat": 27.915918995129456
-      },
-      "macros_in_range": {
-        "protein": true,
-        "carbs": false,
-        "fat": true
-      },
-      "estimated_ingredients": 3,
-      "retrieval_score": 0.612
-    },
-    {
-      "scenario": "salmon dinner / older sedentary woman, losing / 60 min run at 140 bpm",
-      "plan_status": "matched",
-      "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
-      "verified_kcal": 384.9,
-      "calorie_deviation": 0.018253968253968193,
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
+      "verified_kcal": 374.2,
+      "calorie_deviation": 0.0005347593582887397,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
       "scale_factor": 0.65,
       "scale_clamped": true,
-      "protein_g": 17.5,
+      "protein_g": 23.1,
       "macro_percent": {
-        "protein": 18.56763925729443,
-        "carbs": 47.53315649867374,
-        "fat": 33.89920424403183
+        "protein": 24.290220820189276,
+        "carbs": 47.31861198738171,
+        "fat": 28.391167192429023
       },
       "macros_in_range": {
         "protein": true,
@@ -820,16 +820,46 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
+      "retrieval_score": 0.612
+    },
+    {
+      "scenario": "salmon dinner / older sedentary woman, losing / 60 min run at 140 bpm",
+      "plan_status": "matched",
+      "meal_name": "Salmon Noodle Bowl",
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
+      "verified_kcal": 374.5,
+      "calorie_deviation": 0.001336898395721925,
+      "within_tolerance": true,
+      "within_calorie_target": true,
+      "meets_targets": true,
+      "rescaled": false,
+      "scale_factor": 0.65,
+      "scale_clamped": true,
+      "protein_g": 16.4,
+      "macro_percent": {
+        "protein": 17.90881790881791,
+        "carbs": 48.92164892164893,
+        "fat": 33.169533169533175
+      },
+      "macros_in_range": {
+        "protein": true,
+        "carbs": true,
+        "fat": true
+      },
+      "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / older sedentary woman, losing / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
       "verified_kcal": 375.9,
-      "calorie_deviation": 0.005555555555555616,
+      "calorie_deviation": 0.005080213903743255,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -848,21 +878,22 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / older sedentary woman, losing / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 1348.7,
-      "target_meal_kcal": 378,
+      "daily_budget_kcal": 1336.9,
+      "target_meal_kcal": 374,
       "verified_kcal": 358.3,
-      "calorie_deviation": 0.05211640211640209,
+      "calorie_deviation": 0.04197860962566842,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.68,
+      "scale_factor": 0.67,
       "scale_clamped": false,
       "protein_g": 14.7,
       "macro_percent": {
@@ -876,27 +907,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
-      "verified_kcal": 450.2,
-      "calorie_deviation": 0.0049107142857142605,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
+      "verified_kcal": 441.9,
+      "calorie_deviation": 0.002483069977426688,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
       "scale_factor": 0.65,
       "scale_clamped": true,
-      "protein_g": 34.2,
+      "protein_g": 32.7,
       "macro_percent": {
-        "protein": 31.027443864821958,
-        "carbs": 45.90610115672488,
-        "fat": 23.066454978453162
+        "protein": 30.200877395520667,
+        "carbs": 46.73285615331332,
+        "fat": 23.066266451166012
       },
       "macros_in_range": {
         "protein": true,
@@ -904,27 +936,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
-      "verified_kcal": 454.1,
-      "calorie_deviation": 0.013616071428571479,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
+      "verified_kcal": 441.1,
+      "calorie_deviation": 0.004288939051918685,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.05,
+      "scale_factor": 1.04,
       "scale_clamped": false,
-      "protein_g": 34.9,
+      "protein_g": 34.4,
       "macro_percent": {
-        "protein": 30.6948109058927,
-        "carbs": 46.350043975373794,
-        "fat": 22.955145118733512
+        "protein": 31.117141564902756,
+        "carbs": 45.68068747173224,
+        "fat": 23.202170963364992
       },
       "macros_in_range": {
         "protein": true,
@@ -932,27 +965,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
-      "verified_kcal": 451.3,
-      "calorie_deviation": 0.007366071428571454,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
+      "verified_kcal": 445.5,
+      "calorie_deviation": 0.0056433408577878106,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
       "scale_factor": 0.77,
       "scale_clamped": false,
-      "protein_g": 33.4,
+      "protein_g": 32.2,
       "macro_percent": {
-        "protein": 29.259745948313626,
-        "carbs": 45.90451160753395,
-        "fat": 24.835742444152434
+        "protein": 28.50818946436477,
+        "carbs": 46.392208942009745,
+        "fat": 25.0996015936255
       },
       "macros_in_range": {
         "protein": true,
@@ -960,21 +994,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
       "verified_kcal": 436.0,
-      "calorie_deviation": 0.026785714285714284,
+      "calorie_deviation": 0.01580135440180587,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.7,
+      "scale_factor": 0.69,
       "scale_clamped": false,
       "protein_g": 20.9,
       "macro_percent": {
@@ -988,21 +1023,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
       "verified_kcal": 449.4,
-      "calorie_deviation": 0.0031249999999999494,
+      "calorie_deviation": 0.014446952595936743,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.76,
+      "scale_factor": 0.75,
       "scale_clamped": false,
       "protein_g": 24.4,
       "macro_percent": {
@@ -1016,21 +1052,22 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / older sedentary woman, losing / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 1601.2,
-      "target_meal_kcal": 448,
+      "daily_budget_kcal": 1583.4,
+      "target_meal_kcal": 443,
       "verified_kcal": 458.7,
-      "calorie_deviation": 0.023883928571428546,
+      "calorie_deviation": 0.03544018058690742,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.81,
+      "scale_factor": 0.8,
       "scale_clamped": false,
       "protein_g": 17.4,
       "macro_percent": {
@@ -1044,27 +1081,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
-      "verified_kcal": 808.8,
-      "calorie_deviation": 0.00024721878862799196,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
+      "verified_kcal": 815.3,
+      "calorie_deviation": 0.005731707317073226,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.11,
+      "scale_factor": 1.13,
       "scale_clamped": false,
-      "protein_g": 59.8,
+      "protein_g": 59.9,
       "macro_percent": {
-        "protein": 30.221099178774484,
-        "carbs": 45.786481364497796,
-        "fat": 23.992419456727735
+        "protein": 30.043887147335422,
+        "carbs": 46.14420062695925,
+        "fat": 23.811912225705328
       },
       "macros_in_range": {
         "protein": true,
@@ -1072,16 +1110,17 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
       "verified_kcal": 811.4,
-      "calorie_deviation": 0.0029666254635352008,
+      "calorie_deviation": 0.010487804878048809,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -1100,27 +1139,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
-      "verified_kcal": 808.1,
-      "calorie_deviation": 0.0011124845488256826,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
+      "verified_kcal": 825.5,
+      "calorie_deviation": 0.006707317073170732,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.4,
+      "scale_factor": 1.42,
       "scale_clamped": false,
-      "protein_g": 55.9,
+      "protein_g": 56.6,
       "macro_percent": {
-        "protein": 27.24835486229588,
-        "carbs": 45.77138679015354,
-        "fat": 26.98025834755057
+        "protein": 27.007038053202912,
+        "carbs": 46.475008946677804,
+        "fat": 26.51795300011929
       },
       "macros_in_range": {
         "protein": true,
@@ -1128,21 +1168,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
       "verified_kcal": 798.4,
-      "calorie_deviation": 0.013102595797280622,
+      "calorie_deviation": 0.026341463414634173,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.26,
+      "scale_factor": 1.28,
       "scale_clamped": false,
       "protein_g": 42.1,
       "macro_percent": {
@@ -1156,27 +1197,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
-      "verified_kcal": 808.9,
-      "calorie_deviation": 0.00012360939431399598,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
+      "verified_kcal": 825.2,
+      "calorie_deviation": 0.006341463414634201,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.37,
+      "scale_factor": 1.39,
       "scale_clamped": false,
-      "protein_g": 47.5,
+      "protein_g": 49.0,
       "macro_percent": {
-        "protein": 23.111543607833596,
-        "carbs": 46.12577545310789,
-        "fat": 30.76268093905851
+        "protein": 23.3862307600525,
+        "carbs": 46.00882949528696,
+        "fat": 30.60493974466054
       },
       "macros_in_range": {
         "protein": true,
@@ -1184,27 +1226,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / average man, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2889.4,
-      "target_meal_kcal": 809,
-      "verified_kcal": 815.7,
-      "calorie_deviation": 0.008281829419035902,
+      "daily_budget_kcal": 2926.9,
+      "target_meal_kcal": 820,
+      "verified_kcal": 816.9,
+      "calorie_deviation": 0.0037804878048780764,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.46,
+      "scale_factor": 1.48,
       "scale_clamped": false,
-      "protein_g": 31.8,
+      "protein_g": 32.0,
       "macro_percent": {
-        "protein": 15.110477548111191,
-        "carbs": 59.016393442622956,
-        "fat": 25.87312900926586
+        "protein": 15.176665876215319,
+        "carbs": 58.99928859378706,
+        "fat": 25.82404552999763
       },
       "macros_in_range": {
         "protein": true,
@@ -1212,6 +1255,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -1240,6 +1284,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -1268,6 +1313,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -1296,6 +1342,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -1324,6 +1371,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -1352,6 +1400,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -1380,27 +1429,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
-      "verified_kcal": 617.7,
-      "calorie_deviation": 0.0021001615508884565,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
+      "verified_kcal": 629.1,
+      "calorie_deviation": 0.00495207667731633,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.85,
+      "scale_factor": 0.86,
       "scale_clamped": false,
-      "protein_g": 40.4,
+      "protein_g": 42.1,
       "macro_percent": {
-        "protein": 26.66226695264808,
-        "carbs": 46.46098003629764,
-        "fat": 26.87675301105428
+        "protein": 27.271255060728745,
+        "carbs": 46.05668016194331,
+        "fat": 26.672064777327936
       },
       "macros_in_range": {
         "protein": true,
@@ -1408,27 +1458,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
-      "verified_kcal": 616.5,
-      "calorie_deviation": 0.004038772213247173,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
+      "verified_kcal": 630.4,
+      "calorie_deviation": 0.007028753993610188,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.46,
+      "scale_factor": 1.47,
       "scale_clamped": false,
-      "protein_g": 48.0,
+      "protein_g": 48.6,
       "macro_percent": {
-        "protein": 31.133452245824547,
-        "carbs": 45.66239662720934,
-        "fat": 23.204151126966106
+        "protein": 30.83267248215702,
+        "carbs": 46.18556701030928,
+        "fat": 22.981760507533703
       },
       "macros_in_range": {
         "protein": true,
@@ -1436,27 +1487,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
-      "verified_kcal": 612.3,
-      "calorie_deviation": 0.010823909531502496,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
+      "verified_kcal": 618.1,
+      "calorie_deviation": 0.012619808306709229,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.07,
+      "scale_factor": 1.08,
       "scale_clamped": false,
-      "protein_g": 42.5,
+      "protein_g": 43.7,
       "macro_percent": {
-        "protein": 27.344378317516487,
-        "carbs": 45.87421585973942,
-        "fat": 26.781405822744087
+        "protein": 27.901037509976057,
+        "carbs": 45.52274541101357,
+        "fat": 26.576217079010377
       },
       "macros_in_range": {
         "protein": true,
@@ -1464,27 +1516,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
-      "verified_kcal": 630.6,
-      "calorie_deviation": 0.01873990306946692,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
+      "verified_kcal": 632.4,
+      "calorie_deviation": 0.010223642172523926,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.96,
+      "scale_factor": 0.97,
       "scale_clamped": false,
-      "protein_g": 32.1,
+      "protein_g": 32.2,
       "macro_percent": {
-        "protein": 20.823872851119038,
-        "carbs": 46.18877716509893,
-        "fat": 32.98734998378203
+        "protein": 20.821209182023928,
+        "carbs": 46.298092466860645,
+        "fat": 32.88069835111542
       },
       "macros_in_range": {
         "protein": true,
@@ -1492,27 +1545,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
-      "verified_kcal": 624.4,
-      "calorie_deviation": 0.008723747980613856,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
+      "verified_kcal": 626.1,
+      "calorie_deviation": 0.00015974440894572323,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.05,
+      "scale_factor": 1.06,
       "scale_clamped": false,
-      "protein_g": 39.1,
+      "protein_g": 39.2,
       "macro_percent": {
-        "protein": 24.668769716088327,
-        "carbs": 45.80441640378548,
-        "fat": 29.526813880126184
+        "protein": 24.654088050314467,
+        "carbs": 45.911949685534594,
+        "fat": 29.433962264150942
       },
       "macros_in_range": {
         "protein": true,
@@ -1520,21 +1574,22 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / average man, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2211.1,
-      "target_meal_kcal": 619,
+      "daily_budget_kcal": 2235.1,
+      "target_meal_kcal": 626,
       "verified_kcal": 611.1,
-      "calorie_deviation": 0.012762520193861029,
+      "calorie_deviation": 0.023801916932907313,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.12,
+      "scale_factor": 1.13,
       "scale_clamped": false,
       "protein_g": 24.3,
       "macro_percent": {
@@ -1548,13 +1603,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 662.0,
       "calorie_deviation": 0.006006006006006006,
@@ -1576,13 +1632,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 660.7,
       "calorie_deviation": 0.00795795795795789,
@@ -1604,13 +1661,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 671.9,
       "calorie_deviation": 0.008858858858858825,
@@ -1632,13 +1690,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 673.2,
       "calorie_deviation": 0.010810810810810879,
@@ -1660,13 +1719,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 666.0,
       "calorie_deviation": 0.0,
@@ -1688,13 +1748,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / average man, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2378.3,
+      "daily_budget_kcal": 2378.4,
       "target_meal_kcal": 666,
       "verified_kcal": 650.8,
       "calorie_deviation": 0.022822822822822893,
@@ -1716,13 +1777,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 732.8,
       "calorie_deviation": 0.0029931972789116264,
@@ -1744,13 +1806,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 736.9,
       "calorie_deviation": 0.0025850340136054114,
@@ -1772,13 +1835,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 731.5,
       "calorie_deviation": 0.004761904761904762,
@@ -1800,13 +1864,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 724.3,
       "calorie_deviation": 0.014557823129251763,
@@ -1828,13 +1893,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 737.7,
       "calorie_deviation": 0.003673469387755164,
@@ -1856,13 +1922,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / average man, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2624.7,
+      "daily_budget_kcal": 2624.8,
       "target_meal_kcal": 735,
       "verified_kcal": 751.4,
       "calorie_deviation": 0.022312925170067995,
@@ -1884,13 +1951,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 800.5,
       "calorie_deviation": 0.0018703241895261845,
@@ -1912,13 +1980,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 798.4,
       "calorie_deviation": 0.004488778054862871,
@@ -1940,13 +2009,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 802.3,
       "calorie_deviation": 0.0003740648379051802,
@@ -1968,13 +2038,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 788.0,
       "calorie_deviation": 0.017456359102244388,
@@ -1996,13 +2067,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 802.8,
       "calorie_deviation": 0.0009975062344139084,
@@ -2024,13 +2096,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / average man, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2863.0,
+      "daily_budget_kcal": 2863.2,
       "target_meal_kcal": 802,
       "verified_kcal": 807.5,
       "calorie_deviation": 0.00685785536159601,
@@ -2052,27 +2125,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
-      "verified_kcal": 693.6,
-      "calorie_deviation": 0.0037626628075253586,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
+      "verified_kcal": 708.3,
+      "calorie_deviation": 0.00753911806543379,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.95,
+      "scale_factor": 0.97,
       "scale_clamped": false,
-      "protein_g": 48.2,
+      "protein_g": 50.0,
       "macro_percent": {
-        "protein": 28.394698085419734,
-        "carbs": 45.89101620029456,
-        "fat": 25.714285714285715
+        "protein": 28.83506343713956,
+        "carbs": 45.732410611303344,
+        "fat": 25.432525951557093
       },
       "macros_in_range": {
         "protein": true,
@@ -2080,16 +2154,17 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
       "verified_kcal": 695.9,
-      "calorie_deviation": 0.007091172214182311,
+      "calorie_deviation": 0.010099573257468027,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -2108,27 +2183,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
-      "verified_kcal": 700.9,
-      "calorie_deviation": 0.014327062228654092,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
+      "verified_kcal": 690.9,
+      "calorie_deviation": 0.01721194879089619,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.19,
+      "scale_factor": 1.22,
       "scale_clamped": false,
-      "protein_g": 52.2,
+      "protein_g": 52.9,
       "macro_percent": {
-        "protein": 29.429175475687103,
-        "carbs": 46.34249471458774,
-        "fat": 24.22832980972516
+        "protein": 30.23289041291613,
+        "carbs": 45.206458065437914,
+        "fat": 24.56065152164595
       },
       "macros_in_range": {
         "protein": true,
@@ -2136,21 +2212,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
       "verified_kcal": 683.6,
-      "calorie_deviation": 0.010709117221418202,
+      "calorie_deviation": 0.02759601706970125,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.07,
+      "scale_factor": 1.09,
       "scale_clamped": false,
       "protein_g": 35.7,
       "macro_percent": {
@@ -2164,27 +2241,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
-      "verified_kcal": 689.4,
-      "calorie_deviation": 0.0023154848046310025,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
+      "verified_kcal": 704.1,
+      "calorie_deviation": 0.0015647226173542287,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.17,
+      "scale_factor": 1.19,
       "scale_clamped": false,
-      "protein_g": 44.3,
+      "protein_g": 45.7,
       "macro_percent": {
-        "protein": 25.292606337425063,
-        "carbs": 46.18898087353697,
-        "fat": 28.518412789037967
+        "protein": 25.566433566433567,
+        "carbs": 45.98601398601399,
+        "fat": 28.447552447552447
       },
       "macros_in_range": {
         "protein": true,
@@ -2192,27 +2270,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / active woman, maintaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2469.2,
-      "target_meal_kcal": 691,
-      "verified_kcal": 667.3,
-      "calorie_deviation": 0.034298118668596306,
+      "daily_budget_kcal": 2509.7,
+      "target_meal_kcal": 703,
+      "verified_kcal": 719.7,
+      "calorie_deviation": 0.023755334281650137,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.25,
+      "scale_factor": 1.27,
       "scale_clamped": false,
-      "protein_g": 27.1,
+      "protein_g": 27.5,
       "macro_percent": {
-        "protein": 15.735230076934243,
-        "carbs": 61.140949339526784,
-        "fat": 23.123820583538972
+        "protein": 14.824797843665769,
+        "carbs": 57.52021563342318,
+        "fat": 27.654986522911052
       },
       "macros_in_range": {
         "protein": true,
@@ -2220,6 +2299,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -2248,6 +2328,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -2276,6 +2357,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -2304,6 +2386,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -2332,6 +2415,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -2360,6 +2444,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -2388,27 +2473,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
-      "verified_kcal": 478.5,
-      "calorie_deviation": 0.0031446540880503146,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
+      "verified_kcal": 485.0,
+      "calorie_deviation": 0.002066115702479339,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.66,
+      "scale_factor": 0.67,
       "scale_clamped": false,
-      "protein_g": 36.7,
+      "protein_g": 36.8,
       "macro_percent": {
-        "protein": 31.401069518716582,
-        "carbs": 45.68983957219251,
-        "fat": 22.90909090909091
+        "protein": 31.02866779089376,
+        "carbs": 46.20573355817876,
+        "fat": 22.765598650927487
       },
       "macros_in_range": {
         "protein": true,
@@ -2416,27 +2502,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
-      "verified_kcal": 476.2,
-      "calorie_deviation": 0.0016771488469601915,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
+      "verified_kcal": 484.4,
+      "calorie_deviation": 0.0008264462809916886,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.12,
+      "scale_factor": 1.14,
       "scale_clamped": false,
-      "protein_g": 36.6,
+      "protein_g": 37.7,
       "macro_percent": {
-        "protein": 30.691823899371066,
-        "carbs": 46.289308176100626,
-        "fat": 23.018867924528298
+        "protein": 31.124871001031995,
+        "carbs": 45.65531475748194,
+        "fat": 23.21981424148607
       },
       "macros_in_range": {
         "protein": true,
@@ -2444,21 +2531,22 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
       "verified_kcal": 481.9,
-      "calorie_deviation": 0.01027253668763098,
+      "calorie_deviation": 0.004338842975206658,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.82,
+      "scale_factor": 0.84,
       "scale_clamped": false,
       "protein_g": 36.8,
       "macro_percent": {
@@ -2472,21 +2560,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
       "verified_kcal": 476.8,
-      "calorie_deviation": 0.0004192872117400181,
+      "calorie_deviation": 0.014876033057851215,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.74,
+      "scale_factor": 0.75,
       "scale_clamped": false,
       "protein_g": 23.4,
       "macro_percent": {
@@ -2500,27 +2589,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
-      "verified_kcal": 474.5,
-      "calorie_deviation": 0.005241090146750524,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
+      "verified_kcal": 489.2,
+      "calorie_deviation": 0.010743801652892538,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.81,
+      "scale_factor": 0.82,
       "scale_clamped": false,
-      "protein_g": 26.3,
+      "protein_g": 27.8,
       "macro_percent": {
-        "protein": 21.767018415063106,
-        "carbs": 46.016966687357744,
-        "fat": 32.21601489757914
+        "protein": 22.36524537409493,
+        "carbs": 45.776347546259046,
+        "fat": 31.858407079646014
       },
       "macros_in_range": {
         "protein": true,
@@ -2528,27 +2618,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / active woman, maintaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 1702.6,
-      "target_meal_kcal": 477,
-      "verified_kcal": 490.4,
-      "calorie_deviation": 0.028092243186582763,
+      "daily_budget_kcal": 1729.3,
+      "target_meal_kcal": 484,
+      "verified_kcal": 498.6,
+      "calorie_deviation": 0.030165289256198394,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.86,
+      "scale_factor": 0.87,
       "scale_clamped": false,
-      "protein_g": 18.6,
+      "protein_g": 19.1,
       "macro_percent": {
-        "protein": 14.709371293001187,
-        "carbs": 57.88849347568208,
-        "fat": 27.402135231316723
+        "protein": 14.855142912696873,
+        "carbs": 58.020610538596145,
+        "fat": 27.12424654870698
       },
       "macros_in_range": {
         "protein": true,
@@ -2556,16 +2647,17 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
       "verified_kcal": 517.7,
-      "calorie_deviation": 0.010133843212237008,
+      "calorie_deviation": 0.004423076923076835,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -2584,27 +2676,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
-      "verified_kcal": 521.3,
-      "calorie_deviation": 0.0032504780114723623,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
+      "verified_kcal": 520.5,
+      "calorie_deviation": 0.0009615384615384616,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.23,
+      "scale_factor": 1.22,
       "scale_clamped": false,
-      "protein_g": 40.1,
+      "protein_g": 40.0,
       "macro_percent": {
-        "protein": 30.77513430544897,
-        "carbs": 46.43131235610131,
-        "fat": 22.793553338449733
+        "protein": 30.76923076923077,
+        "carbs": 46.38461538461539,
+        "fat": 22.846153846153847
       },
       "macros_in_range": {
         "protein": true,
@@ -2612,16 +2705,17 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
       "verified_kcal": 512.5,
-      "calorie_deviation": 0.020076481835564052,
+      "calorie_deviation": 0.014423076923076924,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -2640,16 +2734,17 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
       "verified_kcal": 517.6,
-      "calorie_deviation": 0.010325047801147184,
+      "calorie_deviation": 0.004615384615384572,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -2668,27 +2763,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
-      "verified_kcal": 529.1,
-      "calorie_deviation": 0.011663479923518207,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
+      "verified_kcal": 514.5,
+      "calorie_deviation": 0.010576923076923078,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.89,
+      "scale_factor": 0.88,
       "scale_clamped": false,
-      "protein_g": 31.0,
+      "protein_g": 29.5,
       "macro_percent": {
-        "protein": 23.095548519277333,
-        "carbs": 45.89308996088657,
-        "fat": 31.011361519836097
+        "protein": 22.601034284619804,
+        "carbs": 46.1980463512737,
+        "fat": 31.200919364106493
       },
       "macros_in_range": {
         "protein": true,
@@ -2696,27 +2792,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / active woman, maintaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 1867.0,
-      "target_meal_kcal": 523,
-      "verified_kcal": 530.1,
-      "calorie_deviation": 0.013575525812619546,
+      "daily_budget_kcal": 1855.6,
+      "target_meal_kcal": 520,
+      "verified_kcal": 523.1,
+      "calorie_deviation": 0.005961538461538505,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
       "scale_factor": 0.94,
       "scale_clamped": false,
-      "protein_g": 20.5,
+      "protein_g": 20.4,
       "macro_percent": {
-        "protein": 15.023818248442652,
-        "carbs": 58.922682301209235,
-        "fat": 26.053499450348113
+        "protein": 15.116709892552795,
+        "carbs": 58.54020007410151,
+        "fat": 26.343090033345682
       },
       "macros_in_range": {
         "protein": true,
@@ -2724,27 +2821,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
-      "verified_kcal": 594.9,
-      "calorie_deviation": 0.003204047217537904,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
+      "verified_kcal": 591.7,
+      "calorie_deviation": 0.008006814310051185,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.82,
+      "scale_factor": 0.81,
       "scale_clamped": false,
-      "protein_g": 39.0,
+      "protein_g": 38.8,
       "macro_percent": {
-        "protein": 26.71232876712329,
-        "carbs": 46.164383561643845,
-        "fat": 27.123287671232877
+        "protein": 26.740179186767744,
+        "carbs": 45.968297725706414,
+        "fat": 27.291523087525846
       },
       "macros_in_range": {
         "protein": true,
@@ -2752,27 +2850,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
-      "verified_kcal": 594.3,
-      "calorie_deviation": 0.0021922428330521998,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
+      "verified_kcal": 586.8,
+      "calorie_deviation": 0.0003407155025554437,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.39,
+      "scale_factor": 1.38,
       "scale_clamped": false,
-      "protein_g": 46.3,
+      "protein_g": 45.2,
       "macro_percent": {
-        "protein": 31.105139402082635,
-        "carbs": 45.61639234128318,
-        "fat": 23.278468256634195
+        "protein": 30.779707184201563,
+        "carbs": 46.23765747361253,
+        "fat": 22.9826353421859
       },
       "macros_in_range": {
         "protein": true,
@@ -2780,27 +2879,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
-      "verified_kcal": 587.4,
-      "calorie_deviation": 0.009443507588532922,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
+      "verified_kcal": 578.0,
+      "calorie_deviation": 0.015332197614991482,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.02,
+      "scale_factor": 1.01,
       "scale_clamped": false,
-      "protein_g": 40.3,
+      "protein_g": 44.8,
       "macro_percent": {
-        "protein": 27.092436974789912,
-        "carbs": 45.378151260504204,
-        "fat": 27.52941176470588
+        "protein": 30.601092896174862,
+        "carbs": 48.49726775956284,
+        "fat": 20.901639344262293
       },
       "macros_in_range": {
         "protein": true,
@@ -2808,21 +2908,22 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
       "verified_kcal": 602.0,
-      "calorie_deviation": 0.01517706576728499,
+      "calorie_deviation": 0.02555366269165247,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.92,
+      "scale_factor": 0.91,
       "scale_clamped": false,
       "protein_g": 30.8,
       "macro_percent": {
@@ -2836,27 +2937,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
-      "verified_kcal": 592.4,
-      "calorie_deviation": 0.0010118043844857044,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
+      "verified_kcal": 586.2,
+      "calorie_deviation": 0.0013628620102213876,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.01,
+      "scale_factor": 1.0,
       "scale_clamped": false,
-      "protein_g": 36.0,
+      "protein_g": 35.9,
       "macro_percent": {
-        "protein": 23.920265780730897,
-        "carbs": 46.179401993355484,
-        "fat": 29.900332225913623
+        "protein": 24.114189756507137,
+        "carbs": 45.81024349286314,
+        "fat": 30.075566750629722
       },
       "macros_in_range": {
         "protein": true,
@@ -2864,27 +2966,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / active woman, maintaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2118.1,
-      "target_meal_kcal": 593,
-      "verified_kcal": 586.5,
-      "calorie_deviation": 0.010961214165261383,
+      "daily_budget_kcal": 2094.6,
+      "target_meal_kcal": 587,
+      "verified_kcal": 579.5,
+      "calorie_deviation": 0.012776831345826235,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.07,
+      "scale_factor": 1.06,
       "scale_clamped": false,
-      "protein_g": 23.2,
+      "protein_g": 23.0,
       "macro_percent": {
-        "protein": 15.328708292038323,
-        "carbs": 59.99339279814998,
-        "fat": 24.677898909811695
+        "protein": 15.415549597855229,
+        "carbs": 59.852546916890084,
+        "fat": 24.731903485254694
       },
       "macros_in_range": {
         "protein": true,
@@ -2892,27 +2995,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 662.0,
-      "calorie_deviation": 0.0015128593040847202,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 647.2,
+      "calorie_deviation": 0.005837173579108993,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 0.91,
+      "scale_factor": 0.9,
       "scale_clamped": false,
-      "protein_g": 45.6,
+      "protein_g": 43.9,
       "macro_percent": {
-        "protein": 28.15683853041062,
-        "carbs": 46.00185242358753,
-        "fat": 25.841309046001854
+        "protein": 27.714646464646464,
+        "carbs": 46.14898989898989,
+        "fat": 26.136363636363637
       },
       "macros_in_range": {
         "protein": true,
@@ -2920,27 +3024,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 660.7,
-      "calorie_deviation": 0.00045385779122534723,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 652.3,
+      "calorie_deviation": 0.0019969278033793465,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.55,
+      "scale_factor": 1.53,
       "scale_clamped": false,
-      "protein_g": 51.4,
+      "protein_g": 50.3,
       "macro_percent": {
-        "protein": 31.104387291981844,
-        "carbs": 45.74886535552193,
-        "fat": 23.146747352496217
+        "protein": 30.80692083907518,
+        "carbs": 46.17975807686419,
+        "fat": 23.01332108406063
       },
       "macros_in_range": {
         "protein": true,
@@ -2948,27 +3053,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 671.9,
-      "calorie_deviation": 0.016490166414523416,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 648.7,
+      "calorie_deviation": 0.003533026113671205,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.14,
+      "scale_factor": 1.13,
       "scale_clamped": false,
-      "protein_g": 48.9,
+      "protein_g": 47.0,
       "macro_percent": {
-        "protein": 28.781636256621542,
-        "carbs": 46.32136550912301,
-        "fat": 24.896998234255445
+        "protein": 28.6105615583625,
+        "carbs": 45.77689849338,
+        "fat": 25.612539948257496
       },
       "macros_in_range": {
         "protein": true,
@@ -2976,27 +3082,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 671.4,
-      "calorie_deviation": 0.015733736762481056,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 642.8,
+      "calorie_deviation": 0.012596006144393311,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.03,
+      "scale_factor": 1.01,
       "scale_clamped": false,
-      "protein_g": 34.5,
+      "protein_g": 33.2,
       "macro_percent": {
-        "protein": 21.05263157894737,
-        "carbs": 46.13272311212814,
-        "fat": 32.81464530892448
+        "protein": 21.14649681528663,
+        "carbs": 45.60509554140127,
+        "fat": 33.2484076433121
       },
       "macros_in_range": {
         "protein": true,
@@ -3004,27 +3111,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 664.2,
-      "calorie_deviation": 0.004841149773071173,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 649.5,
+      "calorie_deviation": 0.002304147465437788,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.12,
+      "scale_factor": 1.11,
       "scale_clamped": false,
-      "protein_g": 42.3,
+      "protein_g": 40.9,
       "macro_percent": {
-        "protein": 25.100133511348464,
-        "carbs": 45.92790387182911,
-        "fat": 28.971962616822427
+        "protein": 24.83302975106254,
+        "carbs": 46.20522161505768,
+        "fat": 28.961748633879782
       },
       "macros_in_range": {
         "protein": true,
@@ -3032,27 +3140,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / active woman, maintaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2361.8,
-      "target_meal_kcal": 661,
-      "verified_kcal": 650.8,
-      "calorie_deviation": 0.015431164901664214,
+      "daily_budget_kcal": 2326.5,
+      "target_meal_kcal": 651,
+      "verified_kcal": 635.6,
+      "calorie_deviation": 0.023655913978494588,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.19,
+      "scale_factor": 1.17,
       "scale_clamped": false,
-      "protein_g": 26.2,
+      "protein_g": 25.7,
       "macro_percent": {
-        "protein": 15.618479880774963,
-        "carbs": 61.04321907600596,
-        "fat": 23.338301043219076
+        "protein": 15.65879664889566,
+        "carbs": 60.624523990860624,
+        "fat": 23.71667936024372
       },
       "macros_in_range": {
         "protein": true,
@@ -3060,13 +3169,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 849.6,
       "calorie_deviation": 0.0004705882352940909,
@@ -3088,13 +3198,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 811.4,
       "calorie_deviation": 0.04541176470588238,
@@ -3116,13 +3227,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 844.5,
       "calorie_deviation": 0.006470588235294118,
@@ -3144,13 +3256,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 828.8,
       "calorie_deviation": 0.02494117647058829,
@@ -3172,13 +3285,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3200,13 +3314,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / large athlete, gaining / workout not given",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 4521.1,
+      "daily_budget_kcal": 4566.9,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3228,6 +3343,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
@@ -3256,6 +3372,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
@@ -3284,6 +3401,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
@@ -3312,6 +3430,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
@@ -3340,6 +3459,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
@@ -3368,6 +3488,7 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
@@ -3396,27 +3517,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
-      "verified_kcal": 823.6,
-      "calorie_deviation": 0.0007290400972053739,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
+      "verified_kcal": 830.1,
+      "calorie_deviation": 0.001083032490974702,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.13,
+      "scale_factor": 1.14,
       "scale_clamped": false,
-      "protein_g": 61.5,
+      "protein_g": 61.7,
       "macro_percent": {
-        "protein": 30.532456249224275,
-        "carbs": 45.67456869802656,
-        "fat": 23.79297505274916
+        "protein": 30.390346016500427,
+        "carbs": 46.00418667651766,
+        "fat": 23.605467306981893
       },
       "macros_in_range": {
         "protein": true,
@@ -3424,16 +3546,17 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
       "verified_kcal": 811.4,
-      "calorie_deviation": 0.014094775212636723,
+      "calorie_deviation": 0.023586040914560798,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
@@ -3452,21 +3575,22 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
       "verified_kcal": 831.3,
-      "calorie_deviation": 0.010085054678007235,
+      "calorie_deviation": 0.00036101083032485503,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.42,
+      "scale_factor": 1.44,
       "scale_clamped": false,
       "protein_g": 57.8,
       "macro_percent": {
@@ -3480,27 +3604,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
-      "verified_kcal": 798.4,
-      "calorie_deviation": 0.029890643985419227,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
+      "verified_kcal": 828.8,
+      "calorie_deviation": 0.0026474127557160596,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.28,
+      "scale_factor": 1.29,
       "scale_clamped": false,
-      "protein_g": 42.1,
+      "protein_g": 43.5,
       "macro_percent": {
-        "protein": 21.598050532255996,
-        "carbs": 45.9663973323073,
-        "fat": 32.43555213543671
+        "protein": 21.502718734552644,
+        "carbs": 46.46564508156204,
+        "fat": 32.03163618388532
       },
       "macros_in_range": {
         "protein": true,
@@ -3508,27 +3633,28 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
-      "verified_kcal": 825.2,
-      "calorie_deviation": 0.002673147023086325,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
+      "verified_kcal": 827.9,
+      "calorie_deviation": 0.0037304452466907613,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.4,
+      "scale_factor": 1.41,
       "scale_clamped": false,
-      "protein_g": 49.0,
+      "protein_g": 49.1,
       "macro_percent": {
-        "protein": 23.3862307600525,
-        "carbs": 46.00882949528696,
-        "fat": 30.60493974466054
+        "protein": 23.355928172196457,
+        "carbs": 46.141039362587705,
+        "fat": 30.503032465215842
       },
       "macros_in_range": {
         "protein": true,
@@ -3536,27 +3662,28 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / large athlete, gaining / 20 min walk at 95 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 2939.8,
-      "target_meal_kcal": 823,
-      "verified_kcal": 824.0,
-      "calorie_deviation": 0.001215066828675577,
+      "daily_budget_kcal": 2967.5,
+      "target_meal_kcal": 831,
+      "verified_kcal": 832.2,
+      "calorie_deviation": 0.0014440433212996938,
       "within_tolerance": true,
       "within_calorie_target": true,
       "meets_targets": true,
       "rescaled": false,
-      "scale_factor": 1.48,
+      "scale_factor": 1.5,
       "scale_clamped": false,
-      "protein_g": 32.2,
+      "protein_g": 32.7,
       "macro_percent": {
-        "protein": 15.149376617266526,
-        "carbs": 59.233121618442716,
-        "fat": 25.617501764290754
+        "protein": 15.232327937580065,
+        "carbs": 59.29894025853034,
+        "fat": 25.4687318038896
       },
       "macros_in_range": {
         "protein": true,
@@ -3564,13 +3691,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 849.6,
       "calorie_deviation": 0.0004705882352940909,
@@ -3592,13 +3720,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 811.4,
       "calorie_deviation": 0.04541176470588238,
@@ -3620,13 +3749,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 844.5,
       "calorie_deviation": 0.006470588235294118,
@@ -3648,13 +3778,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 828.8,
       "calorie_deviation": 0.02494117647058829,
@@ -3676,13 +3807,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3704,13 +3836,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / large athlete, gaining / 30 min jog at 120 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 3102.7,
+      "daily_budget_kcal": 3117.2,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3732,13 +3865,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 849.6,
       "calorie_deviation": 0.0004705882352940909,
@@ -3760,13 +3894,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 811.4,
       "calorie_deviation": 0.04541176470588238,
@@ -3788,13 +3923,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 844.5,
       "calorie_deviation": 0.006470588235294118,
@@ -3816,13 +3952,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 828.8,
       "calorie_deviation": 0.02494117647058829,
@@ -3844,13 +3981,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3872,13 +4010,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / large athlete, gaining / 60 min run at 140 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 3333.3,
+      "daily_budget_kcal": 3361.7,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -3900,13 +4039,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     },
     {
       "scenario": "chicken fried rice / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chicken Fried Rice",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 849.6,
       "calorie_deviation": 0.0004705882352940909,
@@ -3928,13 +4068,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.999
     },
     {
       "scenario": "high-protein burger / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "High-Protein Turkey Burger Bowl",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 811.4,
       "calorie_deviation": 0.04541176470588238,
@@ -3956,13 +4097,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.656
     },
     {
       "scenario": "creamy pasta / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Tuna Pasta Salad",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 844.5,
       "calorie_deviation": 0.006470588235294118,
@@ -3984,13 +4126,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.612
     },
     {
       "scenario": "salmon dinner / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Salmon Noodle Bowl",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 828.8,
       "calorie_deviation": 0.02494117647058829,
@@ -4012,13 +4155,14 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.566
     },
     {
       "scenario": "steak and rice / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Lean Steak Rice Plate",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -4040,13 +4184,14 @@
         "fat": true
       },
       "estimated_ingredients": 4,
+      "usda_ingredients": 0,
       "retrieval_score": 0.864
     },
     {
       "scenario": "spicy curry / large athlete, gaining / 90 min ride at 135 bpm",
       "plan_status": "matched",
       "meal_name": "Chickpea Curry Bowl",
-      "daily_budget_kcal": 3560.2,
+      "daily_budget_kcal": 3602.8,
       "target_meal_kcal": 850,
       "verified_kcal": 848.7,
       "calorie_deviation": 0.0015294117647058289,
@@ -4068,6 +4213,7 @@
         "fat": true
       },
       "estimated_ingredients": 3,
+      "usda_ingredients": 0,
       "retrieval_score": 0.435
     }
   ],
@@ -4076,9 +4222,9 @@
       "profile": "older sedentary woman, losing",
       "workout": "workout not given",
       "activity_multiplier": 1.2,
-      "expenditure_kcal": 1385.6,
+      "expenditure_kcal": 1433.0,
       "budget_kcal": 1200.0,
-      "workout_kcal": 141.8,
+      "workout_kcal": 189.2,
       "activity_exercise_kcal": 0.0,
       "stacked_budget_kcal": 1200.0,
       "replaces_activity_exercise": false,
@@ -4104,9 +4250,9 @@
       "profile": "older sedentary woman, losing",
       "workout": "20 min walk at 95 bpm",
       "activity_multiplier": 1.2,
-      "expenditure_kcal": 1325.3,
+      "expenditure_kcal": 1358.3,
       "budget_kcal": 1200.0,
-      "workout_kcal": 81.5,
+      "workout_kcal": 114.5,
       "activity_exercise_kcal": 0.0,
       "stacked_budget_kcal": 1200.0,
       "replaces_activity_exercise": true,
@@ -4118,9 +4264,9 @@
       "profile": "older sedentary woman, losing",
       "workout": "30 min jog at 120 bpm",
       "activity_multiplier": 1.2,
-      "expenditure_kcal": 1489.3,
+      "expenditure_kcal": 1483.5,
       "budget_kcal": 1200.0,
-      "workout_kcal": 245.5,
+      "workout_kcal": 239.7,
       "activity_exercise_kcal": 0.0,
       "stacked_budget_kcal": 1200.0,
       "replaces_activity_exercise": true,
@@ -4132,28 +4278,28 @@
       "profile": "older sedentary woman, losing",
       "workout": "60 min run at 140 bpm",
       "activity_multiplier": 1.2,
-      "expenditure_kcal": 1748.7,
-      "budget_kcal": 1348.7,
-      "workout_kcal": 504.9,
+      "expenditure_kcal": 1736.9,
+      "budget_kcal": 1336.9,
+      "workout_kcal": 493.1,
       "activity_exercise_kcal": 0.0,
-      "stacked_budget_kcal": 1348.7,
+      "stacked_budget_kcal": 1336.9,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
         "Heart rates above 128 bpm are estimated as 128 bpm, so a harder workout may be undercounted."
       ],
       "plans": 6,
-      "meets_targets": 5
+      "meets_targets": 6
     },
     {
       "profile": "older sedentary woman, losing",
       "workout": "90 min ride at 135 bpm",
       "activity_multiplier": 1.2,
-      "expenditure_kcal": 2001.2,
-      "budget_kcal": 1601.2,
-      "workout_kcal": 757.4,
+      "expenditure_kcal": 1983.4,
+      "budget_kcal": 1583.4,
+      "workout_kcal": 739.6,
       "activity_exercise_kcal": 0.0,
-      "stacked_budget_kcal": 1601.2,
+      "stacked_budget_kcal": 1583.4,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4166,11 +4312,11 @@
       "profile": "average man, maintaining",
       "workout": "workout not given",
       "activity_multiplier": 1.55,
-      "expenditure_kcal": 2889.4,
-      "budget_kcal": 2889.4,
-      "workout_kcal": 114.9,
+      "expenditure_kcal": 2926.9,
+      "budget_kcal": 2926.9,
+      "workout_kcal": 152.4,
       "activity_exercise_kcal": 626.5,
-      "stacked_budget_kcal": 2889.4,
+      "stacked_budget_kcal": 2926.9,
       "replaces_activity_exercise": false,
       "warnings": [],
       "plans": 6,
@@ -4194,11 +4340,11 @@
       "profile": "average man, maintaining",
       "workout": "20 min walk at 95 bpm",
       "activity_multiplier": 1.55,
-      "expenditure_kcal": 2211.1,
-      "budget_kcal": 2211.1,
-      "workout_kcal": 63.1,
+      "expenditure_kcal": 2235.1,
+      "budget_kcal": 2235.1,
+      "workout_kcal": 87.1,
       "activity_exercise_kcal": 626.5,
-      "stacked_budget_kcal": 2837.6,
+      "stacked_budget_kcal": 2861.6,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4208,11 +4354,11 @@
       "profile": "average man, maintaining",
       "workout": "30 min jog at 120 bpm",
       "activity_multiplier": 1.55,
-      "expenditure_kcal": 2378.3,
-      "budget_kcal": 2378.3,
-      "workout_kcal": 230.3,
+      "expenditure_kcal": 2378.4,
+      "budget_kcal": 2378.4,
+      "workout_kcal": 230.4,
       "activity_exercise_kcal": 626.5,
-      "stacked_budget_kcal": 3004.8,
+      "stacked_budget_kcal": 3004.9,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4222,11 +4368,11 @@
       "profile": "average man, maintaining",
       "workout": "60 min run at 140 bpm",
       "activity_multiplier": 1.55,
-      "expenditure_kcal": 2624.7,
-      "budget_kcal": 2624.7,
-      "workout_kcal": 476.7,
+      "expenditure_kcal": 2624.8,
+      "budget_kcal": 2624.8,
+      "workout_kcal": 476.8,
       "activity_exercise_kcal": 626.5,
-      "stacked_budget_kcal": 3251.2,
+      "stacked_budget_kcal": 3251.3,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4239,11 +4385,11 @@
       "profile": "average man, maintaining",
       "workout": "90 min ride at 135 bpm",
       "activity_multiplier": 1.55,
-      "expenditure_kcal": 2863.0,
-      "budget_kcal": 2863.0,
-      "workout_kcal": 715.0,
+      "expenditure_kcal": 2863.2,
+      "budget_kcal": 2863.2,
+      "workout_kcal": 715.2,
       "activity_exercise_kcal": 626.5,
-      "stacked_budget_kcal": 3489.5,
+      "stacked_budget_kcal": 3489.7,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4256,11 +4402,11 @@
       "profile": "active woman, maintaining",
       "workout": "workout not given",
       "activity_multiplier": 1.725,
-      "expenditure_kcal": 2469.2,
-      "budget_kcal": 2469.2,
-      "workout_kcal": 125.0,
+      "expenditure_kcal": 2509.7,
+      "budget_kcal": 2509.7,
+      "workout_kcal": 165.4,
       "activity_exercise_kcal": 713.5,
-      "stacked_budget_kcal": 2469.3,
+      "stacked_budget_kcal": 2509.7,
       "replaces_activity_exercise": false,
       "warnings": [],
       "plans": 6,
@@ -4284,11 +4430,11 @@
       "profile": "active woman, maintaining",
       "workout": "20 min walk at 95 bpm",
       "activity_multiplier": 1.725,
-      "expenditure_kcal": 1702.6,
-      "budget_kcal": 1702.6,
-      "workout_kcal": 71.8,
+      "expenditure_kcal": 1729.3,
+      "budget_kcal": 1729.3,
+      "workout_kcal": 98.5,
       "activity_exercise_kcal": 713.5,
-      "stacked_budget_kcal": 2416.1,
+      "stacked_budget_kcal": 2442.8,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4298,11 +4444,11 @@
       "profile": "active woman, maintaining",
       "workout": "30 min jog at 120 bpm",
       "activity_multiplier": 1.725,
-      "expenditure_kcal": 1867.0,
-      "budget_kcal": 1867.0,
-      "workout_kcal": 236.2,
+      "expenditure_kcal": 1855.6,
+      "budget_kcal": 1855.6,
+      "workout_kcal": 224.8,
       "activity_exercise_kcal": 713.5,
-      "stacked_budget_kcal": 2580.5,
+      "stacked_budget_kcal": 2569.1,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4312,11 +4458,11 @@
       "profile": "active woman, maintaining",
       "workout": "60 min run at 140 bpm",
       "activity_multiplier": 1.725,
-      "expenditure_kcal": 2118.1,
-      "budget_kcal": 2118.1,
-      "workout_kcal": 487.3,
+      "expenditure_kcal": 2094.6,
+      "budget_kcal": 2094.6,
+      "workout_kcal": 463.8,
       "activity_exercise_kcal": 713.5,
-      "stacked_budget_kcal": 2831.6,
+      "stacked_budget_kcal": 2808.1,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4329,11 +4475,11 @@
       "profile": "active woman, maintaining",
       "workout": "90 min ride at 135 bpm",
       "activity_multiplier": 1.725,
-      "expenditure_kcal": 2361.8,
-      "budget_kcal": 2361.8,
-      "workout_kcal": 731.0,
+      "expenditure_kcal": 2326.5,
+      "budget_kcal": 2326.5,
+      "workout_kcal": 695.7,
       "activity_exercise_kcal": 713.5,
-      "stacked_budget_kcal": 3075.3,
+      "stacked_budget_kcal": 3040.0,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4346,11 +4492,11 @@
       "profile": "large athlete, gaining",
       "workout": "workout not given",
       "activity_multiplier": 1.9,
-      "expenditure_kcal": 4271.1,
-      "budget_kcal": 4521.1,
-      "workout_kcal": 107.7,
+      "expenditure_kcal": 4316.9,
+      "budget_kcal": 4566.9,
+      "workout_kcal": 153.6,
       "activity_exercise_kcal": 1533.9,
-      "stacked_budget_kcal": 4521.1,
+      "stacked_budget_kcal": 4567.0,
       "replaces_activity_exercise": false,
       "warnings": [],
       "plans": 6,
@@ -4374,11 +4520,11 @@
       "profile": "large athlete, gaining",
       "workout": "20 min walk at 95 bpm",
       "activity_multiplier": 1.9,
-      "expenditure_kcal": 2689.8,
-      "budget_kcal": 2939.8,
-      "workout_kcal": 60.3,
+      "expenditure_kcal": 2717.5,
+      "budget_kcal": 2967.5,
+      "workout_kcal": 88.0,
       "activity_exercise_kcal": 1533.9,
-      "stacked_budget_kcal": 4473.7,
+      "stacked_budget_kcal": 4501.4,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4388,11 +4534,11 @@
       "profile": "large athlete, gaining",
       "workout": "30 min jog at 120 bpm",
       "activity_multiplier": 1.9,
-      "expenditure_kcal": 2852.7,
-      "budget_kcal": 3102.7,
-      "workout_kcal": 223.2,
+      "expenditure_kcal": 2867.2,
+      "budget_kcal": 3117.2,
+      "workout_kcal": 237.7,
       "activity_exercise_kcal": 1533.9,
-      "stacked_budget_kcal": 4636.6,
+      "stacked_budget_kcal": 4651.1,
       "replaces_activity_exercise": true,
       "warnings": [],
       "plans": 6,
@@ -4402,11 +4548,11 @@
       "profile": "large athlete, gaining",
       "workout": "60 min run at 140 bpm",
       "activity_multiplier": 1.9,
-      "expenditure_kcal": 3083.3,
-      "budget_kcal": 3333.3,
-      "workout_kcal": 453.8,
+      "expenditure_kcal": 3111.7,
+      "budget_kcal": 3361.7,
+      "workout_kcal": 482.2,
       "activity_exercise_kcal": 1533.9,
-      "stacked_budget_kcal": 4867.2,
+      "stacked_budget_kcal": 4895.6,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",
@@ -4419,11 +4565,11 @@
       "profile": "large athlete, gaining",
       "workout": "90 min ride at 135 bpm",
       "activity_multiplier": 1.9,
-      "expenditure_kcal": 3310.2,
-      "budget_kcal": 3560.2,
-      "workout_kcal": 680.7,
+      "expenditure_kcal": 3352.8,
+      "budget_kcal": 3602.8,
+      "workout_kcal": 723.3,
       "activity_exercise_kcal": 1533.9,
-      "stacked_budget_kcal": 5094.1,
+      "stacked_budget_kcal": 5136.7,
       "replaces_activity_exercise": true,
       "warnings": [
         "Workouts over 30 minutes are estimated at the 30-minute rate per minute, beyond the model's training range.",

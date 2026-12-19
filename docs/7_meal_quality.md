@@ -190,7 +190,7 @@ Report: [`meal_quality/workouts.md`](meal_quality/workouts.md); rows:
 
 Findings:
 
-1. **143 of 144 plans meet the targets.** Daily budgets run from 1,200 to
+1. **143 of 144 plans meet the targets** (144 of 144 since DEC-46, §8). Daily budgets run from 1,200 to
    5,094 kcal. The miss is Tuna Pasta Salad at a 378 kcal target (the
    sedentary woman's 60-minute run day): carbs reach 43%, and the balancer
    reverts because the pasta is already at its 0.5x floor. Targets between
@@ -210,7 +210,7 @@ Findings:
    left out still adds the 30-minute default (108 to 142 kcal) to the activity
    level, so 3 of 24 days still count both. The report's "Added on top"
    column keeps the old budgets. 143 of 144 still meet the targets.
-4. **The 37 °C body-temperature default is below the training range** (37.1 to
+4. **The 37 °C body-temperature default is below the training range** (fixed, DEC-47, §8) (37.1 to
    41.5 °C). A 20-minute walk at 95 bpm adds 63 kcal, less than the 115 kcal
    default it replaces, and short workouts at 37 °C score oddly high. The
    clients never ask for body temperature, so every request uses the default.
@@ -324,3 +324,38 @@ averages that score better.
 One baseline attempt had 2 timeouts in 25 detail lookups at the 6 s timeout,
 and one plan fell back to an estimate; the saved run is a clean rerun. A
 timeout falls back to local values as before, so a live request still works.
+
+## 8. Whole 5 g steps and a body temperature from the data, 2026-12-19
+
+Two fixes from §5, then every check rerun on the owner's Mac.
+
+- **Tuna Pasta Salad between 356 and 386 kcal (DEC-46).** The recipe already sits
+  below AMDR's carbohydrate floor (43.7%), and at these targets the solver's answer
+  needs about 7 g of oil. Rounded to 5 g it ships 5 g or 10 g, and both miss; both
+  margins reverted. When both rounded answers miss, the same programme is now solved
+  in whole 5 g steps (`balance_steps`, scipy's `milp`), so nothing is rounded after
+  solving and the solver can trim the tuna instead of the oil. A plan that met the
+  targets before never reaches this step, so its portions do not change.
+- **Body temperature (DEC-47).** The default was a fixed 37 °C, below every training
+  row of more than a few minutes. In the training data (`train.csv`, 750,000 rows)
+  temperature follows duration closely (r = 0.90), so the default is now the median
+  for the workout's length: 37.7 °C at 1 minute, 40.5 °C at 20, 40.9 °C at 30 and
+  beyond. A stated temperature is used as given. The workout left out (30 minutes at
+  100 bpm) now adds 152 kcal for the average man, not 115, and his 20-minute walk 87,
+  not 63. Long workouts barely move (the 60-minute run 477 kcal either way).
+
+| | Before (main) | After |
+|---|---:|---:|
+| Benchmark meeting the targets, offline | 72 of 72 | 72 of 72 |
+| Wider check meeting the targets, offline | 152 of 152 | 152 of 152 |
+| Workout check meeting the targets | 143 of 144 | 144 of 144 |
+| Benchmark meeting the targets, pinned USDA | 72 of 72 | 72 of 72 |
+| Wider check meeting the targets, pinned USDA | 144 of 152 | 148 of 152 |
+| Guardrails as expected | 5 of 5 | 5 of 5 |
+
+The four USDA wider misses left are the avocado recipes (Salmon Quinoa Plate,
+Low-Sodium Salmon Salad, Beef Taco Salad for two profiles), fat 46 to 50%, which the
+owner chose to keep (§7). Chickpea Hummus Wrap, Sweet Potato Chicken Plate, Shrimp
+Couscous Bowl and Ginger Cod Rice Bowl now meet the targets. The first USDA benchmark
+run had lookup timeouts and 16 plans with an estimate; the saved run is a clean
+rerun with none.
