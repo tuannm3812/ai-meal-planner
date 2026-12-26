@@ -719,7 +719,7 @@ Exact face text:
 - 8 Oct
 - Refactor on main
 - 11 Oct
-- API keys, deploy workflow, tracing
+- API keys, deploy workflow, / tracing
 - 18 Oct
 - 72 of 72 plans on target
 - 21 Oct
@@ -727,9 +727,9 @@ Exact face text:
 - 7 Nov
 - 68 of 68, gluten fix
 - 22 Nov
-- 76 recipes, Cloud Run, workout check
+- 76 recipes, Cloud Run, / workout check
 - 23 Nov
-- USDA foods pinned, accounts live
+- USDA foods pinned, / accounts live
 - NOW
 - Use ratings in ranking
 - Review the 28% meal target

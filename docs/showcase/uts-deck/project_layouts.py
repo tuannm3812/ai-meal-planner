@@ -766,18 +766,19 @@ def mp_limits(L, p, slide):
 def mp_next(L, p, slide):
     bottom = band(L, p, slide) - 14
     ms = slide['milestones']
-    step = (W - 80) / (len(ms) - 1)
+    # ends sit 60 pt in and labels wrap, so the first and last labels stay inside the margins
+    step = (W - 120) / (len(ms) - 1)
     ly = TOP + 8
     for i in range(len(ms) - 1):
-        x = LEFT + 40 + i * step
+        x = LEFT + 60 + i * step
         last = i == len(ms) - 2
         p.line(x, ly, x + step, ly, '#8A93A8' if last else V_TEAL, 2.5, dash='DASH' if last else None)
     for i, m in enumerate(ms):
-        x = LEFT + 40 + i * step
+        x = LEFT + 60 + i * step
         colour = '#8A93A8' if i == len(ms) - 1 else V_TEAL
         p.rect(x - 7, ly - 7, 14, 14, colour, 'ELLIPSE')
-        put(L, p, m['date'], x - 70, ly + 12, 140, 10, 'ink', True, 'center')
-        put(L, p, m['text'], x - 70, ly + 27, 140, 8, 'body', False, 'center')
+        put(L, p, m['date'], x - 58, ly + 12, 116, 10, 'ink', True, 'center')
+        put(L, p, m['text'], x - 50, ly + 27, 100, 8, 'body', False, 'center')   # 100 pt breaks the long labels into two even lines
     cols = slide['columns']
     gap = 16
     w = (W - gap * 2) / 3
