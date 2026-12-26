@@ -191,16 +191,16 @@ def row_visual(L, p, v, x, y, w, h):
             cy = y + k * (ch + 8)
             p.rect(x, cy, w, ch, WHITE)
             p.rect(x, cy, 3, ch, V_TEAL)
-            paint(L, p, who.upper(), x + 10, cy + ch / 2 - 6, 52, 8, BODY, True)
+            paint(L, p, who.upper(), x + 12, cy + ch / 2 - 6, 50, 8, BODY, True)   # 12 pt panel padding (kit 0.9.0)
             paint(L, p, was, x + 62, cy + ch / 2 - 7, 84, 10, BODY)
             p.connector(x + 150, cy + ch / 2, x + 166, cy + ch / 2)
             paint(L, p, now, x + 170, cy + ch / 2 - 7, w - 176, 10, INK, True)
         return
     p.rect(x, y, w, h, WHITE)
     items = v['items']
-    col = (w - 116) / 2
+    col = (w - 122) / 2
     for k, (name, price) in enumerate(items):
-        cx, cy = x + 10 + (k // 3) * (col + 6), y + 8 + (k % 3) * 15
+        cx, cy = x + 12 + (k // 3) * (col + 10.83), y + 8 + (k % 3) * 15   # 12 pt panel padding (kit 0.9.0); the second column starts in line with the meal label above
         put(L, p, f'`{name.upper()}`', cx, cy, col - 40, 8, 'body')
         put(L, p, f'`{price}`', cx + col - 40, cy, 34, 8, 'body', False, 'right')
     tx = x + w - 96
@@ -262,7 +262,7 @@ def mp_agents(L, p, slide):
     p.rect(LEFT, TOP, W, 26, WHITE)
     p.line(LEFT, TOP, RIGHT, TOP, HAIR)
     p.line(LEFT, TOP + 26, RIGHT, TOP + 26, HAIR)
-    put(L, p, slide['order'], LEFT + 8, TOP + 6, W - 16, 10, 'ink')
+    put(L, p, slide['order'], LEFT + 14, TOP + 6, W - 28, 10, 'ink')   # in line with the card text below
     stations = slide['stations']
     gap = 18
     w = (W - gap * 3) / 4
@@ -282,13 +282,13 @@ def mp_agents(L, p, slide):
         p.rect(x + 12, ty, w - 24, th, WHITE)
         for k in range(int((w - 24) / 6)):
             p.rect(x + 12 + k * 6 + 1, ty - 2, 3, 2, WHITE)
-        paint(L, p, tk['title'].upper(), x + 20, ty + 7, w - 40, 8, BODY, True)
+        paint(L, p, tk['title'].upper(), x + 24, ty + 7, w - 48, 8, BODY, True)   # 12 pt inside the ticket (kit 0.9.0)
         for k, line in enumerate(lines):
             ly = ty + 22 + k * 12
             new_line = k == i
             if new_line:
                 p.rect(x + 12, ly, 3, 11, V_TEAL)
-            paint(L, p, line, x + 20, ly, w - 40, 8, INK if new_line else BODY, new_line)
+            paint(L, p, line, x + 24, ly, w - 48, 8, INK if new_line else BODY, new_line)
         if i < 3:
             p.connector(x + w + 2, y + 42, x + w + gap - 2, y + 42)
 
@@ -397,7 +397,7 @@ def mp_nutrition(L, p, slide):
     for i, s in enumerate(steps):
         y = TOP + 96 + i * (sh + 10)
         card(p, x0, y, w, sh, accent(slide), rule='left')
-        dot_icon(L, p, s['icon'], ACCENT[accent(slide)][0], x0 + 14, y + sh / 2 - 11, 22)
+        dot_icon(L, p, s['icon'], ACCENT[accent(slide)][0], x0 + 14, y + sh / 2 - 14.1, 22)
         put(L, p, s['title'], x0 + 46, y + 10, w - 60, 12, 'ink', True)
         inked(L, p, s['text'], x0 + 46, y + 28, w - 60, 10)
 
@@ -483,7 +483,7 @@ def mp_results(L, p, slide):
     for i, m in enumerate(mets):
         y = TOP + i * (mh + 12)
         card(p, x0, y, w, mh, accent(slide), rule='left')
-        dot_icon(L, p, m['icon'], ACCENT[accent(slide)][0], x0 + 14, y + mh / 2 - 12, 24)
+        dot_icon(L, p, m['icon'], ACCENT[accent(slide)][0], x0 + 14, y + mh / 2 - 13.2, 24)
         put(L, p, m['value'], x0 + 50, y + mh / 2 - 22, w - 64, 18, 'ink', True)
         put(L, p, m['label'], x0 + 50, y + mh / 2 + 4, w - 64, 10, 'body')
 
@@ -563,7 +563,7 @@ def badge_n(L, p, n, x, y, colour, r=8):   # kit step circle: 16 pt, bold 9 pt n
 def step_card(L, p, x, y, w, h, colour, n, title, logos_=(), fill=WHITE):
     L.outlined(p, x, y, w, h, fill, colour, .8)
     badge_n(L, p, n, x + 6, y + 6, colour)
-    paint(L, p, title, x + 26, y + 6, w - 34, 10, INK, True)
+    paint(L, p, title, x + 26, y + 7.25, w - 34, 10, INK, True)   # centred on the 16 pt circle
     for k, lg in enumerate(logos_):
         logo(L, p, lg, x + w - 20 - k * 17, y + 6, 14)
 
@@ -589,8 +589,8 @@ def mp_arch_flow(L, p, slide):
         ink, tint = LANE_TONE[ln['tone']]
         p.rect(x, TOP, wd, lanes_h, tint)
         tw = L.metrics.fonts[(True, False)].getlength(ln['title']) / 120 * 12
-        paint(L, p, ln['title'], x + 8, TOP + 6, tw + 4, 12, ink, True)
-        paint(L, p, ln['sub'], x + 14 + tw, TOP + 9, wd - tw - 22, 8, BODY)
+        paint(L, p, ln['title'], x + 12, TOP + 6, tw + 4, 12, ink, True)   # in line with the step circles below
+        paint(L, p, ln['sub'], x + 18.6 + tw, TOP + 9, wd - tw - 26.6, 8, BODY)
         lane[ln['key']] = (x, wd, ink)
     cy = TOP + 28
     # 1 ask, then the two clients that send it
@@ -630,7 +630,7 @@ def mp_arch_flow(L, p, slide):
     for k, r in enumerate(rows):
         y = cy + k * (rh + rg)
         step_card(L, p, x + 6, y, wd - 12, rh, ink, r['n'], r['title'], r.get('logos', ()))
-        paint(L, p, r['text'], x + 92, y + 7, wd - 140, 8, BODY)
+        paint(L, p, r['text'], x + 92, y + 8.6, wd - 140, 8, BODY)
         if k < len(rows) - 1:
             p.connector(x + 20, y + rh, x + 20, y + rh + rg)
         if r.get('exit'):
@@ -844,8 +844,8 @@ def mp_cover(L, p, slide):
         p.rect(dx - 3, dy - 3, 6, 6, INK, 'ELLIPSE')
         p.rect(bx, by, w, h, WHITE)
         p.rect(bx, by, 3, h, ESTIMATED if tag['source'] == 'Estimated' else REFERENCE)
-        put(L, p, tag['name'], bx + 10, by + 3, w - 16, 10, 'ink', True)
-        paint(L, p, tag['source'], bx + 10, by + 17, w - 16, 8, ESTIMATED if tag['source'] == 'Estimated' else REFERENCE, True)
+        put(L, p, tag['name'], bx + 12, by + 3, w - 18, 10, 'ink', True)   # 12 pt panel padding (kit 0.9.0)
+        paint(L, p, tag['source'], bx + 12, by + 17, w - 18, 8, ESTIMATED if tag['source'] == 'Estimated' else REFERENCE, True)
     target = art['target']
     p.rect(586, 112, 160, 26, INK)
     paint(L, p, target, 590, 118, 152, 10, WHITE, True, 'center')
@@ -854,14 +854,14 @@ def mp_cover(L, p, slide):
     lines = r['items']
     rh = 34 + len(lines) * 14 + 26
     p.rect(rx, ry, rw, rh, WHITE)
-    put(L, p, r['title'], rx + 10, ry + 9, rw - 20, 9, 'ink', True)
+    put(L, p, r['title'], rx + 12, ry + 9, rw - 24, 9, 'ink', True)
     for i, (name, price) in enumerate(lines):
-        put(L, p, f'`{name}`', rx + 10, ry + 28 + i * 14, 110, 8, 'body')
-        put(L, p, f'`{price}`', rx + rw - 60, ry + 28 + i * 14, 50, 8, 'body', False, 'right')
+        put(L, p, f'`{name}`', rx + 12, ry + 28 + i * 14, 110, 8, 'body')
+        put(L, p, f'`{price}`', rx + rw - 62, ry + 28 + i * 14, 50, 8, 'body', False, 'right')
     yy = ry + 28 + len(lines) * 14 + 4
-    p.line(rx + 10, yy, rx + rw - 10, yy, HAIR)
-    put(L, p, f"`{r['total_label']}`", rx + 10, yy + 5, 110, 9, 'ink', True)
-    put(L, p, f"`{r['total']}`", rx + rw - 60, yy + 5, 50, 9, 'ink', True, 'right')
+    p.line(rx + 12, yy, rx + rw - 12, yy, HAIR)
+    put(L, p, f"`{r['total_label']}`", rx + 12, yy + 5, 110, 9, 'ink', True)
+    put(L, p, f"`{r['total']}`", rx + rw - 62, yy + 5, 50, 9, 'ink', True, 'right')
 
 
 def mp_agenda(L, p, slide):
@@ -998,7 +998,7 @@ def mp_bench(L, p, slide):
     for i, m in enumerate(mets):
         y = TOP + i * (mh + 12)
         card(p, x0, y, w, mh, accent(slide), rule='left')
-        dot_icon(L, p, m['icon'], ACCENT[accent(slide)][0], x0 + 14, y + 14, 24)
+        dot_icon(L, p, m['icon'], ACCENT[accent(slide)][0], x0 + 14, y + 11.8, 24)
         put(L, p, m['value'], x0 + 50, y + 12, w - 64, 18, 'ink', True)
         inked(L, p, m['label'], x0 + 50, y + 38, w - 64, 10)
 
