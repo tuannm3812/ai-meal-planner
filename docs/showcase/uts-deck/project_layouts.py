@@ -159,10 +159,11 @@ def mp_summary(L, p, slide):
 
 
 # -- 4: problem ---------------------------------------------------------------------------------
-def pin(L, p, n, x, y, r=9):
-    p.rect(x - r - 2, y - r - 2, 2 * r + 4, 2 * r + 4, WHITE, 'ELLIPSE')
-    p.rect(x - r, y - r, 2 * r, 2 * r, INK, 'ELLIPSE')
-    paint(L, p, str(n), x - r, y - 6.5, 2 * r, 10, WHITE, True, 'center')
+def pin(L, p, n, x, y, ring=True):
+    """The kit's evidence marker centred on (x, y): 12 pt, bold 8 pt number, with a 14 pt white ring on a picture."""
+    if ring:
+        p.rect(x - 7, y - 7, 14, 14, WHITE, 'ELLIPSE')
+    L.marker(p, n, x - 6, y - 6)
 
 
 def row_visual(L, p, v, x, y, w, h):
@@ -218,7 +219,7 @@ def mp_problem(L, p, slide):
     px, py = LEFT + (lw - d) / 2, TOP + 48
     img(L, p, slide['image']['path'], slide['image']['alt'], px, py, d, d)
     for n, (ix, iy) in enumerate(slide['pins'], 1):
-        pin(L, p, n, px + ix / 1000 * d, py + iy / 1000 * d)
+        pin(L, p, n, min(max(px + ix / 1000 * d, px + 8), px + d - 8), min(max(py + iy / 1000 * d, py + 8), py + d - 8))   # ring stays inside the picture
     put(L, p, slide['answer'], LEFT + 14, bottom - 26, lw - 28, 12, 'ink', True, 'center')
     x0 = LEFT + lw + 16
     rows = slide['rows']
@@ -226,7 +227,7 @@ def mp_problem(L, p, slide):
     for i, r in enumerate(rows):
         y = TOP + i * (rh + 10)
         card(p, x0, y, RIGHT - x0, rh, accent(slide), rule='left')
-        pin(L, p, i + 1, x0 + 24, y + 22, 11)
+        pin(L, p, i + 1, x0 + 30, y + 22, False)   # 8 pt from marker to heading, as in the kit's evidence column
         put(L, p, r['question'], x0 + 44, y + 13, 210, 12, 'ink', True)
         inked(L, p, r['fact'], x0 + 44, y + 33, 210, 10)
         paint(L, p, f"Today: {r['today']}", x0 + 44, y + rh - 20, 210, 8, BODY)
@@ -554,14 +555,14 @@ LANE_TONE = {'slate': ACCENT['slate'], 'blue': ACCENT['blue'], 'plum': ACCENT['p
              'ochre': ACCENT['ochre'], 'red': ('#A1260E', '#FDE3DC')}
 
 
-def badge_n(L, p, n, x, y, colour, r=7):
+def badge_n(L, p, n, x, y, colour, r=8):   # kit step circle: 16 pt, bold 9 pt number
     p.rect(x, y, 2 * r, 2 * r, colour, 'ELLIPSE')
-    paint(L, p, str(n), x, y + r - 5.5, 2 * r, 8, WHITE, True, 'center')
+    paint(L, p, str(n), x, y + r - 6.2, 2 * r, 9, WHITE, True, 'center')
 
 
 def step_card(L, p, x, y, w, h, colour, n, title, logos_=(), fill=WHITE):
     L.outlined(p, x, y, w, h, fill, colour, .8)
-    badge_n(L, p, n, x + 7, y + 7, colour)
+    badge_n(L, p, n, x + 6, y + 6, colour)
     paint(L, p, title, x + 26, y + 6, w - 34, 10, INK, True)
     for k, lg in enumerate(logos_):
         logo(L, p, lg, x + w - 20 - k * 17, y + 6, 14)
@@ -908,7 +909,7 @@ def mp_walk(L, p, slide):
     p.rect(LEFT - 0.5, TOP - 0.5, w + 1, h + 1, HAIR)
     img(L, p, shot['path'], shot['alt'], LEFT, TOP, w, h)
     for n, (ix, iy) in enumerate(slide['pins'], 1):
-        pin(L, p, n, LEFT + ix / 1000 * w, TOP + iy / 1000 * h)
+        pin(L, p, n, min(max(LEFT + ix / 1000 * w, LEFT + 8), LEFT + w - 8), min(max(TOP + iy / 1000 * h, TOP + 8), TOP + h - 8))   # ring stays inside the picture
     x0 = LEFT + w + 24
     cw = RIGHT - x0
     rows = slide['callouts']
@@ -917,9 +918,9 @@ def mp_walk(L, p, slide):
         y = TOP + i * rh
         if i:
             p.line(x0, y - 0.5, RIGHT, y - 0.5, HAIR)
-        pin(L, p, i + 1, x0 + 11, y + 15, 10)
-        put(L, p, r['title'], x0 + 32, y + 6, cw - 32, 12, 'ink', True)
-        inked(L, p, r['text'], x0 + 32, y + 25, cw - 32, 10)
+        pin(L, p, i + 1, x0 + 6, y + 15, False)   # marker starts on the rule's left edge, 8 pt before the heading
+        put(L, p, r['title'], x0 + 20, y + 6, cw - 20, 12, 'ink', True)
+        inked(L, p, r['text'], x0 + 20, y + 25, cw - 20, 10)
 
 
 # -- appendix: benchmark runs -------------------------------------------------------------------

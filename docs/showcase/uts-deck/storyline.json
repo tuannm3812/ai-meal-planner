@@ -6911,10 +6911,10 @@
           "slide": "problem",
           "id": "r31",
           "shape_type": "ELLIPSE",
-          "x": 161.66,
-          "y": 304.20000000000005,
-          "width": 22,
-          "height": 22,
+          "x": 165.66,
+          "y": 308.20000000000005,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -6922,50 +6922,37 @@
           "slide": "problem",
           "id": "r32",
           "shape_type": "ELLIPSE",
-          "x": 163.66,
-          "y": 306.20000000000005,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 166.66,
+          "y": 309.20000000000005,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
           "id": "t33",
           "text": "1",
-          "x": 156.46,
-          "y": 301.50000000000006,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 159.46,
+          "y": 302.00000000000006,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "problem",
           "id": "r34",
           "shape_type": "ELLIPSE",
-          "x": 239.66,
-          "y": 240.76,
-          "width": 22,
-          "height": 22,
+          "x": 243.66,
+          "y": 244.76,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -6973,50 +6960,37 @@
           "slide": "problem",
           "id": "r35",
           "shape_type": "ELLIPSE",
-          "x": 241.66,
-          "y": 242.76,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 244.66,
+          "y": 245.76,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
           "id": "t36",
           "text": "2",
-          "x": 234.46,
-          "y": 238.06,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 237.46,
+          "y": 238.56,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "problem",
           "id": "r37",
           "shape_type": "ELLIPSE",
-          "x": 142.94,
-          "y": 260.52,
-          "width": 22,
-          "height": 22,
+          "x": 146.94,
+          "y": 264.52,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -7024,40 +6998,27 @@
           "slide": "problem",
           "id": "r38",
           "shape_type": "ELLIPSE",
-          "x": 144.94,
-          "y": 262.52,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 147.94,
+          "y": 265.52,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
           "id": "t39",
           "text": "3",
-          "x": 137.74,
-          "y": 257.82,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 140.74,
+          "y": 258.32,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t39",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t39",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
@@ -7115,56 +7076,32 @@
           "slide": "problem",
           "id": "r43",
           "shape_type": "ELLIPSE",
-          "x": 320.5,
-          "y": 141.0,
-          "width": 26,
-          "height": 26,
-          "background_color": "#FFFFFF"
+          "x": 333.5,
+          "y": 148.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
-          "op": "add-shape",
+          "op": "add-textbox",
           "slide": "problem",
-          "id": "r44",
-          "shape_type": "ELLIPSE",
-          "x": 322.5,
-          "y": 143.0,
-          "width": 22,
-          "height": 22,
-          "background_color": "#14213D"
+          "id": "t44",
+          "text": "1",
+          "x": 326.3,
+          "y": 140.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
           "id": "t45",
-          "text": "1",
-          "x": 315.3,
-          "y": 140.3,
-          "width": 36.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#FFFFFF",
-          "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t45",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t45",
-          "start": 0,
-          "end": 1,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "problem",
-          "id": "t46",
           "text": "How much?",
           "x": 346.3,
           "y": 137.8,
@@ -7177,14 +7114,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t46",
+          "element": "t45",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t46",
+          "element": "t45",
           "start": 0,
           "end": 9,
           "bold": true
@@ -7192,7 +7129,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t47",
+          "id": "t46",
           "text": "Daily budgets in the benchmark run from\n1,200 to 4,521 kcal.",
           "x": 346.3,
           "y": 157.8,
@@ -7205,14 +7142,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t47",
+          "element": "t46",
           "start": 0,
           "end": 60,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t47",
+          "element": "t46",
           "start": 40,
           "end": 59,
           "bold": true,
@@ -7221,7 +7158,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t48",
+          "id": "t47",
           "text": "Today: Guess from \"serves 4\"",
           "x": 346.3,
           "y": 194.8,
@@ -7234,7 +7171,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t48",
+          "element": "t47",
           "start": 0,
           "end": 28,
           "line_spacing": 135
@@ -7242,7 +7179,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t49",
+          "id": "t48",
           "text": "Day budgets",
           "x": 572.3,
           "y": 145.8,
@@ -7255,14 +7192,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t48",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t49",
+          "element": "t48",
           "start": 0,
           "end": 11,
           "bold": true
@@ -7270,7 +7207,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r50",
+          "id": "r49",
           "shape_type": "RECTANGLE",
           "x": 651.5,
           "y": 154.0,
@@ -7281,7 +7218,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t51",
+          "id": "t50",
           "text": "One meal",
           "x": 572.3,
           "y": 173.8,
@@ -7294,14 +7231,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t51",
+          "element": "t50",
           "start": 0,
           "end": 8,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t51",
+          "element": "t50",
           "start": 0,
           "end": 8,
           "bold": true
@@ -7309,7 +7246,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r52",
+          "id": "r51",
           "shape_type": "RECTANGLE",
           "x": 651.5,
           "y": 182.0,
@@ -7320,7 +7257,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r53",
+          "id": "r52",
           "shape_type": "RECTANGLE",
           "x": 717.6304347826087,
           "y": 154.0,
@@ -7331,7 +7268,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r54",
+          "id": "r53",
           "shape_type": "RECTANGLE",
           "x": 806.7090217391304,
           "y": 152.0,
@@ -7342,7 +7279,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t55",
+          "id": "t54",
           "text": "Average man: 2,889",
           "x": 743.5090217391304,
           "y": 158.8,
@@ -7356,14 +7293,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t54",
           "start": 0,
           "end": 18,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t54",
           "start": 0,
           "end": 18,
           "bold": true
@@ -7371,7 +7308,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r56",
+          "id": "r55",
           "shape_type": "RECTANGLE",
           "x": 651.5,
           "y": 182.0,
@@ -7382,7 +7319,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t57",
+          "id": "t56",
           "text": "His pasta: 809",
           "x": 696.8829347826087,
           "y": 173.8,
@@ -7395,14 +7332,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t57",
+          "element": "t56",
           "start": 0,
           "end": 14,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t57",
+          "element": "t56",
           "start": 0,
           "end": 14,
           "bold": true
@@ -7410,7 +7347,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t58",
+          "id": "t57",
           "text": "0",
           "x": 644.3,
           "y": 186.8,
@@ -7423,7 +7360,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t58",
+          "element": "t57",
           "start": 0,
           "end": 1,
           "line_spacing": 135
@@ -7431,7 +7368,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t59",
+          "id": "t58",
           "text": "1,200",
           "x": 690.4304347826087,
           "y": 134.8,
@@ -7445,7 +7382,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t59",
+          "element": "t58",
           "start": 0,
           "end": 5,
           "line_spacing": 135
@@ -7453,7 +7390,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t60",
+          "id": "t59",
           "text": "4,521 kcal",
           "x": 843.4464130434782,
           "y": 134.8,
@@ -7467,7 +7404,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t60",
+          "element": "t59",
           "start": 0,
           "end": 10,
           "line_spacing": 135
@@ -7475,7 +7412,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r61",
+          "id": "r60",
           "shape_type": "RECTANGLE",
           "x": 309.5,
           "y": 232.0,
@@ -7486,7 +7423,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r62",
+          "id": "r61",
           "shape_type": "RECTANGLE",
           "x": 309.5,
           "y": 232.0,
@@ -7497,58 +7434,34 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r63",
+          "id": "r62",
           "shape_type": "ELLIPSE",
-          "x": 320.5,
-          "y": 241.0,
-          "width": 26,
-          "height": 26,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "problem",
-          "id": "r64",
-          "shape_type": "ELLIPSE",
-          "x": 322.5,
-          "y": 243.0,
-          "width": 22,
-          "height": 22,
-          "background_color": "#14213D"
+          "x": 333.5,
+          "y": 248.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t65",
+          "id": "t63",
           "text": "2",
-          "x": 315.3,
-          "y": 240.3,
-          "width": 36.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 326.3,
+          "y": 240.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t65",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t65",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t66",
+          "id": "t64",
           "text": "Is it right for me?",
           "x": 346.3,
           "y": 237.8,
@@ -7561,14 +7474,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t66",
+          "element": "t64",
           "start": 0,
           "end": 19,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t66",
+          "element": "t64",
           "start": 0,
           "end": 19,
           "bold": true
@@ -7576,7 +7489,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t67",
+          "id": "t65",
           "text": "The same request needs a different meal or a\nswapped ingredient.",
           "x": 346.3,
           "y": 257.8,
@@ -7589,14 +7502,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t67",
+          "element": "t65",
           "start": 0,
           "end": 64,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t65",
           "start": 25,
           "end": 39,
           "bold": true,
@@ -7604,7 +7517,7 @@
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t65",
           "start": 45,
           "end": 63,
           "bold": true,
@@ -7613,7 +7526,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t68",
+          "id": "t66",
           "text": "Today: Read every label",
           "x": 346.3,
           "y": 294.8,
@@ -7626,7 +7539,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t68",
+          "element": "t66",
           "start": 0,
           "end": 23,
           "line_spacing": 135
@@ -7634,7 +7547,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r69",
+          "id": "r67",
           "shape_type": "RECTANGLE",
           "x": 579.5,
           "y": 244.0,
@@ -7645,7 +7558,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r70",
+          "id": "r68",
           "shape_type": "RECTANGLE",
           "x": 579.5,
           "y": 244.0,
@@ -7656,7 +7569,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t71",
+          "id": "t69",
           "text": "VEGAN",
           "x": 582.3,
           "y": 245.3,
@@ -7669,14 +7582,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t71",
+          "element": "t69",
           "start": 0,
           "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t71",
+          "element": "t69",
           "start": 0,
           "end": 5,
           "bold": true
@@ -7684,7 +7597,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t72",
+          "id": "t70",
           "text": "Tuna pasta salad",
           "x": 634.3,
           "y": 244.3,
@@ -7697,7 +7610,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t72",
+          "element": "t70",
           "start": 0,
           "end": 16,
           "line_spacing": 135
@@ -7705,7 +7618,7 @@
         {
           "op": "add-line",
           "slide": "problem",
-          "id": "l73",
+          "id": "l71",
           "x": 729.5,
           "y": 258.5,
           "width": 16.0,
@@ -7717,7 +7630,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t74",
+          "id": "t72",
           "text": "Lentil Bolognese Pasta",
           "x": 742.3,
           "y": 244.3,
@@ -7730,14 +7643,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t74",
+          "element": "t72",
           "start": 0,
           "end": 22,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t74",
+          "element": "t72",
           "start": 0,
           "end": 22,
           "bold": true
@@ -7745,7 +7658,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r75",
+          "id": "r73",
           "shape_type": "RECTANGLE",
           "x": 579.5,
           "y": 281.0,
@@ -7756,7 +7669,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r76",
+          "id": "r74",
           "shape_type": "RECTANGLE",
           "x": 579.5,
           "y": 281.0,
@@ -7767,7 +7680,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t77",
+          "id": "t75",
           "text": "COELIAC",
           "x": 582.3,
           "y": 282.3,
@@ -7780,14 +7693,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t77",
+          "element": "t75",
           "start": 0,
           "end": 7,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t77",
+          "element": "t75",
           "start": 0,
           "end": 7,
           "bold": true
@@ -7795,7 +7708,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t78",
+          "id": "t76",
           "text": "Wholemeal pasta",
           "x": 634.3,
           "y": 281.3,
@@ -7808,7 +7721,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t78",
+          "element": "t76",
           "start": 0,
           "end": 15,
           "line_spacing": 135
@@ -7816,7 +7729,7 @@
         {
           "op": "add-line",
           "slide": "problem",
-          "id": "l79",
+          "id": "l77",
           "x": 729.5,
           "y": 295.5,
           "width": 16.0,
@@ -7828,7 +7741,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t80",
+          "id": "t78",
           "text": "Gluten-free pasta",
           "x": 742.3,
           "y": 281.3,
@@ -7841,14 +7754,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t80",
+          "element": "t78",
           "start": 0,
           "end": 17,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t80",
+          "element": "t78",
           "start": 0,
           "end": 17,
           "bold": true
@@ -7856,7 +7769,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r81",
+          "id": "r79",
           "shape_type": "RECTANGLE",
           "x": 309.5,
           "y": 332.0,
@@ -7867,7 +7780,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r82",
+          "id": "r80",
           "shape_type": "RECTANGLE",
           "x": 309.5,
           "y": 332.0,
@@ -7878,58 +7791,34 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r83",
+          "id": "r81",
           "shape_type": "ELLIPSE",
-          "x": 320.5,
-          "y": 341.0,
-          "width": 26,
-          "height": 26,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "problem",
-          "id": "r84",
-          "shape_type": "ELLIPSE",
-          "x": 322.5,
-          "y": 343.0,
-          "width": 22,
-          "height": 22,
-          "background_color": "#14213D"
+          "x": 333.5,
+          "y": 348.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t85",
+          "id": "t82",
           "text": "3",
-          "x": 315.3,
-          "y": 340.3,
-          "width": 36.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 326.3,
+          "y": 340.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t85",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t85",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t86",
+          "id": "t83",
           "text": "What do I buy?",
           "x": 346.3,
           "y": 337.8,
@@ -7942,14 +7831,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t86",
+          "element": "t83",
           "start": 0,
           "end": 14,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t86",
+          "element": "t83",
           "start": 0,
           "end": 14,
           "bold": true
@@ -7957,7 +7846,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t87",
+          "id": "t84",
           "text": "Five ingredients to find and price at the store.",
           "x": 346.3,
           "y": 357.8,
@@ -7970,14 +7859,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t87",
+          "element": "t84",
           "start": 0,
           "end": 48,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t87",
+          "element": "t84",
           "start": 0,
           "end": 16,
           "bold": true,
@@ -7986,7 +7875,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t88",
+          "id": "t85",
           "text": "Today: Write a list, guess the cost",
           "x": 346.3,
           "y": 394.8,
@@ -7999,7 +7888,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t88",
+          "element": "t85",
           "start": 0,
           "end": 35,
           "line_spacing": 135
@@ -8007,7 +7896,7 @@
         {
           "op": "add-shape",
           "slide": "problem",
-          "id": "r89",
+          "id": "r86",
           "shape_type": "RECTANGLE",
           "x": 579.5,
           "y": 344.0,
@@ -8018,7 +7907,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t90",
+          "id": "t87",
           "text": "TUNA",
           "x": 582.3,
           "y": 344.8,
@@ -8031,14 +7920,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t90",
+          "element": "t87",
           "start": 0,
           "end": 4,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t90",
+          "element": "t87",
           "start": 0,
           "end": 4,
           "font_family": "Google Sans Code"
@@ -8046,7 +7935,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t91",
+          "id": "t88",
           "text": "$3.50",
           "x": 647.05,
           "y": 344.8,
@@ -8060,14 +7949,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t91",
+          "element": "t88",
           "start": 0,
           "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t91",
+          "element": "t88",
           "start": 0,
           "end": 5,
           "font_family": "Google Sans Code"
@@ -8075,7 +7964,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t92",
+          "id": "t89",
           "text": "PASTA",
           "x": 582.3,
           "y": 359.8,
@@ -8085,6 +7974,92 @@
           "font_family": "Google Sans",
           "color": "#55607A",
           "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t89",
+          "start": 0,
+          "end": 5,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t89",
+          "start": 0,
+          "end": 5,
+          "font_family": "Google Sans Code"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "problem",
+          "id": "t90",
+          "text": "$2.80",
+          "x": 647.05,
+          "y": 359.8,
+          "width": 48.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "right"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t90",
+          "start": 0,
+          "end": 5,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t90",
+          "start": 0,
+          "end": 5,
+          "font_family": "Google Sans Code"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "problem",
+          "id": "t91",
+          "text": "CUCUMBER",
+          "x": 582.3,
+          "y": 374.8,
+          "width": 79.15,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t91",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t91",
+          "start": 0,
+          "end": 8,
+          "font_family": "Google Sans Code"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "problem",
+          "id": "t92",
+          "text": "$3.50",
+          "x": 647.05,
+          "y": 374.8,
+          "width": 48.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "right"
         },
         {
           "op": "style-paragraph",
@@ -8104,92 +8079,6 @@
           "op": "add-textbox",
           "slide": "problem",
           "id": "t93",
-          "text": "$2.80",
-          "x": 647.05,
-          "y": 359.8,
-          "width": 48.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
-          "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false,
-          "alignment": "right"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t93",
-          "start": 0,
-          "end": 5,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t93",
-          "start": 0,
-          "end": 5,
-          "font_family": "Google Sans Code"
-        },
-        {
-          "op": "add-textbox",
-          "slide": "problem",
-          "id": "t94",
-          "text": "CUCUMBER",
-          "x": 582.3,
-          "y": 374.8,
-          "width": 79.15,
-          "height": 25.200000000000003,
-          "font_size": 8,
-          "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t94",
-          "start": 0,
-          "end": 8,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t94",
-          "start": 0,
-          "end": 8,
-          "font_family": "Google Sans Code"
-        },
-        {
-          "op": "add-textbox",
-          "slide": "problem",
-          "id": "t95",
-          "text": "$3.50",
-          "x": 647.05,
-          "y": 374.8,
-          "width": 48.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
-          "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false,
-          "alignment": "right"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t95",
-          "start": 0,
-          "end": 5,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t95",
-          "start": 0,
-          "end": 5,
-          "font_family": "Google Sans Code"
-        },
-        {
-          "op": "add-textbox",
-          "slide": "problem",
-          "id": "t96",
           "text": "TOMATO",
           "x": 693.05,
           "y": 344.8,
@@ -8202,14 +8091,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t96",
+          "element": "t93",
           "start": 0,
           "end": 6,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t96",
+          "element": "t93",
           "start": 0,
           "end": 6,
           "font_family": "Google Sans Code"
@@ -8217,7 +8106,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t97",
+          "id": "t94",
           "text": "$1.40",
           "x": 757.8,
           "y": 344.8,
@@ -8231,14 +8120,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t97",
+          "element": "t94",
           "start": 0,
           "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t97",
+          "element": "t94",
           "start": 0,
           "end": 5,
           "font_family": "Google Sans Code"
@@ -8246,7 +8135,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t98",
+          "id": "t95",
           "text": "OLIVE OIL",
           "x": 693.05,
           "y": 359.8,
@@ -8259,14 +8148,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t98",
+          "element": "t95",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t98",
+          "element": "t95",
           "start": 0,
           "end": 9,
           "font_family": "Google Sans Code"
@@ -8274,7 +8163,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t99",
+          "id": "t96",
           "text": "$3.50",
           "x": 757.8,
           "y": 359.8,
@@ -8288,14 +8177,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t99",
+          "element": "t96",
           "start": 0,
           "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t99",
+          "element": "t96",
           "start": 0,
           "end": 5,
           "font_family": "Google Sans Code"
@@ -8303,7 +8192,7 @@
         {
           "op": "add-line",
           "slide": "problem",
-          "id": "l100",
+          "id": "l97",
           "x": 803.0,
           "y": 352.0,
           "width": 0.0,
@@ -8314,7 +8203,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t101",
+          "id": "t98",
           "text": "ESTIMATED",
           "x": 801.8,
           "y": 353.8,
@@ -8327,14 +8216,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t101",
+          "element": "t98",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t101",
+          "element": "t98",
           "start": 0,
           "end": 9,
           "bold": true,
@@ -8343,7 +8232,7 @@
         {
           "op": "add-textbox",
           "slide": "problem",
-          "id": "t102",
+          "id": "t99",
           "text": "$14.70",
           "x": 801.8,
           "y": 365.8,
@@ -8356,14 +8245,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t102",
+          "element": "t99",
           "start": 0,
           "end": 6,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t102",
+          "element": "t99",
           "start": 0,
           "end": 6,
           "bold": true
@@ -24551,10 +24440,10 @@
           "slide": "architecture",
           "id": "r40",
           "shape_type": "ELLIPSE",
-          "x": 56.5,
-          "y": 167.0,
-          "width": 14,
-          "height": 14,
+          "x": 55.5,
+          "y": 166.0,
+          "width": 16,
+          "height": 16,
           "background_color": "#22325A"
         },
         {
@@ -24562,11 +24451,11 @@
           "slide": "architecture",
           "id": "t41",
           "text": "1",
-          "x": 49.3,
-          "y": 161.3,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 48.3,
+          "y": 160.60000000000002,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -24829,10 +24718,10 @@
           "slide": "architecture",
           "id": "r56",
           "shape_type": "ELLIPSE",
-          "x": 192.5,
-          "y": 167.0,
-          "width": 14,
-          "height": 14,
+          "x": 191.5,
+          "y": 166.0,
+          "width": 16,
+          "height": 16,
           "background_color": "#2448C9"
         },
         {
@@ -24840,11 +24729,11 @@
           "slide": "architecture",
           "id": "t57",
           "text": "2",
-          "x": 185.3,
-          "y": 161.3,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 184.3,
+          "y": 160.60000000000002,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25090,10 +24979,10 @@
           "slide": "architecture",
           "id": "r72",
           "shape_type": "ELLIPSE",
-          "x": 332.5,
-          "y": 167.0,
-          "width": 14,
-          "height": 14,
+          "x": 331.5,
+          "y": 166.0,
+          "width": 16,
+          "height": 16,
           "background_color": "#C2361A"
         },
         {
@@ -25101,11 +24990,11 @@
           "slide": "architecture",
           "id": "t73",
           "text": "3",
-          "x": 325.3,
-          "y": 161.3,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 324.3,
+          "y": 160.60000000000002,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25214,10 +25103,10 @@
           "slide": "architecture",
           "id": "r79",
           "shape_type": "ELLIPSE",
-          "x": 332.5,
-          "y": 203.8,
-          "width": 14,
-          "height": 14,
+          "x": 331.5,
+          "y": 202.8,
+          "width": 16,
+          "height": 16,
           "background_color": "#C2361A"
         },
         {
@@ -25225,11 +25114,11 @@
           "slide": "architecture",
           "id": "t80",
           "text": "4",
-          "x": 325.3,
-          "y": 198.10000000000002,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 324.3,
+          "y": 197.40000000000003,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25338,10 +25227,10 @@
           "slide": "architecture",
           "id": "r86",
           "shape_type": "ELLIPSE",
-          "x": 332.5,
-          "y": 240.6,
-          "width": 14,
-          "height": 14,
+          "x": 331.5,
+          "y": 239.6,
+          "width": 16,
+          "height": 16,
           "background_color": "#C2361A"
         },
         {
@@ -25349,11 +25238,11 @@
           "slide": "architecture",
           "id": "t87",
           "text": "5",
-          "x": 325.3,
-          "y": 234.9,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 324.3,
+          "y": 234.20000000000002,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25452,10 +25341,10 @@
           "slide": "architecture",
           "id": "r92",
           "shape_type": "ELLIPSE",
-          "x": 332.5,
-          "y": 277.4,
-          "width": 14,
-          "height": 14,
+          "x": 331.5,
+          "y": 276.4,
+          "width": 16,
+          "height": 16,
           "background_color": "#C2361A"
         },
         {
@@ -25463,11 +25352,11 @@
           "slide": "architecture",
           "id": "t93",
           "text": "6",
-          "x": 325.3,
-          "y": 271.7,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 324.3,
+          "y": 271.0,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25576,10 +25465,10 @@
           "slide": "architecture",
           "id": "r99",
           "shape_type": "ELLIPSE",
-          "x": 332.5,
-          "y": 314.2,
-          "width": 14,
-          "height": 14,
+          "x": 331.5,
+          "y": 313.2,
+          "width": 16,
+          "height": 16,
           "background_color": "#C2361A"
         },
         {
@@ -25587,11 +25476,11 @@
           "slide": "architecture",
           "id": "t100",
           "text": "7",
-          "x": 325.3,
-          "y": 308.5,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 324.3,
+          "y": 307.8,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -25850,10 +25739,10 @@
           "slide": "architecture",
           "id": "r114",
           "shape_type": "ELLIPSE",
-          "x": 760.5,
-          "y": 264.20000000000005,
-          "width": 14,
-          "height": 14,
+          "x": 759.5,
+          "y": 263.20000000000005,
+          "width": 16,
+          "height": 16,
           "background_color": "#2A788E"
         },
         {
@@ -25861,11 +25750,11 @@
           "slide": "architecture",
           "id": "t115",
           "text": "8",
-          "x": 753.3,
-          "y": 258.50000000000006,
-          "width": 28.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "x": 752.3,
+          "y": 257.80000000000007,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
@@ -31387,10 +31276,10 @@
           "slide": "walk1",
           "id": "r16",
           "shape_type": "ELLIPSE",
-          "x": 50.023163097199344,
-          "y": 178.42,
-          "width": 22,
-          "height": 22,
+          "x": 54.023163097199344,
+          "y": 182.42,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31398,50 +31287,37 @@
           "slide": "walk1",
           "id": "r17",
           "shape_type": "ELLIPSE",
-          "x": 52.023163097199344,
-          "y": 180.42,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 55.023163097199344,
+          "y": 183.42,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t18",
           "text": "1",
-          "x": 44.82316309719934,
-          "y": 175.72,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 47.82316309719934,
+          "y": 176.22,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r19",
           "shape_type": "ELLIPSE",
-          "x": 50.023163097199344,
-          "y": 225.28,
-          "width": 22,
-          "height": 22,
+          "x": 54.023163097199344,
+          "y": 229.28,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31449,50 +31325,37 @@
           "slide": "walk1",
           "id": "r20",
           "shape_type": "ELLIPSE",
-          "x": 52.023163097199344,
-          "y": 227.28,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 55.023163097199344,
+          "y": 230.28,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t21",
           "text": "2",
-          "x": 44.82316309719934,
-          "y": 222.58,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 47.82316309719934,
+          "y": 223.08,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r22",
           "shape_type": "ELLIPSE",
-          "x": 50.023163097199344,
-          "y": 260.91999999999996,
-          "width": 22,
-          "height": 22,
+          "x": 54.023163097199344,
+          "y": 264.91999999999996,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31500,50 +31363,37 @@
           "slide": "walk1",
           "id": "r23",
           "shape_type": "ELLIPSE",
-          "x": 52.023163097199344,
-          "y": 262.91999999999996,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 55.023163097199344,
+          "y": 265.91999999999996,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t24",
           "text": "3",
-          "x": 44.82316309719934,
-          "y": 258.21999999999997,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 47.82316309719934,
+          "y": 258.71999999999997,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r25",
           "shape_type": "ELLIPSE",
-          "x": 50.023163097199344,
-          "y": 317.35,
-          "width": 22,
-          "height": 22,
+          "x": 54.023163097199344,
+          "y": 321.35,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31551,50 +31401,37 @@
           "slide": "walk1",
           "id": "r26",
           "shape_type": "ELLIPSE",
-          "x": 52.023163097199344,
-          "y": 319.35,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 55.023163097199344,
+          "y": 322.35,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t27",
           "text": "4",
-          "x": 44.82316309719934,
-          "y": 314.65000000000003,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 47.82316309719934,
+          "y": 315.15000000000003,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r28",
           "shape_type": "ELLIPSE",
-          "x": 50.023163097199344,
-          "y": 356.28999999999996,
-          "width": 22,
-          "height": 22,
+          "x": 54.023163097199344,
+          "y": 360.28999999999996,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31602,50 +31439,37 @@
           "slide": "walk1",
           "id": "r29",
           "shape_type": "ELLIPSE",
-          "x": 52.023163097199344,
-          "y": 358.28999999999996,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 55.023163097199344,
+          "y": 361.28999999999996,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t30",
           "text": "5",
-          "x": 44.82316309719934,
-          "y": 353.59,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 47.82316309719934,
+          "y": 354.09,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r31",
           "shape_type": "ELLIPSE",
-          "x": 36.96668863261944,
-          "y": 403.48,
-          "width": 22,
-          "height": 22,
+          "x": 44.5,
+          "y": 407.48,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -31653,100 +31477,63 @@
           "slide": "walk1",
           "id": "r32",
           "shape_type": "ELLIPSE",
-          "x": 38.96668863261944,
-          "y": 405.48,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 45.5,
+          "y": 408.48,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t33",
           "text": "6",
-          "x": 31.766688632619438,
-          "y": 400.78000000000003,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 38.3,
+          "y": 401.28000000000003,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk1",
           "id": "r34",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 135.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
+          "x": 411.09143327841844,
+          "y": 141.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
-          "op": "add-shape",
+          "op": "add-textbox",
           "slide": "walk1",
-          "id": "r35",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 137.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "id": "t35",
+          "text": "1",
+          "x": 403.89143327841845,
+          "y": 133.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t36",
-          "text": "1",
-          "x": 404.89143327841845,
-          "y": 133.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#FFFFFF",
-          "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "walk1",
-          "id": "t37",
           "text": "Goal",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 130.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -31755,14 +31542,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 4,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 4,
           "bold": true
@@ -31770,11 +31557,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t38",
+          "id": "t37",
           "text": "Lose, maintain or gain sets the meal's target; weight loss keeps a safe floor.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 149.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -31783,14 +31570,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t38",
+          "element": "t37",
           "start": 0,
           "end": 78,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t38",
+          "element": "t37",
           "start": 67,
           "end": 77,
           "bold": true,
@@ -31799,7 +31586,7 @@
         {
           "op": "add-line",
           "slide": "walk1",
-          "id": "l39",
+          "id": "l38",
           "x": 411.09143327841844,
           "y": 186.5,
           "width": 507.90856672158156,
@@ -31810,62 +31597,38 @@
         {
           "op": "add-shape",
           "slide": "walk1",
-          "id": "r40",
+          "id": "r39",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 190.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk1",
-          "id": "r41",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 192.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 411.09143327841844,
+          "y": 196.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t42",
+          "id": "t40",
           "text": "2",
-          "x": 404.89143327841845,
-          "y": 188.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 403.89143327841845,
+          "y": 188.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t43",
+          "id": "t41",
           "text": "Body",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 185.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -31874,14 +31637,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 4,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 4,
           "bold": true
@@ -31889,11 +31652,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t44",
+          "id": "t42",
           "text": "Age, sex, height and weight give the daily energy estimate.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 204.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -31902,7 +31665,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t44",
+          "element": "t42",
           "start": 0,
           "end": 59,
           "line_spacing": 135
@@ -31910,7 +31673,7 @@
         {
           "op": "add-line",
           "slide": "walk1",
-          "id": "l45",
+          "id": "l43",
           "x": 411.09143327841844,
           "y": 241.5,
           "width": 507.90856672158156,
@@ -31921,62 +31684,38 @@
         {
           "op": "add-shape",
           "slide": "walk1",
-          "id": "r46",
+          "id": "r44",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 245.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk1",
-          "id": "r47",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 247.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 411.09143327841844,
+          "y": 251.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t48",
+          "id": "t45",
           "text": "3",
-          "x": 404.89143327841845,
-          "y": 243.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 403.89143327841845,
+          "y": 243.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t49",
+          "id": "t46",
           "text": "Activity and today's workout",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 240.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -31985,14 +31724,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 28,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 28,
           "bold": true
@@ -32000,11 +31739,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t50",
+          "id": "t47",
           "text": "The usual week; today's workout, from the trained model, replaces its exercise.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 259.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -32013,14 +31752,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t50",
+          "element": "t47",
           "start": 0,
           "end": 79,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t50",
+          "element": "t47",
           "start": 16,
           "end": 31,
           "bold": true,
@@ -32029,7 +31768,7 @@
         {
           "op": "add-line",
           "slide": "walk1",
-          "id": "l51",
+          "id": "l48",
           "x": 411.09143327841844,
           "y": 296.5,
           "width": 507.90856672158156,
@@ -32040,62 +31779,38 @@
         {
           "op": "add-shape",
           "slide": "walk1",
-          "id": "r52",
+          "id": "r49",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 300.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk1",
-          "id": "r53",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 302.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 411.09143327841844,
+          "y": 306.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t54",
+          "id": "t50",
           "text": "4",
-          "x": 404.89143327841845,
-          "y": 298.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 403.89143327841845,
+          "y": 298.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t55",
+          "id": "t51",
           "text": "Anything to avoid",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 295.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -32104,14 +31819,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 17,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 17,
           "bold": true
@@ -32119,11 +31834,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t56",
+          "id": "t52",
           "text": "Diets and allergies become hard limits, checked against allergen tags.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 314.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -32132,14 +31847,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t56",
+          "element": "t52",
           "start": 0,
           "end": 70,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t56",
+          "element": "t52",
           "start": 27,
           "end": 38,
           "bold": true,
@@ -32148,7 +31863,7 @@
         {
           "op": "add-line",
           "slide": "walk1",
-          "id": "l57",
+          "id": "l53",
           "x": 411.09143327841844,
           "y": 351.5,
           "width": 507.90856672158156,
@@ -32159,62 +31874,38 @@
         {
           "op": "add-shape",
           "slide": "walk1",
-          "id": "r58",
+          "id": "r54",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 355.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk1",
-          "id": "r59",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 357.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 411.09143327841844,
+          "y": 361.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t60",
+          "id": "t55",
           "text": "5",
-          "x": 404.89143327841845,
-          "y": 353.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 403.89143327841845,
+          "y": 353.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t61",
+          "id": "t56",
           "text": "Your store",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 350.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -32223,14 +31914,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 10,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 10,
           "bold": true
@@ -32238,11 +31929,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t62",
+          "id": "t57",
           "text": "Picks the store for the shopping list.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 369.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -32251,7 +31942,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t62",
+          "element": "t57",
           "start": 0,
           "end": 38,
           "line_spacing": 135
@@ -32259,7 +31950,7 @@
         {
           "op": "add-line",
           "slide": "walk1",
-          "id": "l63",
+          "id": "l58",
           "x": 411.09143327841844,
           "y": 406.5,
           "width": 507.90856672158156,
@@ -32270,62 +31961,38 @@
         {
           "op": "add-shape",
           "slide": "walk1",
-          "id": "r64",
+          "id": "r59",
           "shape_type": "ELLIPSE",
-          "x": 410.09143327841844,
-          "y": 410.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk1",
-          "id": "r65",
-          "shape_type": "ELLIPSE",
-          "x": 412.09143327841844,
-          "y": 412.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 411.09143327841844,
+          "y": 416.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t66",
+          "id": "t60",
           "text": "6",
-          "x": 404.89143327841845,
-          "y": 408.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 403.89143327841845,
+          "y": 408.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t67",
+          "id": "t61",
           "text": "Save and start planning",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 405.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -32334,14 +32001,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 23,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 23,
           "bold": true
@@ -32349,11 +32016,11 @@
         {
           "op": "add-textbox",
           "slide": "walk1",
-          "id": "t68",
+          "id": "t62",
           "text": "Keeps the details on this device and opens the search.",
-          "x": 435.89143327841845,
+          "x": 423.89143327841845,
           "y": 424.8,
-          "width": 490.30856672158154,
+          "width": 502.30856672158154,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -32362,14 +32029,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t68",
+          "element": "t62",
           "start": 0,
           "end": 54,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t68",
+          "element": "t62",
           "start": 18,
           "end": 32,
           "bold": true,
@@ -32707,10 +32374,10 @@
           "slide": "walk2",
           "id": "r16",
           "shape_type": "ELLIPSE",
-          "x": 123.38524590163934,
-          "y": 177.76,
-          "width": 22,
-          "height": 22,
+          "x": 127.38524590163934,
+          "y": 181.76,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32718,50 +32385,37 @@
           "slide": "walk2",
           "id": "r17",
           "shape_type": "ELLIPSE",
-          "x": 125.38524590163934,
-          "y": 179.76,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 128.38524590163934,
+          "y": 182.76,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t18",
           "text": "1",
-          "x": 118.18524590163933,
-          "y": 175.06,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 121.18524590163933,
+          "y": 175.56,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r19",
           "shape_type": "ELLIPSE",
-          "x": 108.23770491803278,
-          "y": 197.89,
-          "width": 22,
-          "height": 22,
+          "x": 112.23770491803278,
+          "y": 201.89,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32769,50 +32423,37 @@
           "slide": "walk2",
           "id": "r20",
           "shape_type": "ELLIPSE",
-          "x": 110.23770491803278,
-          "y": 199.89,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 113.23770491803278,
+          "y": 202.89,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t21",
           "text": "2",
-          "x": 103.03770491803277,
-          "y": 195.19,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 106.03770491803277,
+          "y": 195.69,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r22",
           "shape_type": "ELLIPSE",
-          "x": 108.23770491803278,
-          "y": 222.64,
-          "width": 22,
-          "height": 22,
+          "x": 112.23770491803278,
+          "y": 226.64,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32820,50 +32461,37 @@
           "slide": "walk2",
           "id": "r23",
           "shape_type": "ELLIPSE",
-          "x": 110.23770491803278,
-          "y": 224.64,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 113.23770491803278,
+          "y": 227.64,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t24",
           "text": "3",
-          "x": 103.03770491803277,
-          "y": 219.94,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 106.03770491803277,
+          "y": 220.44,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r25",
           "shape_type": "ELLIPSE",
-          "x": 108.23770491803278,
-          "y": 294.25,
-          "width": 22,
-          "height": 22,
+          "x": 112.23770491803278,
+          "y": 298.25,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32871,50 +32499,37 @@
           "slide": "walk2",
           "id": "r26",
           "shape_type": "ELLIPSE",
-          "x": 110.23770491803278,
-          "y": 296.25,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 113.23770491803278,
+          "y": 299.25,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t27",
           "text": "4",
-          "x": 103.03770491803277,
-          "y": 291.55,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 106.03770491803277,
+          "y": 292.05,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r28",
           "shape_type": "ELLIPSE",
-          "x": 364.01475409836064,
-          "y": 298.54,
-          "width": 22,
-          "height": 22,
+          "x": 368.01475409836064,
+          "y": 302.54,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32922,50 +32537,37 @@
           "slide": "walk2",
           "id": "r29",
           "shape_type": "ELLIPSE",
-          "x": 366.01475409836064,
-          "y": 300.54,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 369.01475409836064,
+          "y": 303.54,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t30",
           "text": "5",
-          "x": 358.81475409836065,
-          "y": 295.84000000000003,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 361.81475409836065,
+          "y": 296.34000000000003,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r31",
           "shape_type": "ELLIPSE",
-          "x": 37.260655737704916,
-          "y": 324.61,
-          "width": 22,
-          "height": 22,
+          "x": 44.5,
+          "y": 328.61,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -32973,100 +32575,63 @@
           "slide": "walk2",
           "id": "r32",
           "shape_type": "ELLIPSE",
-          "x": 39.260655737704916,
-          "y": 326.61,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 45.5,
+          "y": 329.61,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t33",
           "text": "6",
-          "x": 32.06065573770491,
-          "y": 321.91,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 38.3,
+          "y": 322.41,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk2",
           "id": "r34",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 135.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
+          "x": 500.2868852459016,
+          "y": 141.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
-          "op": "add-shape",
+          "op": "add-textbox",
           "slide": "walk2",
-          "id": "r35",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 137.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "id": "t35",
+          "text": "1",
+          "x": 493.0868852459016,
+          "y": 133.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t36",
-          "text": "1",
-          "x": 494.0868852459016,
-          "y": 133.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#FFFFFF",
-          "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "walk2",
-          "id": "t37",
           "text": "Craving search",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 130.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33075,14 +32640,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 14,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 14,
           "bold": true
@@ -33090,11 +32655,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t38",
+          "id": "t37",
           "text": "Any words; the planner finds the closest of 76 recipes.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 149.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33103,14 +32668,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t38",
+          "element": "t37",
           "start": 0,
           "end": 55,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t38",
+          "element": "t37",
           "start": 44,
           "end": 54,
           "bold": true,
@@ -33119,7 +32684,7 @@
         {
           "op": "add-line",
           "slide": "walk2",
-          "id": "l39",
+          "id": "l38",
           "x": 500.2868852459016,
           "y": 186.5,
           "width": 418.7131147540984,
@@ -33130,62 +32695,38 @@
         {
           "op": "add-shape",
           "slide": "walk2",
-          "id": "r40",
+          "id": "r39",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 190.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk2",
-          "id": "r41",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 192.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 500.2868852459016,
+          "y": 196.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t42",
+          "id": "t40",
           "text": "2",
-          "x": 494.0868852459016,
-          "y": 188.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 493.0868852459016,
+          "y": 188.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t43",
+          "id": "t41",
           "text": "Today's workout",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 185.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33194,14 +32735,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 15,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 15,
           "bold": true
@@ -33209,11 +32750,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t44",
+          "id": "t42",
           "text": "Not sure, a rest day or a workout, asked on the spot.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 204.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33222,7 +32763,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t44",
+          "element": "t42",
           "start": 0,
           "end": 53,
           "line_spacing": 135
@@ -33230,7 +32771,7 @@
         {
           "op": "add-line",
           "slide": "walk2",
-          "id": "l45",
+          "id": "l43",
           "x": 500.2868852459016,
           "y": 241.5,
           "width": 418.7131147540984,
@@ -33241,62 +32782,38 @@
         {
           "op": "add-shape",
           "slide": "walk2",
-          "id": "r46",
+          "id": "r44",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 245.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk2",
-          "id": "r47",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 247.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 500.2868852459016,
+          "y": 251.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t48",
+          "id": "t45",
           "text": "3",
-          "x": 494.0868852459016,
-          "y": 243.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 493.0868852459016,
+          "y": 243.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t49",
+          "id": "t46",
           "text": "Suggestions",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 240.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33305,14 +32822,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 11,
           "bold": true
@@ -33320,11 +32837,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t50",
+          "id": "t47",
           "text": "One tap plans a dish from the library.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 259.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33333,7 +32850,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t50",
+          "element": "t47",
           "start": 0,
           "end": 38,
           "line_spacing": 135
@@ -33341,7 +32858,7 @@
         {
           "op": "add-line",
           "slide": "walk2",
-          "id": "l51",
+          "id": "l48",
           "x": 500.2868852459016,
           "y": 296.5,
           "width": 418.7131147540984,
@@ -33352,62 +32869,38 @@
         {
           "op": "add-shape",
           "slide": "walk2",
-          "id": "r52",
+          "id": "r49",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 300.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk2",
-          "id": "r53",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 302.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 500.2868852459016,
+          "y": 306.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t54",
+          "id": "t50",
           "text": "4",
-          "x": 494.0868852459016,
-          "y": 298.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 493.0868852459016,
+          "y": 298.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t55",
+          "id": "t51",
           "text": "My meals",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 295.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33416,14 +32909,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 8,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 8,
           "bold": true
@@ -33431,11 +32924,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t56",
+          "id": "t52",
           "text": "Saved meals come back as cards with kcal and a macro bar.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 314.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33444,14 +32937,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t56",
+          "element": "t52",
           "start": 0,
           "end": 57,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t56",
+          "element": "t52",
           "start": 36,
           "end": 40,
           "bold": true,
@@ -33460,7 +32953,7 @@
         {
           "op": "add-line",
           "slide": "walk2",
-          "id": "l57",
+          "id": "l53",
           "x": 500.2868852459016,
           "y": 351.5,
           "width": 418.7131147540984,
@@ -33471,62 +32964,38 @@
         {
           "op": "add-shape",
           "slide": "walk2",
-          "id": "r58",
+          "id": "r54",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 355.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk2",
-          "id": "r59",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 357.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 500.2868852459016,
+          "y": 361.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t60",
+          "id": "t55",
           "text": "5",
-          "x": 494.0868852459016,
-          "y": 353.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 493.0868852459016,
+          "y": 353.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t61",
+          "id": "t56",
           "text": "Latest plan",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 350.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33535,14 +33004,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 11,
           "bold": true
@@ -33550,11 +33019,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t62",
+          "id": "t57",
           "text": "The last plan, one tap back.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 369.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33563,7 +33032,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t62",
+          "element": "t57",
           "start": 0,
           "end": 28,
           "line_spacing": 135
@@ -33571,7 +33040,7 @@
         {
           "op": "add-line",
           "slide": "walk2",
-          "id": "l63",
+          "id": "l58",
           "x": 500.2868852459016,
           "y": 406.5,
           "width": 418.7131147540984,
@@ -33582,62 +33051,38 @@
         {
           "op": "add-shape",
           "slide": "walk2",
-          "id": "r64",
+          "id": "r59",
           "shape_type": "ELLIPSE",
-          "x": 499.2868852459016,
-          "y": 410.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk2",
-          "id": "r65",
-          "shape_type": "ELLIPSE",
-          "x": 501.2868852459016,
-          "y": 412.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 500.2868852459016,
+          "y": 416.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t66",
+          "id": "t60",
           "text": "6",
-          "x": 494.0868852459016,
-          "y": 408.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 493.0868852459016,
+          "y": 408.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t67",
+          "id": "t61",
           "text": "Sized for you",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 405.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -33646,14 +33091,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 13,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 13,
           "bold": true
@@ -33661,11 +33106,11 @@
         {
           "op": "add-textbox",
           "slide": "walk2",
-          "id": "t68",
+          "id": "t62",
           "text": "Who meals are sized for, with a link to change it.",
-          "x": 525.0868852459016,
+          "x": 513.0868852459016,
           "y": 424.8,
-          "width": 401.1131147540984,
+          "width": 413.1131147540984,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -33674,7 +33119,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t68",
+          "element": "t62",
           "start": 0,
           "end": 50,
           "line_spacing": 135
@@ -34011,10 +33456,10 @@
           "slide": "walk3",
           "id": "r16",
           "shape_type": "ELLIPSE",
-          "x": 85.94565217391303,
-          "y": 174.46,
-          "width": 22,
-          "height": 22,
+          "x": 89.94565217391303,
+          "y": 178.46,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34022,50 +33467,37 @@
           "slide": "walk3",
           "id": "r17",
           "shape_type": "ELLIPSE",
-          "x": 87.94565217391303,
-          "y": 176.46,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 90.94565217391303,
+          "y": 179.46,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t18",
           "text": "1",
-          "x": 80.74565217391303,
-          "y": 171.76000000000002,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 83.74565217391303,
+          "y": 172.26000000000002,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r19",
           "shape_type": "ELLIPSE",
-          "x": 38.95652173913044,
-          "y": 191.62,
-          "width": 22,
-          "height": 22,
+          "x": 44.5,
+          "y": 195.62,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34073,50 +33505,37 @@
           "slide": "walk3",
           "id": "r20",
           "shape_type": "ELLIPSE",
-          "x": 40.95652173913044,
-          "y": 193.62,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 45.5,
+          "y": 196.62,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t21",
           "text": "2",
-          "x": 33.756521739130434,
-          "y": 188.92000000000002,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 38.3,
+          "y": 189.42000000000002,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r22",
           "shape_type": "ELLIPSE",
-          "x": 52.94565217391305,
-          "y": 211.09,
-          "width": 22,
-          "height": 22,
+          "x": 56.94565217391305,
+          "y": 215.09,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34124,50 +33543,37 @@
           "slide": "walk3",
           "id": "r23",
           "shape_type": "ELLIPSE",
-          "x": 54.94565217391305,
-          "y": 213.09,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 57.94565217391305,
+          "y": 216.09,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t24",
           "text": "3",
-          "x": 47.745652173913044,
-          "y": 208.39000000000001,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 50.745652173913044,
+          "y": 208.89000000000001,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r25",
           "shape_type": "ELLIPSE",
-          "x": 46.48913043478261,
-          "y": 267.19,
-          "width": 22,
-          "height": 22,
+          "x": 50.48913043478261,
+          "y": 271.19,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34175,50 +33581,37 @@
           "slide": "walk3",
           "id": "r26",
           "shape_type": "ELLIPSE",
-          "x": 48.48913043478261,
-          "y": 269.19,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 51.48913043478261,
+          "y": 272.19,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t27",
           "text": "4",
-          "x": 41.28913043478261,
-          "y": 264.49,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 44.28913043478261,
+          "y": 264.99,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r28",
           "shape_type": "ELLIPSE",
-          "x": 46.48913043478261,
-          "y": 354.97,
-          "width": 22,
-          "height": 22,
+          "x": 50.48913043478261,
+          "y": 358.97,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34226,50 +33619,37 @@
           "slide": "walk3",
           "id": "r29",
           "shape_type": "ELLIPSE",
-          "x": 48.48913043478261,
-          "y": 356.97,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 51.48913043478261,
+          "y": 359.97,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t30",
           "text": "5",
-          "x": 41.28913043478261,
-          "y": 352.27000000000004,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 44.28913043478261,
+          "y": 352.77000000000004,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r31",
           "shape_type": "ELLIPSE",
-          "x": 255.9673913043478,
-          "y": 298.54,
-          "width": 22,
-          "height": 22,
+          "x": 259.9673913043478,
+          "y": 302.54,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -34277,100 +33657,63 @@
           "slide": "walk3",
           "id": "r32",
           "shape_type": "ELLIPSE",
-          "x": 257.9673913043478,
-          "y": 300.54,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 260.9673913043478,
+          "y": 303.54,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t33",
           "text": "6",
-          "x": 250.76739130434783,
-          "y": 295.84000000000003,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 253.76739130434783,
+          "y": 296.34000000000003,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk3",
           "id": "r34",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 135.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
+          "x": 426.195652173913,
+          "y": 141.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
-          "op": "add-shape",
+          "op": "add-textbox",
           "slide": "walk3",
-          "id": "r35",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 137.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "id": "t35",
+          "text": "1",
+          "x": 418.995652173913,
+          "y": 133.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t36",
-          "text": "1",
-          "x": 419.995652173913,
-          "y": 133.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#FFFFFF",
-          "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "walk3",
-          "id": "t37",
           "text": "Status tags",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 130.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34379,14 +33722,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 11,
           "bold": true
@@ -34394,11 +33737,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t38",
+          "id": "t37",
           "text": "Close menu match, portions rebalanced, some nutrition estimated, and the shopping price.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 149.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34407,14 +33750,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t38",
+          "element": "t37",
           "start": 0,
           "end": 88,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t38",
+          "element": "t37",
           "start": 54,
           "end": 63,
           "bold": true,
@@ -34423,7 +33766,7 @@
         {
           "op": "add-line",
           "slide": "walk3",
-          "id": "l39",
+          "id": "l38",
           "x": 426.195652173913,
           "y": 186.5,
           "width": 492.804347826087,
@@ -34434,62 +33777,38 @@
         {
           "op": "add-shape",
           "slide": "walk3",
-          "id": "r40",
+          "id": "r39",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 190.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk3",
-          "id": "r41",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 192.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 426.195652173913,
+          "y": 196.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t42",
+          "id": "t40",
           "text": "2",
-          "x": 419.995652173913,
-          "y": 188.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 418.995652173913,
+          "y": 188.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t43",
+          "id": "t41",
           "text": "Save meal",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 185.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34498,14 +33817,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 9,
           "bold": true
@@ -34513,11 +33832,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t44",
+          "id": "t42",
           "text": "Adds it to My meals on the home page.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 204.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34526,7 +33845,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t44",
+          "element": "t42",
           "start": 0,
           "end": 37,
           "line_spacing": 135
@@ -34534,7 +33853,7 @@
         {
           "op": "add-line",
           "slide": "walk3",
-          "id": "l45",
+          "id": "l43",
           "x": 426.195652173913,
           "y": 241.5,
           "width": 492.804347826087,
@@ -34545,62 +33864,38 @@
         {
           "op": "add-shape",
           "slide": "walk3",
-          "id": "r46",
+          "id": "r44",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 245.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk3",
-          "id": "r47",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 247.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 426.195652173913,
+          "y": 251.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t48",
+          "id": "t45",
           "text": "3",
-          "x": 419.995652173913,
-          "y": 243.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 418.995652173913,
+          "y": 243.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t49",
+          "id": "t46",
           "text": "Estimates notice",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 240.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34609,14 +33904,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 16,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 16,
           "bold": true
@@ -34624,11 +33919,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t50",
+          "id": "t47",
           "text": "Says how many ingredients use estimated nutrition: here 3 of 6.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 259.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34637,14 +33932,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t50",
+          "element": "t47",
           "start": 0,
           "end": 63,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t50",
+          "element": "t47",
           "start": 56,
           "end": 62,
           "bold": true,
@@ -34653,7 +33948,7 @@
         {
           "op": "add-line",
           "slide": "walk3",
-          "id": "l51",
+          "id": "l48",
           "x": 426.195652173913,
           "y": 296.5,
           "width": 492.804347826087,
@@ -34664,62 +33959,38 @@
         {
           "op": "add-shape",
           "slide": "walk3",
-          "id": "r52",
+          "id": "r49",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 300.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk3",
-          "id": "r53",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 302.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 426.195652173913,
+          "y": 306.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t54",
+          "id": "t50",
           "text": "4",
-          "x": 419.995652173913,
-          "y": 298.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 418.995652173913,
+          "y": 298.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t55",
+          "id": "t51",
           "text": "Calorie ring",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 295.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34728,14 +33999,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 12,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 12,
           "bold": true
@@ -34743,11 +34014,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t56",
+          "id": "t52",
           "text": "This meal, 694 kcal, against its 691 kcal target.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 314.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34756,14 +34027,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t56",
+          "element": "t52",
           "start": 0,
           "end": 49,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t56",
+          "element": "t52",
           "start": 11,
           "end": 19,
           "bold": true,
@@ -34772,7 +34043,7 @@
         {
           "op": "add-line",
           "slide": "walk3",
-          "id": "l57",
+          "id": "l53",
           "x": 426.195652173913,
           "y": 351.5,
           "width": 492.804347826087,
@@ -34783,62 +34054,38 @@
         {
           "op": "add-shape",
           "slide": "walk3",
-          "id": "r58",
+          "id": "r54",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 355.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk3",
-          "id": "r59",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 357.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 426.195652173913,
+          "y": 361.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t60",
+          "id": "t55",
           "text": "5",
-          "x": 419.995652173913,
-          "y": 353.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 418.995652173913,
+          "y": 353.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t61",
+          "id": "t56",
           "text": "Balance",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 350.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34847,14 +34094,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 7,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 7,
           "bold": true
@@ -34862,11 +34109,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t62",
+          "id": "t57",
           "text": "Each macro's share and grams, with its recommended range shaded.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 369.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34875,7 +34122,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t62",
+          "element": "t57",
           "start": 0,
           "end": 64,
           "line_spacing": 135
@@ -34883,7 +34130,7 @@
         {
           "op": "add-line",
           "slide": "walk3",
-          "id": "l63",
+          "id": "l58",
           "x": 426.195652173913,
           "y": 406.5,
           "width": 492.804347826087,
@@ -34894,62 +34141,38 @@
         {
           "op": "add-shape",
           "slide": "walk3",
-          "id": "r64",
+          "id": "r59",
           "shape_type": "ELLIPSE",
-          "x": 425.195652173913,
-          "y": 410.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk3",
-          "id": "r65",
-          "shape_type": "ELLIPSE",
-          "x": 427.195652173913,
-          "y": 412.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 426.195652173913,
+          "y": 416.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t66",
+          "id": "t60",
           "text": "6",
-          "x": 419.995652173913,
-          "y": 408.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 418.995652173913,
+          "y": 408.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t67",
+          "id": "t61",
           "text": "Shopping list",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 405.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -34958,14 +34181,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 13,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 13,
           "bold": true
@@ -34973,11 +34196,11 @@
         {
           "op": "add-textbox",
           "slide": "walk3",
-          "id": "t68",
+          "id": "t62",
           "text": "A receipt grouped by aisle, priced per item; ticks stay as you shop.",
-          "x": 450.995652173913,
+          "x": 438.995652173913,
           "y": 424.8,
-          "width": 475.204347826087,
+          "width": 487.204347826087,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -34986,7 +34209,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t68",
+          "element": "t62",
           "start": 0,
           "end": 68,
           "line_spacing": 135
@@ -35323,10 +34546,10 @@
           "slide": "walk4",
           "id": "r16",
           "shape_type": "ELLIPSE",
-          "x": 39.87067282169648,
-          "y": 136.84,
-          "width": 22,
-          "height": 22,
+          "x": 44.5,
+          "y": 140.84,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35334,50 +34557,37 @@
           "slide": "walk4",
           "id": "r17",
           "shape_type": "ELLIPSE",
-          "x": 41.87067282169648,
-          "y": 138.84,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 45.5,
+          "y": 141.84,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t18",
           "text": "1",
-          "x": 34.67067282169648,
-          "y": 134.14000000000001,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 38.3,
+          "y": 134.64000000000001,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t18",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r19",
           "shape_type": "ELLIPSE",
-          "x": 48.46979111367571,
-          "y": 167.2,
-          "width": 22,
-          "height": 22,
+          "x": 52.46979111367571,
+          "y": 171.2,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35385,50 +34595,37 @@
           "slide": "walk4",
           "id": "r20",
           "shape_type": "ELLIPSE",
-          "x": 50.46979111367571,
-          "y": 169.2,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 53.46979111367571,
+          "y": 172.2,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t21",
           "text": "2",
-          "x": 43.26979111367571,
-          "y": 164.5,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 46.26979111367571,
+          "y": 165.0,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t21",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r22",
           "shape_type": "ELLIPSE",
-          "x": 83.2757461050202,
-          "y": 232.87,
-          "width": 22,
-          "height": 22,
+          "x": 87.2757461050202,
+          "y": 236.87,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35436,50 +34633,37 @@
           "slide": "walk4",
           "id": "r23",
           "shape_type": "ELLIPSE",
-          "x": 85.2757461050202,
-          "y": 234.87,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 88.2757461050202,
+          "y": 237.87,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t24",
           "text": "3",
-          "x": 78.0757461050202,
-          "y": 230.17000000000002,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 81.0757461050202,
+          "y": 230.67000000000002,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t24",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r25",
           "shape_type": "ELLIPSE",
-          "x": 287.6071759953837,
-          "y": 323.62,
-          "width": 22,
-          "height": 22,
+          "x": 291.6071759953837,
+          "y": 327.62,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35487,50 +34671,37 @@
           "slide": "walk4",
           "id": "r26",
           "shape_type": "ELLIPSE",
-          "x": 289.6071759953837,
-          "y": 325.62,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 292.6071759953837,
+          "y": 328.62,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t27",
           "text": "4",
-          "x": 282.40717599538374,
-          "y": 320.92,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 285.40717599538374,
+          "y": 321.42,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t27",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r28",
           "shape_type": "ELLIPSE",
-          "x": 287.6071759953837,
-          "y": 369.15999999999997,
-          "width": 22,
-          "height": 22,
+          "x": 291.6071759953837,
+          "y": 373.15999999999997,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35538,50 +34709,37 @@
           "slide": "walk4",
           "id": "r29",
           "shape_type": "ELLIPSE",
-          "x": 289.6071759953837,
-          "y": 371.15999999999997,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 292.6071759953837,
+          "y": 374.15999999999997,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t30",
           "text": "5",
-          "x": 282.40717599538374,
-          "y": 366.46,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 285.40717599538374,
+          "y": 366.96,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t30",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r31",
           "shape_type": "ELLIPSE",
-          "x": 287.1976941719562,
-          "y": 405.79,
-          "width": 22,
-          "height": 22,
+          "x": 291.1976941719562,
+          "y": 409.79,
+          "width": 14,
+          "height": 14,
           "background_color": "#FFFFFF"
         },
         {
@@ -35589,100 +34747,63 @@
           "slide": "walk4",
           "id": "r32",
           "shape_type": "ELLIPSE",
-          "x": 289.1976941719562,
-          "y": 407.79,
-          "width": 18,
-          "height": 18,
-          "background_color": "#14213D"
+          "x": 292.1976941719562,
+          "y": 410.79,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t33",
           "text": "6",
-          "x": 281.9976941719562,
-          "y": 403.09000000000003,
-          "width": 32.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 284.9976941719562,
+          "y": 403.59000000000003,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t33",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-shape",
           "slide": "walk4",
           "id": "r34",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 135.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
+          "x": 476.98182342758224,
+          "y": 141.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
-          "op": "add-shape",
+          "op": "add-textbox",
           "slide": "walk4",
-          "id": "r35",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 137.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "id": "t35",
+          "text": "1",
+          "x": 469.78182342758225,
+          "y": 133.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t36",
-          "text": "1",
-          "x": 470.78182342758225,
-          "y": 133.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#FFFFFF",
-          "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t36",
-          "start": 0,
-          "end": 1,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "walk4",
-          "id": "t37",
           "text": "Three tabs",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 130.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -35691,14 +34812,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 10,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t37",
+          "element": "t36",
           "start": 0,
           "end": 10,
           "bold": true
@@ -35706,11 +34827,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t38",
+          "id": "t37",
           "text": "Overview, Ingredients and How it was made; other close meals sit under Overview.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 149.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -35719,14 +34840,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t38",
+          "element": "t37",
           "start": 0,
           "end": 80,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t38",
+          "element": "t37",
           "start": 10,
           "end": 21,
           "bold": true,
@@ -35735,7 +34856,7 @@
         {
           "op": "add-line",
           "slide": "walk4",
-          "id": "l39",
+          "id": "l38",
           "x": 476.98182342758224,
           "y": 186.5,
           "width": 442.01817657241776,
@@ -35746,62 +34867,38 @@
         {
           "op": "add-shape",
           "slide": "walk4",
-          "id": "r40",
+          "id": "r39",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 190.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk4",
-          "id": "r41",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 192.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 476.98182342758224,
+          "y": 196.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t42",
+          "id": "t40",
           "text": "2",
-          "x": 470.78182342758225,
-          "y": 188.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 469.78182342758225,
+          "y": 188.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t42",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t43",
+          "id": "t41",
           "text": "Where the calories come from",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 185.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -35810,14 +34907,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 28,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t43",
+          "element": "t41",
           "start": 0,
           "end": 28,
           "bold": true
@@ -35825,11 +34922,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t44",
+          "id": "t42",
           "text": "Each ingredient's share of the meal, with its served portion.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 204.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -35838,7 +34935,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t44",
+          "element": "t42",
           "start": 0,
           "end": 61,
           "line_spacing": 135
@@ -35846,7 +34943,7 @@
         {
           "op": "add-line",
           "slide": "walk4",
-          "id": "l45",
+          "id": "l43",
           "x": 476.98182342758224,
           "y": 241.5,
           "width": 442.01817657241776,
@@ -35857,62 +34954,38 @@
         {
           "op": "add-shape",
           "slide": "walk4",
-          "id": "r46",
+          "id": "r44",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 245.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk4",
-          "id": "r47",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 247.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 476.98182342758224,
+          "y": 251.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t48",
+          "id": "t45",
           "text": "3",
-          "x": 470.78182342758225,
-          "y": 243.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 469.78182342758225,
+          "y": 243.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t48",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t49",
+          "id": "t46",
           "text": "Source tags",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 240.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -35921,14 +34994,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t49",
+          "element": "t46",
           "start": 0,
           "end": 11,
           "bold": true
@@ -35936,11 +35009,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t50",
+          "id": "t47",
           "text": "Estimated or reference, ingredient by ingredient.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 259.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -35949,14 +35022,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t50",
+          "element": "t47",
           "start": 0,
           "end": 49,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t50",
+          "element": "t47",
           "start": 0,
           "end": 9,
           "bold": true,
@@ -35964,7 +35037,7 @@
         },
         {
           "op": "style-text",
-          "element": "t50",
+          "element": "t47",
           "start": 13,
           "end": 22,
           "bold": true,
@@ -35973,7 +35046,7 @@
         {
           "op": "add-line",
           "slide": "walk4",
-          "id": "l51",
+          "id": "l48",
           "x": 476.98182342758224,
           "y": 296.5,
           "width": 442.01817657241776,
@@ -35984,62 +35057,38 @@
         {
           "op": "add-shape",
           "slide": "walk4",
-          "id": "r52",
+          "id": "r49",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 300.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk4",
-          "id": "r53",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 302.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 476.98182342758224,
+          "y": 306.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t54",
+          "id": "t50",
           "text": "4",
-          "x": 470.78182342758225,
-          "y": 298.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 469.78182342758225,
+          "y": 298.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t54",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t55",
+          "id": "t51",
           "text": "Estimated total",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 295.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -36048,14 +35097,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 15,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t51",
           "start": 0,
           "end": 15,
           "bold": true
@@ -36063,11 +35112,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t56",
+          "id": "t52",
           "text": "$24.50 from a local price list.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 314.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -36076,14 +35125,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t56",
+          "element": "t52",
           "start": 0,
           "end": 31,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t56",
+          "element": "t52",
           "start": 0,
           "end": 6,
           "bold": true,
@@ -36092,7 +35141,7 @@
         {
           "op": "add-line",
           "slide": "walk4",
-          "id": "l57",
+          "id": "l53",
           "x": 476.98182342758224,
           "y": 351.5,
           "width": 442.01817657241776,
@@ -36103,62 +35152,38 @@
         {
           "op": "add-shape",
           "slide": "walk4",
-          "id": "r58",
+          "id": "r54",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 355.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk4",
-          "id": "r59",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 357.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 476.98182342758224,
+          "y": 361.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t60",
+          "id": "t55",
           "text": "5",
-          "x": 470.78182342758225,
-          "y": 353.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 469.78182342758225,
+          "y": 353.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t60",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t61",
+          "id": "t56",
           "text": "Copy or print",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 350.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -36167,14 +35192,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 13,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t61",
+          "element": "t56",
           "start": 0,
           "end": 13,
           "bold": true
@@ -36182,11 +35207,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t62",
+          "id": "t57",
           "text": "The list goes to your phone or onto paper.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 369.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -36195,7 +35220,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t62",
+          "element": "t57",
           "start": 0,
           "end": 42,
           "line_spacing": 135
@@ -36203,7 +35228,7 @@
         {
           "op": "add-line",
           "slide": "walk4",
-          "id": "l63",
+          "id": "l58",
           "x": 476.98182342758224,
           "y": 406.5,
           "width": 442.01817657241776,
@@ -36214,62 +35239,38 @@
         {
           "op": "add-shape",
           "slide": "walk4",
-          "id": "r64",
+          "id": "r59",
           "shape_type": "ELLIPSE",
-          "x": 475.98182342758224,
-          "y": 410.0,
-          "width": 24,
-          "height": 24,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "walk4",
-          "id": "r65",
-          "shape_type": "ELLIPSE",
-          "x": 477.98182342758224,
-          "y": 412.0,
-          "width": 20,
-          "height": 20,
-          "background_color": "#14213D"
+          "x": 476.98182342758224,
+          "y": 416.0,
+          "width": 12,
+          "height": 12,
+          "background_color": "#B8452E"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t66",
+          "id": "t60",
           "text": "6",
-          "x": 470.78182342758225,
-          "y": 408.3,
-          "width": 34.4,
-          "height": 27.9,
-          "font_size": 10,
+          "x": 469.78182342758225,
+          "y": 408.8,
+          "width": 26.4,
+          "height": 26.4,
+          "font_size": 8,
           "font_family": "Google Sans",
           "color": "#FFFFFF",
           "bold": true,
-          "alignment": "center"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t66",
-          "start": 0,
-          "end": 1,
-          "bold": true
+          "alignment": "center",
+          "content_alignment": "MIDDLE"
         },
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t67",
+          "id": "t61",
           "text": "How was it?",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 405.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -36278,14 +35279,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 11,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t67",
+          "element": "t61",
           "start": 0,
           "end": 11,
           "bold": true
@@ -36293,11 +35294,11 @@
         {
           "op": "add-textbox",
           "slide": "walk4",
-          "id": "t68",
+          "id": "t62",
           "text": "A 1 to 5 star rating and a note, saved with the plan.",
-          "x": 501.78182342758225,
+          "x": 489.78182342758225,
           "y": 424.8,
-          "width": 424.41817657241774,
+          "width": 436.41817657241774,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -36306,7 +35307,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t68",
+          "element": "t62",
           "start": 0,
           "end": 53,
           "line_spacing": 135
