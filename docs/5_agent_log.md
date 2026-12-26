@@ -8786,3 +8786,29 @@ second link already shown above it. Portrait architecture: the four planning sta
 and the client and API columns are wider, so the boxes fill instead of leaving white below.
 Landscape: bigger plates (38 mm), the rings at 30 mm with 18 pt centre text, results bars at 42 mm and
 app shots at 44 mm to make room for the author line. Both render with no automated problems.
+
+## 2026-12-19 — Claude — Tuna Pasta Salad rounding, body-temperature default, branch cleanup
+
+Mike asked for three things; he said no Codex review is needed for this PR.
+
+**Tuna Pasta Salad (DEC-46).** Reproduced the workout check's miss: from 356 to 386 kcal
+both margins' answers, rounded to 5 g, missed AMDR (oil 5 g or 10 g where about 7 g was
+solved). When both miss, the programme is now solved in whole 5 g steps
+(`macro_balance.balance_steps`, scipy `milp`). Tried first and dropped: searching the step
+either side of each solved portion, which finds nothing because the fix trims the tuna.
+
+**Body temperature (DEC-47).** With Mike's OK, downloaded the competition's `train.csv`
+(33.8 MB, scratch folder, not committed). Median temperature by whole minute of duration
+replaces the fixed 37 °C; a stated temperature is kept.
+
+**Reruns on Mike's Mac:** offline 72 of 72, wider 152 of 152, workouts 144 of 144 (was 143),
+pinned USDA 72 of 72 (a clean rerun after a first run with lookup timeouts), pinned USDA wider
+148 of 152 (was 144). Guardrails 5 of 5. `uv run pytest` and the 273 frontend tests pass.
+
+**Cleanup, each item approved by Mike in the thread:** deleted the remote branches of merged
+PRs (`claude/project-thread-171xv5`, `-5ueqmt`, `-dhxlc9`, `-jfq85v`, `-p63pmb`, `-pwgne9`,
+`-vzwau6`, `claude/welcome-mix`), the closed `claude/project-thread-ca10dk` (#64, replaced by
+#65), the local merged `claude/project-thread-u7ncjg`, the local `draft/codex-brand-guidelines`
+(Kitchen green, superseded by DESIGN.md's Market Receipt) and `stash@{0}` (an October agent-log
+snapshot; its one entry not on main reviewed #32, since merged). `showcase/step-6` and
+`docs/99_Archive` no longer existed. `docs/g6-live-acceptance` is kept: PR #62 is open.

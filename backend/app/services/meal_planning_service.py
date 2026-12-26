@@ -1,6 +1,7 @@
 """Orchestrates the multi-agent meal planning workflow."""
 
 import logging
+from collections.abc import Iterator
 from typing import Any, Literal
 
 from pydantic import BaseModel
@@ -21,6 +22,7 @@ from ..core.macro_balance import (
     SHARE_MARGIN,
     IngredientEnergy,
     balance_factors,
+    balance_steps,
     in_amdr,
     macro_percentages,
 )
@@ -251,17 +253,17 @@ class MealPlanningService:
         # steps, possibly by a live provider. Keep a result only if it meets the
         # targets as verified (Codex, 2026-10-18). A miss is retried once with a
         # wider margin, never required up front (Codex, 2026-10-19).
-        for margin in (SHARE_MARGIN, RETRY_SHARE_MARGIN):
-            factors = balance_factors(energies, target, margin)
-            if factors is None:
-                break
+        # If both margins still miss, the programme is solved in whole 5 g steps
+        # (``balance_steps``, DEC-46). A plan that met the targets before never
+        # reaches it, so its portions do not change.
+        grams = [i.base_quantity_grams for i in meal_plan.meal_definition.ingredients]
+        tried = False
+        for portions in self._balance_candidates(grams, energies, target):
+            tried = True
             balanced = [
-                Ingredient(
-                    item_name=ingredient.item_name,
-                    base_quantity_grams=scale_grams(ingredient.base_quantity_grams, factor),
-                )
-                for ingredient, factor in zip(
-                    meal_plan.meal_definition.ingredients, factors, strict=True
+                Ingredient(item_name=ingredient.item_name, base_quantity_grams=portion)
+                for ingredient, portion in zip(
+                    meal_plan.meal_definition.ingredients, portions, strict=True
                 )
             ]
             balanced_nutrition = self.nutrition_agent.calculate_meal_macros(ingredients=balanced)
@@ -276,14 +278,9 @@ class MealPlanningService:
             if record.macros_in_range_after and deviation_after <= CALORIE_TARGET:
                 break
         else:
-            record.outcome = "reverted"
-            return meal_plan, nutrition, record
-        if factors is None:
-            # No solution at all is infeasible; no solution only at the wider
-            # margin, after the narrower one missed, is still a revert.
-            record.outcome = (
-                "reverted" if record.macro_percent_after is not None else "no_feasible_balance"
-            )
+            # No solution at all is infeasible; solutions that all missed once
+            # verified are a revert.
+            record.outcome = "reverted" if tried else "no_feasible_balance"
             return meal_plan, nutrition, record
 
         record.outcome = "rebalanced"
@@ -293,6 +290,28 @@ class MealPlanningService:
             "and fat split."
         )
         return meal_plan, balanced_nutrition, record
+
+    @staticmethod
+    def _balance_candidates(
+        grams: list[int], energies: list[IngredientEnergy], target: float
+    ) -> Iterator[list[int]]:
+        """Portions to verify, in order, until one meets the targets.
+
+        First each margin's solution rounded to the nearest 5 g (DEC-26, DEC-28);
+        then, only if a solution exists, the programme solved in whole 5 g steps
+        (DEC-46). A margin with no solution ends the solving.
+        """
+        solved = []
+        for margin in (SHARE_MARGIN, RETRY_SHARE_MARGIN):
+            factors = balance_factors(energies, target, margin)
+            if factors is None:
+                break
+            solved.append(factors)
+            yield [scale_grams(g, f) for g, f in zip(grams, factors, strict=True)]
+        if solved:
+            portions = balance_steps(grams, energies, target)
+            if portions is not None:
+                yield portions
 
     def _reconcile(
         self,
