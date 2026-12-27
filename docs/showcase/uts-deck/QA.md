@@ -31,3 +31,9 @@ See the [agent workflow](https://github.com/tuannm3812/uts-deck-kit/blob/main/AG
 - **Visual review.** Pages 14, 15, 17, 21 and 22 inspected at 110 dpi. Agenda unchanged (the appendix is not on it).
 - **HTML.** Arrow-key navigation reaches 22 / 22 in output/deck.html.
 - **Update, 23 November 2026.** A6 now ends on pinned USDA foods (PR #61, DEC-42, §7): 72 of 72, wider 144 of 152, no estimated ingredient. Slide 14 and 15 follow it (USDA foods pinned; "Review the 28% meal target" from pending-tasks.md replaces the done pin task; Measured closes with "Check requests it was not tuned on"). Checks clean; pages 14, 15 and 22 inspected.
+
+## 28 December 2026: kit 0.11.0
+
+The owner asked for the 0.11.0 release to be applied to the decks. `kit-pin.json` records kit 0.11.0 (69d6e9f) and engine baebfb1. No slide changes. `output/` is left as it was, because the rebuilt PDF looks the same.
+
+Checked: built and exported on a copy, every page compared as an image with a 0.10.0 build. `check_deck` reports 0 problems, `check_markers` 0 findings and `audit_layout` 10 findings, the same as on 0.10.0. No line runs through a word. Not checked: browser navigation; no external review. Photos, category colours and the slide structure were not added, because finished charts and stories stay as they are.
