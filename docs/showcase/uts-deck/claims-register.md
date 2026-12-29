@@ -27,7 +27,7 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | Benchmark design | 12 × 4 profiles, 6 × 4 limits, 72 requests | docs/7_meal_quality.md §1 | |
 | Results | 10, 41, 47, 72 (gains +31, +6, +25); 49 of 68 then 68 of 68; with 76 recipes, 152 of 152 | docs/7_meal_quality.md §2 | Fixes tuned on the same set |
 | Model size | 0.64 MB | models/calorie_expenditure/metrics.json | |
-| Tests | 662 (570 backend, 92 Streamlit), 97%, 89% floor, 5 CI checks | CI's pytest command on main, 22 November 2026; ci.yml | |
+| Tests | 780 (688 backend, 92 Streamlit), 97%, 89% floor, 5 CI checks | CI run 52451319361 on PR #72 (backend 3.12 job: 780 passed, 96.91%), 29 December 2026; ci.yml | Locally 42 Firestore-emulator tests skip |
 | Plan cost | $24.50 | Local run, 7 November 2026 | Category prices for 4 of 6 items |
 | Next steps | 75–100 recipes | docs/4_next_steps.md §7.9 | |
 | Weight-loss floor | 1,200 and 1,500 kcal | DEC-24 | |
@@ -38,8 +38,8 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | Capture profile | 34, male, 165 cm, 65 kg | slides/captures/2026-11-06-plan.json | |
 | Goal adjustments | +250, −400 kcal; meal 350–850 kcal | calorie_expenditure_agent.py; meal_recommendation_agent.py | |
 | Benchmark counts | 2 of 5 guardrail refusals; 6 recipes given oil | baseline.json; DEC-28 | |
-| Test split | 570 backend, 92 Streamlit | CI pytest command on main, 22 November 2026 | |
-| Milestones | 8 Oct, 11 Oct, 18 Oct, 21 Oct, 7 Nov 2026 | AGENTS.md, Current state | |
+| Test split | 688 backend, 92 Streamlit | CI run 52451319361 on PR #72, 29 December 2026; pytest --collect-only per test folder | |
+| Milestones | 8 Oct, 11 Oct, 18 Oct, 21 Oct, 7 Nov, 22 Nov, 23 Nov, 29 Dec 2026 | AGENTS.md, Current state | 29 Dec is the search test, PR #72 |
 | Recipe example | Tofu Fried Rice from 76 → 30 → 6 → 1 | Retriever on main, 22 November 2026 | |
 | Cover receipt | $7.80, $3.20, $3.50, $3.50, $3.50, $3.00; total $24.50 | slides/captures/2026-11-06-plan.json | Category prices for 4 of 6 |
 | Cover tags | Chicken breast 100 g, cooked rice 220 g, vegetables 115 g | Local run, 6 November 2026 | |
@@ -57,3 +57,10 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | USDA lookup findings | shrimp read 356 kcal per 100 g, really 85; turkey-as-ham match causes 16 of 22 misses | docs/meal_quality/usda_lookup_diagnosis.md; docs/7_meal_quality.md §6 | 19 ingredients with trusted local values never sent |
 | USDA pinned foods | 72 of 72 meeting both targets; wider 144 of 152 (151 within 10%); 0 of 72 with an estimated ingredient, 68 offline; 41 ingredients pinned; median gap 0.4% | docs/7_meal_quality.md §7, DEC-42, PR #61; docs/meal_quality/usda_pinned_baseline.md, usda_pinned_wider.md | Live USDA by ID; misses mostly Hass avocado and store-bought hummus, kept by the owner |
 | People plan | A dietitian checklist of every diet rule, then a usability test with 5 to 8 people; neither has run, ethics to be checked with the supervisor | docs/9_dietitian_review_and_user_tests.md, PR #56 | A plan, not a result |
+| Recipe search test | 80 labelled cravings (28 direct, 28 reworded, 12 with a diet rule, 12 off-menu); right recipe first 50, 56, 56 of 68 and served 49, 52, 52 of 68 (TF-IDF, embeddings, hybrid); 10 of 68 fall back in all three; 11 of 12 off-menu fall back; 75% to 79% of 80 served right, 95% interval -1.2 to +10.0 points | docs/10_retrieval_quality.md, docs/retrieval/comparison.json, DEC-46, PR #72 | Labels written by the developer; small set; embeddings not deployed |
+| Search test date | 29 December 2026 | docs/10_retrieval_quality.md §2 | Run on `main` at 3cd2aed plus PR #72 |
+| Search test by kind | served right: direct 96%, 100%, 100%; reworded 46%, 54%, 50%; diet rule 75%, 75%, 83%; off-menu 92% each (TF-IDF, embeddings, hybrid) | docs/retrieval/comparison.json (by_kind), docs/10_retrieval_quality.md §2 | 28, 28, 12 and 12 cravings |
+| Search test failure example | a vegan's "tacos": 76 recipes, 30 safe, 0 contain "tacos" (Tempeh Taco Bowl is tagged "taco"), so a standard meal is served; 2 of the 10 shared fallbacks are plurals (prawns, tacos) | backend/app/rag/retriever.py on PR #72; retrieval_eval.py output | TF-IDF; the other 8 have no shared word at all |
+| Search test, per craving | served right 60, 63, 63 of 80 (TF-IDF, embeddings, hybrid); 16 of 80 wrong in all three (13 reworded, 2 diet rule, 1 off-menu); of 68 matchable: right 49, 52, 52, wrong recipe 9, 6, 6, standard meal 10 each; 3 wrong recipes become right | docs/retrieval/comparison.json (results), PR #72 | Same 80 labelled cravings |
+| Search on the limits slide | 75% of 80 cravings served the right recipe (TF-IDF, the live version) | scripts/retrieval_eval.py; docs/10_retrieval_quality.md; DEC-46 | Labels written by the developer |
+| Deck date | December 2026 | Cover, rebuilt 29 December 2026 | |

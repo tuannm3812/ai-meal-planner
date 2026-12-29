@@ -49,3 +49,12 @@
 - Supports: 72 of 72, 144 of 152, 0 of 72 with an estimate
 - Limits: live USDA by ID; run on the owner's Mac; Hass avocado and store-bought hummus kept on purpose
 - Slides: usda, limits, next
+
+- Source ID: search-test
+- Author or organisation: this project
+- Title and date: Recipe search test, 80 labelled cravings, three search versions, 29 December 2026, PR #72
+- Path: docs/10_retrieval_quality.md; docs/retrieval/comparison.json; backend/app/evaluation/retrieval_cravings.json; DEC-46
+- Locator: §2 Results and §3 What it shows
+- Supports: 50, 56, 56 of 68 ranked first; 49, 52, 52 served; 10 of 68 wrong fallbacks; 11 of 12 off-menu; 75% to 79%
+- Limits: labels written by the developer before any run; 80 cravings; embeddings are not deployed
+- Slides: search

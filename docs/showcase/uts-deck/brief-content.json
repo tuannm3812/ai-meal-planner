@@ -3,7 +3,7 @@
   "identity": "uts",
   "author": "Manh Tuan (Mike) Nguyen",
   "affiliation": "TD School, University of Technology Sydney",
-  "date": "November 2026",
+  "date": "December 2026",
   "slides": [
     {
       "id": "cover",
@@ -129,7 +129,7 @@
       "chapter_fill": "accent_pale",
       "section": "AGENDA",
       "title": "Agenda",
-      "subtitle": "From the problem, through how it works, to what was measured and what is still open.",
+      "subtitle": "From the problem, through how it works, to what was measured and what is still open, with details in the appendix.",
       "accent": "slate",
       "question": "Which sections are in this deck, and where do they begin?",
       "contents": [
@@ -164,13 +164,8 @@
               "through": "agents"
             },
             {
-              "title": "Calorie target",
+              "title": "Target and meal choice",
               "from": "calories",
-              "through": "calories"
-            },
-            {
-              "title": "Choosing the meal",
-              "from": "choosing",
               "through": "choosing"
             },
             {
@@ -230,7 +225,19 @@
         ],
         "references": []
       },
-      "header_style": "appendix"
+      "header_style": "appendix",
+      "endmatter": [
+        {
+          "title": "Appendix: the app, step by step",
+          "from": "walk1",
+          "through": "walk4"
+        },
+        {
+          "title": "Appendix: workout days, USDA foods and the recipe search test",
+          "from": "workouts",
+          "through": "search_kinds"
+        }
+      ]
     },
     {
       "id": "summary",
@@ -945,7 +952,7 @@
       "topic": "Architecture",
       "accent": "plum",
       "title": "One service, two clients, four agents",
-      "subtitle": "One request through the system, stage by stage.",
+      "subtitle": "One request through the system, in eight steps.",
       "takeaway": "Both clients use the same planning service, and the one trained model is 0.64 MB, so the core path needs no GPU.",
       "question": "What is it made of?",
       "notes": {
@@ -955,7 +962,8 @@
           "Docker, GitHub Actions and the Cloud Run workflow are on the engineering slide. Gemini only writes an optional note, and only with a key.",
           "Both clients use the same planning service, so the logic lives in one place.",
           "The hosted demo runs the same service inside Streamlit.",
-          "Sources: docs/2_architecture.md; pyproject.toml; frontend/package.json."
+          "Sources: docs/2_architecture.md; pyproject.toml; frontend/package.json.",
+          "Four promises hold across the flow: typed JSON, never raw model text; it runs with no keys, and keys only add outside checks; each ingredient shows its source; and a test holds traces to an allowlist so health data stays out. The optional Gemini note is off without a key."
         ],
         "references": [
           "sources.md",
@@ -1081,7 +1089,7 @@
           {
             "key": "plan",
             "title": "Plan",
-            "sub": "MealPlanningService, four agents",
+            "sub": "four agents",
             "tone": "plum"
           },
           {
@@ -1100,14 +1108,14 @@
           "clients": [
             {
               "title": "Streamlit",
-              "text": "Live public demo",
+              "text": "Backup demo",
               "logos": [
                 "streamlit"
               ]
             },
             {
               "title": "React",
-              "text": "Kitchen app, run locally",
+              "text": "Main kitchen app",
               "logos": [
                 "react",
                 "vite",
@@ -1121,8 +1129,9 @@
             "n": 2,
             "title": "validate",
             "bullets": [
-              "API key and rate limit",
-              "typed request and response"
+              "API key or sign-in",
+              "rate limit",
+              "typed JSON"
             ],
             "logos": [
               "fastapi",
@@ -1131,7 +1140,7 @@
           },
           "store": {
             "title": "SQLite",
-            "text": "plan history, local runs",
+            "text": "saved plans and ratings",
             "logos": [
               "sqlite"
             ]
@@ -1141,7 +1150,7 @@
           {
             "n": 3,
             "title": "budget",
-            "text": "trained model estimates the day; the goal sets the meal target",
+            "text": "trained model estimates the day, then the meal target",
             "logos": [
               "scikitlearn"
             ]
@@ -1149,7 +1158,7 @@
           {
             "n": 4,
             "title": "choose",
-            "text": "rules out conflicts, then TF-IDF over 76 recipes; sizes it",
+            "text": "diet rules first, then search over 76 recipes",
             "logos": [
               "scikitlearn"
             ],
@@ -1158,12 +1167,12 @@
           {
             "n": 5,
             "title": "verify",
-            "text": "local tables first; USDA, FatSecret with keys; estimates labelled"
+            "text": "local tables first; USDA with a key"
           },
           {
             "n": 6,
             "title": "balance",
-            "text": "a linear programme keeps macros inside AMDR",
+            "text": "portions adjusted to keep macros in range",
             "logos": [
               "scipy"
             ]
@@ -1179,14 +1188,11 @@
             "n": 8,
             "title": "show",
             "bullets": [
-              "meal, kcal and macro balance",
-              "sources, estimates marked",
-              "shopping list",
-              "optional Gemini note"
+              "meal, calories and macros",
+              "each number's source",
+              "shopping list"
             ],
-            "logos": [
-              "googlegemini"
-            ]
+            "logos": []
           },
           "exits": [
             {
@@ -1200,32 +1206,7 @@
               "tone": "red"
             }
           ]
-        },
-        "guarantees": [
-          {
-            "icon": "fact_check",
-            "title": "Typed JSON",
-            "text": "never raw model text"
-          },
-          {
-            "icon": "verified",
-            "title": "Runs with no keys",
-            "text": "keys only add outside checks"
-          },
-          {
-            "icon": "search",
-            "title": "Estimates labelled",
-            "text": "each ingredient shows its source"
-          },
-          {
-            "icon": "lock",
-            "title": "Health data out of traces",
-            "text": "a test holds traces to an allowlist",
-            "logos": [
-              "opentelemetry"
-            ]
-          }
-        ]
+        }
       }
     },
     {
@@ -1242,7 +1223,7 @@
         "purpose": "Show the production habits.",
         "script": [
           "All six steps on the line run today: the API is live on Cloud Run in Sydney, capped at one instance.",
-          "The last full run, on main on 22 November 2026, passed 662 Python tests at 97% coverage. Five checks run on every pull request.",
+          "CI's run on pull request 72, on 29 December 2026, passed 780 Python tests at 97% coverage. Five checks run on every pull request.",
           "The first real trace reached Cloud Trace on 22 November 2026: one plan request, five stage spans, allowlisted fields only.",
           "Sources: deploy.yml run 45010039893; ci.yml; docs/openapi.json; test_telemetry_redaction.py; local full run, 7 November 2026."
         ],
@@ -1263,7 +1244,7 @@
         {
           "icon": "science",
           "title": "Tests",
-          "text": "662 Python tests",
+          "text": "780 Python tests",
           "file": "backend/tests/",
           "live": true
         },
@@ -1298,13 +1279,13 @@
       ],
       "stats": [
         {
-          "value": "662",
-          "label": "Python tests, all passing: 570 backend, 92 Streamlit",
+          "value": "780",
+          "label": "Python tests, all passing in CI: 688 backend, 92 Streamlit",
           "viz": {
             "kind": "split",
             "parts": [
               [
-                570,
+                688,
                 "#414487"
               ],
               [
@@ -1346,8 +1327,8 @@
       "notes": {
         "purpose": "Put the limits in one place.",
         "script": [
-          "Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet.",
-          "Sources: docs/4_next_steps.md §7; docs/7_meal_quality.md §5 to §7; DEC-31, DEC-42."
+          "Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet. Recipe search was measured on 29 December: it serves the right recipe for 75% of 80 labelled cravings, and the appendix, A7 to A9, shows where it fails.",
+          "Sources: docs/4_next_steps.md §7; docs/7_meal_quality.md §5 to §7; docs/10_retrieval_quality.md; DEC-31, DEC-42, DEC-46."
         ],
         "references": [
           "sources.md",
@@ -1361,6 +1342,7 @@
           "items": [
             "**72 of 72** offline and on USDA data",
             "**144 of 152** in the wider USDA check",
+            "**75%** of 80 cravings find the right recipe",
             "But the checks guided the fixes"
           ],
           "strength": 3,
@@ -1403,8 +1385,8 @@
       "notes": {
         "purpose": "Pair the limits with the work that answers them.",
         "script": [
-          "Foundations first: migrations are done and accounts went live on 23 November, with Google sign-in on Firestore; the API went live on Cloud Run on 22 November, and the workout and USDA runs are in the appendix. Then better inputs. Then testing with people.",
-          "Sources: docs/4_next_steps.md §6 and §7."
+          "Foundations first: migrations are done and accounts went live on 23 November, with Google sign-in on Firestore; the API went live on Cloud Run on 22 November, and the workout and USDA runs are in the appendix. The search test on 29 December found one rule to fix first: a craving word must appear in the recipe, so \"tacos\" misses \"taco\". Then better inputs. Then testing with people.",
+          "Sources: docs/4_next_steps.md §6 and §7; docs/10_retrieval_quality.md."
         ],
         "references": [
           "sources.md",
@@ -1439,6 +1421,10 @@
         {
           "date": "23 Nov",
           "text": "USDA foods pinned, accounts live"
+        },
+        {
+          "date": "29 Dec",
+          "text": "Search test, 80 cravings"
         }
       ],
       "columns": [
@@ -1446,11 +1432,13 @@
           "title": "Now",
           "items": [
             "Use ratings in ranking",
-            "Review the 28% meal target"
+            "Review the 28% meal target",
+            "Fix the search word rule (A8)"
           ],
           "icons": [
             "restaurant",
-            "rice_bowl"
+            "rice_bowl",
+            "search"
           ]
         },
         {
@@ -2026,6 +2014,894 @@
           "sources.md",
           "claims-register.md"
         ]
+      }
+    },
+    {
+      "id": "search_how",
+      "layout": "mp_match",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A7. The search test: 80 cravings with known right answers",
+      "subtitle": "Each craving was labelled with the recipes that would satisfy it before any version of search was run.",
+      "takeaway": "A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.",
+      "question": "How do we know whether search picked the right recipe?",
+      "outcomes": [
+        {
+          "icon": "check_circle",
+          "title": "Direct",
+          "text": "Uses the recipe's words: \"chicken fried rice\", \"turkey chili\".",
+          "count": "28 cravings"
+        },
+        {
+          "icon": "search",
+          "title": "Reworded",
+          "text": "Little word overlap: \"poke bowl\", \"fish and chips\", or misspelt \"samon\".",
+          "count": "28 cravings"
+        },
+        {
+          "icon": "balance",
+          "title": "Diet rule",
+          "text": "A vegan's \"fried rice\" must find **Tofu Fried Rice**, not the chicken one.",
+          "count": "12 cravings"
+        },
+        {
+          "icon": "flag",
+          "title": "Off-menu",
+          "text": "\"pizza\" or \"ice cream\" should get a **standard meal** and a note.",
+          "count": "12 cravings"
+        }
+      ],
+      "notes": {
+        "purpose": "Appendix: how the recipe search test is built and scored.",
+        "script": [
+          "Before comparing search versions, I wrote down the right answers. Each of 80 cravings lists the recipes that would satisfy it, written before any version was run, and the script refuses a label that names a recipe the diet rules forbid.",
+          "There are four kinds: 28 that use the recipe's own words, 28 reworded or misspelt, 12 under a diet rule or health condition, and 12 that nothing on the menu fits.",
+          "A case passes when the right recipe is ranked first and the planner would actually serve it. The example on top shows why that second part matters: a vegan asks for tacos, 30 recipes are safe, the Tempeh Taco Bowl is one of them, but its tags say taco, not tacos, so no recipe shares a craving word and the planner serves a standard meal.",
+          "Sources: docs/10_retrieval_quality.md §1; backend/app/evaluation/retrieval_cravings.json; DEC-46; PR #72."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "match": {
+        "title": "Why one case fails: a vegan asks for \"tacos\"",
+        "craving_label": "CRAVING",
+        "craving": "tacos",
+        "photo": "assets/photos/a7-cauliflower-tacos.jpg",
+        "photo_alt": "A plate of two tacos",
+        "craving_note": "Diet rule: vegan, so **30 of 76** recipes are safe.",
+        "recipe_label": "THE RIGHT RECIPE, SAFE FOR A VEGAN",
+        "recipe": "Tempeh Taco Bowl",
+        "tags": [
+          "taco",
+          "mexican",
+          "rice bowl",
+          "vegan"
+        ],
+        "near_tag": "taco",
+        "mismatch": "\"tacos\" is not \"taco\": no recipe shares a craving word",
+        "result_label": "WHAT THE PLANNER SERVES",
+        "result": "A standard meal",
+        "result_note": "with a note that nothing on the menu matched"
+      }
+    },
+    {
+      "id": "search",
+      "layout": "mp_bench",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A8. Smarter search ranks better, but one rule still limits it",
+      "subtitle": "80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.",
+      "takeaway": "One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.",
+      "question": "Would a better search model pick better meals?",
+      "chart": {
+        "kind": "units",
+        "title": "68 cravings with a right recipe: what each version serves",
+        "total": 68,
+        "keys": [
+          {
+            "label": "Right recipe",
+            "colour": "#22A884"
+          },
+          {
+            "label": "Wrong recipe",
+            "colour": "#414487"
+          },
+          {
+            "label": "Standard meal (fell back)",
+            "colour": "#440154"
+          }
+        ],
+        "bars": [
+          {
+            "label": "TF-IDF",
+            "detail": "keywords, in the app",
+            "parts": [
+              49,
+              9,
+              10
+            ]
+          },
+          {
+            "label": "Embeddings",
+            "detail": "MiniLM sentence model",
+            "parts": [
+              52,
+              6,
+              10
+            ]
+          },
+          {
+            "label": "Hybrid",
+            "detail": "equal mix of both",
+            "parts": [
+              52,
+              6,
+              10
+            ]
+          }
+        ],
+        "note": "The same 10 cravings in every version"
+      },
+      "metrics": [
+        {
+          "icon": "search",
+          "value": "56 of 68",
+          "label": "ranked right first by embeddings, up from **50**: better ranking turns 3 wrong recipes into right ones"
+        },
+        {
+          "icon": "fact_check",
+          "value": "11 of 12",
+          "label": "off-menu cravings correctly fall back; **lamb roast** gets a pork roast"
+        },
+        {
+          "icon": "flag",
+          "value": "75% to 79%",
+          "label": "of all 80 served right; the gain's **95% interval includes zero**"
+        }
+      ],
+      "notes": {
+        "purpose": "Appendix: the first measurement of recipe search itself, and an offline A/B of three versions.",
+        "script": [
+          "The meal-quality benchmark checks the plan, not whether search picked what the person meant. So I labelled 80 cravings with the recipes that would satisfy them: 28 that use the recipe's words, 28 reworded ones such as poke bowl or fish and chips, 12 with a diet rule, and 12 that nothing on the menu fits.",
+          "Then I ran three versions on the same requests: today's keyword search, a sentence-embedding model, and an equal mix. Each square is one of the 68 cravings that has a right recipe. Embeddings put the right recipe first for 56 of 68, up from 50, and turn 3 wrong recipes into right ones: 49 right becomes 52.",
+          "The framed block is what does not move: the same 10 cravings fall back to a standard meal in every version, because a rule that keeps pizza off the menu also requires a craving word to appear in the recipe. Across all 80, 75% to 79% is within chance. That rule is the next thing to change, tested on new cravings it was not tuned on.",
+          "Sources: docs/10_retrieval_quality.md; docs/retrieval/comparison.json; DEC-46; PR #72."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      }
+    },
+    {
+      "id": "search_kinds",
+      "layout": "mp_dotgrid",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A9. 16 cravings are wrong in every version, most of them reworded",
+      "subtitle": "The same 80 cravings, one column each, grouped by kind and sorted so shared misses sit at the right.",
+      "takeaway": "Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.",
+      "question": "Where does each version of search win or lose?",
+      "metrics": [
+        {
+          "icon": "search",
+          "value": "Steak and potatoes",
+          "label": "keywords serve **Steak Salad Bowl**; embeddings find **Steak and Potato Wedges**"
+        },
+        {
+          "icon": "balance",
+          "value": "Low-sodium bowl",
+          "label": "for a chicken rice bowl with high blood pressure, embeddings lose the **low-sodium** recipe; the hybrid keeps it"
+        },
+        {
+          "icon": "flag",
+          "value": "2 of 10",
+          "label": "shared fallbacks are plurals: **prawns** against \"prawn\", **tacos** against \"taco\""
+        }
+      ],
+      "notes": {
+        "purpose": "Appendix: the search test broken down by kind of craving, with examples.",
+        "script": [
+          "Each column is one craving and each row one version of search: a filled dot means that version served the right recipe. Within each kind, the columns are sorted so the misses sit at the right. Direct cravings are almost all filled; 16 of 80 columns are empty in all three rows, and 13 of those are reworded cravings, such as pho, porridge and poke bowl.",
+          "Embeddings win where meaning matters: steak and potatoes gets the potato wedges instead of a steak salad. They also lose one: under high blood pressure, a chicken rice bowl drifts away from the low-sodium recipe, which the hybrid keeps because the keywords still count.",
+          "Two of the ten cravings that fall back in every version are only plurals, prawns and tacos, against recipe tags that say prawn and taco. That is a small fix to try first, before any new model, and it has to be checked on cravings the test was not tuned on.",
+          "Sources: docs/10_retrieval_quality.md §2 and §3; docs/retrieval/comparison.json; DEC-46; PR #72."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "grid": {
+        "title": "Every craving is a column: a filled dot when that version served it right",
+        "rows": [
+          {
+            "label": "TF-IDF",
+            "colour": "#414487",
+            "score": "60"
+          },
+          {
+            "label": "Embeddings",
+            "colour": "#2A788E",
+            "score": "63"
+          },
+          {
+            "label": "Hybrid",
+            "colour": "#22A884",
+            "score": "63"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Direct · 28",
+            "cases": [
+              {
+                "name": "chicken fried rice",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "fried rice",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "salmon",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "burrito bowl",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "chickpea curry",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "tacos",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "overnight oats",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "noodle soup",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "turkey meatballs",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "stir fry",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "pasta",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "omelette",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "pumpkin soup",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "falafel",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "tuna sushi bowl",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "peanut tofu",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "greek chicken",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "turkey chili",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "hummus wrap",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "shrimp noodles",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "cod",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "tempeh",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "couscous",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "beef mushroom rice",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "peanut butter toast",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "scrambled eggs on toast",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "quinoa salad",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "steak and potatoes",
+                "correct": [
+                  false,
+                  true,
+                  true
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Reworded · 28",
+            "cases": [
+              {
+                "name": "fish and chips",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "spaghetti bolognese",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "teriyaki chicken",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "seafood",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "spicy indian food",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "mexican",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "japanese",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "italian",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "a roast dinner",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "brunch",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "burger",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "hamburger",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "eggs",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "post workout meal with lots of protein",
+                "correct": [
+                  false,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "cereal for breakfast",
+                "correct": [
+                  false,
+                  true,
+                  false
+                ]
+              },
+              {
+                "name": "something like pho",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "poke bowl",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "breakfast burrito",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "porridge",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "prawns",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "dal",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "chinese takeaway",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "something warm for a cold night",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "light lunch",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "kebab",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "nachos",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "chiken stirfry",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "samon",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Diet rule · 12",
+            "cases": [
+              {
+                "name": "fried rice (vegan)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "noodles (vegan)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "curry (vegan)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "pasta (vegetarian)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "breakfast (vegan)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "noodles (gluten free)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "tacos (gluten free)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "stir fry (peanut)",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "chicken rice bowl (hypertension)",
+                "correct": [
+                  true,
+                  false,
+                  true
+                ]
+              },
+              {
+                "name": "soup (hypertension)",
+                "correct": [
+                  false,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "tacos (vegan)",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              {
+                "name": "salmon (hypertension)",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Off-menu · 12",
+            "cases": [
+              {
+                "name": "pizza",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "chocolate dessert",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "ice cream",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "cheesecake",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "a milkshake",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "croissant",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "apple pie",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "duck",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "lobster",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "donuts",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "french fries",
+                "correct": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "name": "lamb roast",
+                "correct": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            ]
+          }
+        ],
+        "caption": "**Shaded: wrong in all three versions (16 of 80)**, such as pho, poke bowl, porridge, prawns, dal, kebab, nachos and the misspelt samon. Scores at left are out of 80."
       }
     }
   ],

@@ -8786,3 +8786,36 @@ second link already shown above it. Portrait architecture: the four planning sta
 and the client and API columns are wider, so the boxes fill instead of leaving white below.
 Landscape: bigger plates (38 mm), the rings at 30 mm with 18 pt centre text, results bars at 42 mm and
 app shots at 44 mm to make room for the author line. Both render with no automated problems.
+
+## 2026-12-29 — Claude — Recipe search test and an offline A/B of three search versions
+
+Mike asked for a vector database, a public demo and an A/B test; the plan
+(https://claude.ai/artifact/7fgUhUGpWKkD6BY97GdgXr) starts with a search test because nothing
+measured retrieval. Changed: `backend/app/evaluation/retrieval_cravings.json` (80 labelled
+cravings: 28 direct, 28 paraphrase, 12 constrained, 12 off-menu), `retrieval_quality.py`
+(hit@k, MRR, fallback behaviour, paired bootstrap), `scripts/retrieval_eval.py`,
+`backend="tfidf"`/`"hybrid"` in `MealVectorRetriever`, `test_retrieval_eval.py`,
+`docs/10_retrieval_quality.md`, `docs/retrieval/comparison.json`, DEC-46.
+
+Verified: TF-IDF 75% correct, embeddings and hybrid 79% each (hit@1 74% to 82%); all three wrongly
+fall back on the same 10 cravings, so the DEC-27 gate is the limit. Meal-quality baseline 72 of 72
+and wider check 152 of 152 with TF-IDF; 72 of 72 with embeddings too. `pytest`: 738 passed, 42
+skipped. With `semantic-rag` installed, four TF-IDF retrieval regression tests fail because `auto`
+switches to embeddings; CI does not install it.
+
+## 2026-12-29 — Claude — Deck appendix A7: recipe search test
+
+Mike asked for the search test's results in the deck. Added appendix slide A7 to
+`docs/showcase/uts-deck` (chart of right-recipe-first and right-recipe-served out of 68 for TF-IDF,
+embeddings and hybrid; three numbers; presenter notes), with claims-register and sources rows.
+Verified: 23-page build, `check_deck.py` no problems, page 23 inspected; QA.md has the review.
+
+## 2026-12-29 — Claude — Deck review: stale facts, search in the main story, simpler architecture
+
+Mike said "do all" to the deck review. Changed in `docs/showcase/uts-deck`: test count 780 (CI run
+52451319361 on PR #72), timeline to 29 Dec, cover December 2026; a search line on the limits and
+next-steps slides; slide 12 without the guarantees row and with shorter step text (`mp_arch_flow`
+lays the lanes over the whole body when `guarantees` is absent); the appendix in the agenda's
+endmatter; a CC0 tacos photo on A7's craving card. Verified: 25-page build, `check_deck` no
+problems, `check_markers` 0, `audit_layout` unchanged (page 1 only); image diff against the previous
+commit shows only pages 1, 2, 12 to 15 and 23 changed. QA.md has the review.

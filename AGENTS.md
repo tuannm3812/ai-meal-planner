@@ -168,6 +168,10 @@ the hand-offs by watching the log; its header says how to run it.
   Proposal and brand directions: https://claude.ai/artifact/G6u3yyorQwSTfVoXBoWjnu and
   https://claude.ai/artifact/TVCREvoW1BcsCFTa9ScWSS. The showcase keeps Kitchen green for now.
 
+- 2026-12-29: recipe search is measured on 80 labelled cravings (`scripts/retrieval_eval.py`,
+  `docs/10_retrieval_quality.md`, DEC-46). TF-IDF, still the default, serves the right recipe for
+  75%; embeddings and a hybrid reach 79%, held back by the word-overlap fallback gate (DEC-27).
+
 ## Open risks
 
 - `.streamlit/secrets.toml` is now gitignored (PR #7). Local
