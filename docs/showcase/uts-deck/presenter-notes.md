@@ -253,3 +253,16 @@ Sources: docs/7_meal_quality.md §6 and §7; DEC-41, DEC-42; docs/meal_quality/u
 References:
 - sources.md
 - claims-register.md
+
+## 23. A7. Smarter search ranks better, but one rule still limits it
+
+Appendix: the first measurement of recipe search itself, and an offline A/B of three versions.
+
+The meal-quality benchmark checks the plan, not whether search picked what the person meant. So I labelled 80 cravings with the recipes that would satisfy them: 28 that use the recipe's words, 28 reworded ones such as poke bowl or fish and chips, 12 with a diet rule, and 12 that nothing on the menu fits.
+Then I ran three versions on the same requests: today's keyword search, a sentence-embedding model, and an equal mix. Embeddings put the right recipe first for 56 of 68, up from 50.
+But the right recipe is served only slightly more often, 52 against 49, and across all 80 the gain from 75% to 79% is within chance. The same 10 reworded cravings fall back to a standard meal in every version, because a rule that keeps pizza off the menu also requires a craving word to appear in the recipe. That rule is the next thing to change, tested on new cravings it was not tuned on.
+Sources: docs/10_retrieval_quality.md; docs/retrieval/comparison.json; DEC-46; PR #72.
+
+References:
+- sources.md
+- claims-register.md

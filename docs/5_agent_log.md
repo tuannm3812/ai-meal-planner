@@ -8802,3 +8802,10 @@ fall back on the same 10 cravings, so the DEC-27 gate is the limit. Meal-quality
 and wider check 152 of 152 with TF-IDF; 72 of 72 with embeddings too. `pytest`: 738 passed, 42
 skipped. With `semantic-rag` installed, four TF-IDF retrieval regression tests fail because `auto`
 switches to embeddings; CI does not install it.
+
+## 2026-12-29 — Claude — Deck appendix A7: recipe search test
+
+Mike asked for the search test's results in the deck. Added appendix slide A7 to
+`docs/showcase/uts-deck` (chart of right-recipe-first and right-recipe-served out of 68 for TF-IDF,
+embeddings and hybrid; three numbers; presenter notes), with claims-register and sources rows.
+Verified: 23-page build, `check_deck.py` no problems, page 23 inspected; QA.md has the review.

@@ -371,10 +371,10 @@ Exact face text:
 - "chicken fried rice" gets that recipe, / sized to you.
 - 61 of 72 benchmark plans
 - No close match
-- "pizza" gets a standard meal and a / note saying so.
+- "pizza" gets a standard meal and a note / saying so.
 - 11 of 72 benchmark plans
 - Nothing safe
-- Too many limits: the plan is refused, / not guessed.
+- Too many limits: the plan is refused, not / guessed.
 - 2 of 5 guardrail cases
 - Or a safe swap
 - A coeliac who asks for pasta keeps the / recipe with gluten-free pasta.
@@ -1016,3 +1016,43 @@ Exact face text:
 - plans use an estimated ingredient, down from 68 / offline
 - 144 of 152
 - wider check; most of the 8 misses are Hass / avocado and store-bought hummus, kept on / purpose
+
+## 23. A7. Smarter search ranks better, but one rule still limits it
+
+Layout: mp_bench
+
+Reader question: Would a better search model pick better meals?
+
+Message: One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
+
+Exact face text:
+
+- APPENDIX
+- Recipe search
+- A7. Smarter search ranks better, but one rule still limits it
+- 80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.
+- AI Meal Planner
+- 23
+- TAKEAWAY
+- One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
+- Cravings with a right recipe, out of 68
+- Right recipe served
+- Right recipe ranked first
+- 50
+- 49
+- TF-IDF
+- keywords, in the app
+- 56
+- 52
+- Embeddings
+- MiniLM sentence model
+- 56
+- 52
+- Hybrid
+- equal mix of both
+- 10 of 68
+- fall back in all three, such as porridge, prawns and / pho: a craving word must appear in the recipe
+- 11 of 12
+- off-menu cravings correctly fall back; lamb roast / gets a pork roast
+- 75% to 79%
+- of all 80 served right; the gain's 95% interval / includes zero

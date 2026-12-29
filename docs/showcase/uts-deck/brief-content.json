@@ -2027,6 +2027,89 @@
           "claims-register.md"
         ]
       }
+    },
+    {
+      "id": "search",
+      "layout": "mp_bench",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A7. Smarter search ranks better, but one rule still limits it",
+      "subtitle": "80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.",
+      "takeaway": "One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.",
+      "question": "Would a better search model pick better meals?",
+      "chart": {
+        "kind": "groups",
+        "title": "Cravings with a right recipe, out of 68",
+        "maximum": 68,
+        "keys": [
+          {
+            "label": "Right recipe ranked first",
+            "colour": "#2A788E"
+          },
+          {
+            "label": "Right recipe served",
+            "colour": "#414487"
+          }
+        ],
+        "groups": [
+          {
+            "label": "TF-IDF",
+            "detail": "keywords, in the app",
+            "values": [
+              50,
+              49
+            ]
+          },
+          {
+            "label": "Embeddings",
+            "detail": "MiniLM sentence model",
+            "values": [
+              56,
+              52
+            ]
+          },
+          {
+            "label": "Hybrid",
+            "detail": "equal mix of both",
+            "values": [
+              56,
+              52
+            ]
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "icon": "search",
+          "value": "10 of 68",
+          "label": "fall back in all three, such as **porridge**, **prawns** and **pho**: a craving word must appear in the recipe"
+        },
+        {
+          "icon": "fact_check",
+          "value": "11 of 12",
+          "label": "off-menu cravings correctly fall back; **lamb roast** gets a pork roast"
+        },
+        {
+          "icon": "flag",
+          "value": "75% to 79%",
+          "label": "of all 80 served right; the gain's **95% interval includes zero**"
+        }
+      ],
+      "notes": {
+        "purpose": "Appendix: the first measurement of recipe search itself, and an offline A/B of three versions.",
+        "script": [
+          "The meal-quality benchmark checks the plan, not whether search picked what the person meant. So I labelled 80 cravings with the recipes that would satisfy them: 28 that use the recipe's words, 28 reworded ones such as poke bowl or fish and chips, 12 with a diet rule, and 12 that nothing on the menu fits.",
+          "Then I ran three versions on the same requests: today's keyword search, a sentence-embedding model, and an equal mix. Embeddings put the right recipe first for 56 of 68, up from 50.",
+          "But the right recipe is served only slightly more often, 52 against 49, and across all 80 the gain from 75% to 79% is within chance. The same 10 reworded cravings fall back to a standard meal in every version, because a rule that keeps pizza off the menu also requires a craving word to appear in the recipe. That rule is the next thing to change, tested on new cravings it was not tuned on.",
+          "Sources: docs/10_retrieval_quality.md; docs/retrieval/comparison.json; DEC-46; PR #72."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      }
     }
   ],
   "project_layouts": "project_layouts.py",

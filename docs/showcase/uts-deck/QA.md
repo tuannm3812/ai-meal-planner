@@ -37,3 +37,10 @@ See the [agent workflow](https://github.com/tuannm3812/uts-deck-kit/blob/main/AG
 The owner asked for the 0.11.0 release to be applied to the decks. `kit-pin.json` records kit 0.11.0 (69d6e9f) and engine baebfb1. No slide changes. `output/` is left as it was, because the rebuilt PDF looks the same.
 
 Checked: built and exported on a copy, every page compared as an image with a 0.10.0 build. `check_deck` reports 0 problems, `check_markers` 0 findings and `audit_layout` 10 findings, the same as on 0.10.0. No line runs through a word. Not checked: browser navigation; no external review. Photos, category colours and the slide structure were not added, because finished charts and stories stay as they are.
+
+## Review, 29 December 2026: appendix A7, recipe search
+
+- **Scope.** Mike asked for the search test's output in the appendix. Added A7 (`search`, mp_bench) from PR #72 (docs/10_retrieval_quality.md, DEC-46). No main-deck slide changed.
+- **Evidence.** New rows in claims-register.md (search test, its date) and sources.md (`search-test`). Numbers from docs/retrieval/comparison.json.
+- **Build.** Kit 0.11.0 at 69d6e9f, engine files matching kit-pin.json (copied from the owner's Mac). 23 pages; check_deck reports no problems; check_markers 0 findings; audit_layout's 10 findings are all on page 1 and were there before this change. PDF SHA-256 starts e37b0c691b4bf138.
+- **Visual.** Pages 22 and 23 inspected at 1600 x 900. The first title overflowed its frame; shortened to "A7. Smarter search ranks better, but one rule still limits it".
