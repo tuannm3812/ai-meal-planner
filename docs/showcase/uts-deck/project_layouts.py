@@ -568,16 +568,17 @@ def step_card(L, p, x, y, w, h, colour, n, title, logos_=(), fill=WHITE):
         logo(L, p, lg, x + w - 20 - k * 17, y + 6, 14)
 
 
-def bullets(L, p, items, x, y, w, size=8):
+def bullets(L, p, items, x, y, w, size=8, step=12):
     for k, b in enumerate(items):
-        p.rect(x, y + k * 12 + 4.5, 2.5, 2.5, BODY, 'ELLIPSE')
-        paint(L, p, b, x + 7, y + k * 12, w - 7, size, BODY)
+        p.rect(x, y + k * step + size * .56, 2.5, 2.5, BODY, 'ELLIPSE')
+        paint(L, p, b, x + 7, y + k * step, w - 7, size, BODY)
 
 
 def mp_arch_flow(L, p, slide):
     bottom = band(L, p, slide) - 14
     f = slide['flow']
-    lanes_h = 214
+    # Without the guarantees row the lanes take the whole body, which leaves room to breathe.
+    lanes_h = 214 if f.get('guarantees') else bottom - TOP
     gap = 8
     widths = [128, 132, 420]
     widths.append(W - sum(widths) - 3 * gap)
@@ -602,23 +603,29 @@ def mp_arch_flow(L, p, slide):
     for k, c in enumerate(a['clients']):
         y = cy + 48 + k * (ch + 6)
         L.outlined(p, x + 6, y, wd - 12, ch, WHITE, HAIR, .8)
+        big = ch >= 80
+        oy = y + (ch - 62) / 2 if big else y   # centre logos, name and line in a tall card
         for j, lg in enumerate(c['logos']):
-            logo(L, p, lg, x + 13 + j * 18, y + 8, 14)
-        paint(L, p, c['title'], x + 18, y + 28, wd - 30, 10, INK, True)
-        paint(L, p, c['text'], x + 18, y + 43, wd - 30, 8, BODY)
+            logo(L, p, lg, x + 13 + j * (22 if big else 18), oy + 8, 18 if big else 14)
+        paint(L, p, c['title'], x + 18 - (6 if big else 0), oy + (32 if big else 28), wd - 30, 12 if big else 10, INK, True)
+        paint(L, p, c['text'], x + 18 - (6 if big else 0), oy + (49 if big else 43), wd - 30, 9 if big else 8, BODY)
     p.connector(x + wd - 6, cy + 20, lane['api'][0] + 6, cy + 20)
     # 2 validate, and the local store
     x, wd, ink = lane['api']
     a = f['api']
-    vh = 96
+    vh = 97
     step_card(L, p, x + 6, cy, wd - 12, vh, ink, a['step']['n'], a['step']['title'], a['step']['logos'])
-    bullets(L, p, a['step']['bullets'], x + 14, cy + 26, wd - 28)
+    roomy = lanes_h > 260
+    # roomy bullets: the third lines up with the second plan row's name
+    pitch = (lanes_h - 36 - 6 * 4) / 5 + 6
+    bsize, bstep = (10, (pitch + 7.25 - 26) / 2) if roomy else (8, 12)
+    bullets(L, p, a['step']['bullets'], x + 14, cy + 26, wd - 28, bsize, bstep)
     st = a['store']
     sy = cy + vh + 24
     L.outlined(p, x + 6, sy, wd - 12, TOP + lanes_h - 8 - sy, WHITE, HAIR, .8)
     logo(L, p, st['logos'][0], x + 13, sy + 8, 14)
     paint(L, p, st['title'], x + 32, sy + 9, wd - 46, 10, INK, True)
-    paint(L, p, st['text'], x + 13, sy + 28, wd - 26, 8, BODY)
+    paint(L, p, st['text'], x + 13, sy + 28, wd - 26, bsize, BODY)
     p.line(x + wd / 2, cy + vh, x + wd / 2, sy, BODY, .75, dash='DASH')
     p.connector(x + wd - 6, cy + 20, lane['plan'][0] + 6, cy + 20)
     # 3 to 7: the planning service, one row per step
@@ -630,7 +637,10 @@ def mp_arch_flow(L, p, slide):
     for k, r in enumerate(rows):
         y = cy + k * (rh + rg)
         step_card(L, p, x + 6, y, wd - 12, rh, ink, r['n'], r['title'], r.get('logos', ()))
-        paint(L, p, r['text'], x + 92, y + 8.6, wd - 140, 8, BODY)
+        if rh >= 40:   # tall rows: the text sits under the step's name
+            paint(L, p, r['text'], x + 32, y + 26, wd - 64, 10, BODY)
+        else:
+            paint(L, p, r['text'], x + 92, y + 8.6, wd - 140, 8, BODY)
         if k < len(rows) - 1:
             p.connector(x + 20, y + rh, x + 20, y + rh + rg)
         if r.get('exit'):
@@ -660,10 +670,12 @@ def mp_arch_flow(L, p, slide):
     sy8 = ey0 + 2 * (eh + 6) + 4
     sh = TOP + lanes_h - 8 - sy8
     step_card(L, p, x + 6, sy8, wd - 12, sh, ink, s8['n'], s8['title'], s8['logos'])
-    bullets(L, p, s8['bullets'], x + 14, sy8 + 26, wd - 28)
+    bullets(L, p, s8['bullets'], x + 14, sy8 + 28, wd - 28, bsize, bstep)
     last = row_mid(len(rows) - 1)
     p.connector(px, last, x + 6, last)
     # what the whole flow guarantees
+    if not f.get('guarantees'):
+        return
     gy = TOP + lanes_h + 8
     gh = bottom - gy
     p.rect(LEFT, gy, W, gh, CARD)
@@ -1119,16 +1131,22 @@ def mp_match(L, p, slide):
     p.rect(LEFT, TOP, W, fh, pale(slide))
     put(L, p, m['title'], LEFT + 14, TOP + 10, 600, 12, 'ink', True)
     cy = TOP + 58
-    # 1. The craving.
-    put(L, p, m['craving_label'], LEFT + 14, cy - 16, 170, 8, 'body')
-    L.outlined(p, LEFT + 14, cy, 150, 40, WHITE, INK, 1.2)
-    paint(L, p, m['craving'], LEFT + 14, cy + 9, 150, 16, INK, True, 'center')
-    inked(L, p, m['craving_note'], LEFT + 14, cy + 48, 170, 9)
-    p.line(LEFT + 176, cy + 20, LEFT + 236, cy + 20, BODY, 1.2, end_arrow='TRIANGLE')
+    # 1. The craving, as a menu card with a photo of the dish.
+    ch = 64
+    put(L, p, m['craving_label'], LEFT + 14, cy - 16, 180, 8, 'body')
+    L.outlined(p, LEFT + 14, cy, 180, ch, WHITE, INK, 1.2)
+    if m.get('photo'):
+        img(L, p, m['photo'], m.get('photo_alt', m['craving']), LEFT + 20, cy + 6, 69.33, 52)
+        paint(L, p, m['craving'], LEFT + 95, cy + 22, 93, 16, INK, True, 'center')
+    else:
+        paint(L, p, m['craving'], LEFT + 14, cy + 22, 180, 16, INK, True, 'center')
+    inked(L, p, m['craving_note'], LEFT + 14, cy + 72, 230, 9)
+    mid = cy + ch / 2
+    p.line(LEFT + 202, mid, LEFT + 246, mid, BODY, 1.2, end_arrow='TRIANGLE')
     # 2. The recipe that should have matched, with its tags.
-    rx, rw = LEFT + 246, 300
+    rx, rw = LEFT + 256, 280
     put(L, p, m['recipe_label'], rx, cy - 16, rw, 8, 'body')
-    L.outlined(p, rx, cy, rw, 64, WHITE, HAIR, .8)
+    L.outlined(p, rx, cy, rw, ch, WHITE, HAIR, .8)
     put(L, p, m['recipe'], rx + 12, cy + 8, rw - 24, 12, 'ink', True)
     tx = rx + 12
     for t in m['tags']:
@@ -1137,15 +1155,15 @@ def mp_match(L, p, slide):
         L.outlined(p, tx, cy + 32, tw, 20, ACCENT['plum'][1] if hit else CARD, CORAL if hit else HAIR, 1 if hit else .6)
         paint(L, p, t, tx, cy + 36.5, tw, 9, CORAL if hit else INK, True, 'center')
         tx += tw + 6
-    paint(L, p, m['mismatch'], rx, cy + 72, rw, 10, CORAL, True)
-    p.line(rx + rw + 10, cy + 20, rx + rw + 70, cy + 20, BODY, 1.2, end_arrow='TRIANGLE')
+    paint(L, p, m['mismatch'], rx, cy + 72, rw + 40, 10, CORAL, True)
+    p.line(rx + rw + 10, mid, rx + rw + 60, mid, BODY, 1.2, end_arrow='TRIANGLE')
     # 3. What the planner serves.
-    sx = rx + rw + 80
+    sx = rx + rw + 70
     sw = RIGHT - 14 - sx
     put(L, p, m['result_label'], sx, cy - 16, sw, 8, 'body')
-    L.outlined(p, sx, cy, sw, 40, WHITE, CORAL, 1.2)
-    paint(L, p, m['result'], sx, cy + 11, sw, 12, CORAL, True, 'center')
-    inked(L, p, m['result_note'], sx, cy + 48, sw, 9)
+    L.outlined(p, sx, cy, sw, ch, WHITE, CORAL, 1.2)
+    paint(L, p, m['result'], sx, cy + 23, sw, 12, CORAL, True, 'center')
+    inked(L, p, m['result_note'], sx, cy + 72, sw, 9)
     outcome_cards(L, p, slide, TOP + fh + 14, bottom)
 
 

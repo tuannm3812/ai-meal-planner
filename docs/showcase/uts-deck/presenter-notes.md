@@ -137,6 +137,7 @@ Docker, GitHub Actions and the Cloud Run workflow are on the engineering slide. 
 Both clients use the same planning service, so the logic lives in one place.
 The hosted demo runs the same service inside Streamlit.
 Sources: docs/2_architecture.md; pyproject.toml; frontend/package.json.
+Four promises hold across the flow: typed JSON, never raw model text; it runs with no keys, and keys only add outside checks; each ingredient shows its source; and a test holds traces to an allowlist so health data stays out. The optional Gemini note is off without a key.
 
 References:
 - sources.md
@@ -147,7 +148,7 @@ References:
 Show the production habits.
 
 All six steps on the line run today: the API is live on Cloud Run in Sydney, capped at one instance.
-The last full run, on main on 22 November 2026, passed 662 Python tests at 97% coverage. Five checks run on every pull request.
+CI's run on pull request 72, on 29 December 2026, passed 780 Python tests at 97% coverage. Five checks run on every pull request.
 The first real trace reached Cloud Trace on 22 November 2026: one plan request, five stage spans, allowlisted fields only.
 Sources: deploy.yml run 45010039893; ci.yml; docs/openapi.json; test_telemetry_redaction.py; local full run, 7 November 2026.
 
@@ -159,8 +160,8 @@ References:
 
 Put the limits in one place.
 
-Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet.
-Sources: docs/4_next_steps.md §7; docs/7_meal_quality.md §5 to §7; DEC-31, DEC-42.
+Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet. Recipe search was measured on 29 December: it serves the right recipe for 75% of 80 labelled cravings, and the appendix, A7 to A9, shows where it fails.
+Sources: docs/4_next_steps.md §7; docs/7_meal_quality.md §5 to §7; docs/10_retrieval_quality.md; DEC-31, DEC-42, DEC-46.
 
 References:
 - sources.md
@@ -170,8 +171,8 @@ References:
 
 Pair the limits with the work that answers them.
 
-Foundations first: migrations are done and accounts went live on 23 November, with Google sign-in on Firestore; the API went live on Cloud Run on 22 November, and the workout and USDA runs are in the appendix. Then better inputs. Then testing with people.
-Sources: docs/4_next_steps.md §6 and §7.
+Foundations first: migrations are done and accounts went live on 23 November, with Google sign-in on Firestore; the API went live on Cloud Run on 22 November, and the workout and USDA runs are in the appendix. The search test on 29 December found one rule to fix first: a craving word must appear in the recipe, so "tacos" misses "taco". Then better inputs. Then testing with people.
+Sources: docs/4_next_steps.md §6 and §7; docs/10_retrieval_quality.md.
 
 References:
 - sources.md

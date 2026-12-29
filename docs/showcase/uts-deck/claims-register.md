@@ -27,7 +27,7 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | Benchmark design | 12 × 4 profiles, 6 × 4 limits, 72 requests | docs/7_meal_quality.md §1 | |
 | Results | 10, 41, 47, 72 (gains +31, +6, +25); 49 of 68 then 68 of 68; with 76 recipes, 152 of 152 | docs/7_meal_quality.md §2 | Fixes tuned on the same set |
 | Model size | 0.64 MB | models/calorie_expenditure/metrics.json | |
-| Tests | 662 (570 backend, 92 Streamlit), 97%, 89% floor, 5 CI checks | CI's pytest command on main, 22 November 2026; ci.yml | |
+| Tests | 780 (688 backend, 92 Streamlit), 97%, 89% floor, 5 CI checks | CI run 52451319361 on PR #72 (backend 3.12 job: 780 passed, 96.91%), 29 December 2026; ci.yml | Locally 42 Firestore-emulator tests skip |
 | Plan cost | $24.50 | Local run, 7 November 2026 | Category prices for 4 of 6 items |
 | Next steps | 75–100 recipes | docs/4_next_steps.md §7.9 | |
 | Weight-loss floor | 1,200 and 1,500 kcal | DEC-24 | |
@@ -38,8 +38,8 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | Capture profile | 34, male, 165 cm, 65 kg | slides/captures/2026-11-06-plan.json | |
 | Goal adjustments | +250, −400 kcal; meal 350–850 kcal | calorie_expenditure_agent.py; meal_recommendation_agent.py | |
 | Benchmark counts | 2 of 5 guardrail refusals; 6 recipes given oil | baseline.json; DEC-28 | |
-| Test split | 570 backend, 92 Streamlit | CI pytest command on main, 22 November 2026 | |
-| Milestones | 8 Oct, 11 Oct, 18 Oct, 21 Oct, 7 Nov 2026 | AGENTS.md, Current state | |
+| Test split | 688 backend, 92 Streamlit | CI run 52451319361 on PR #72, 29 December 2026; pytest --collect-only per test folder | |
+| Milestones | 8 Oct, 11 Oct, 18 Oct, 21 Oct, 7 Nov, 22 Nov, 23 Nov, 29 Dec 2026 | AGENTS.md, Current state | 29 Dec is the search test, PR #72 |
 | Recipe example | Tofu Fried Rice from 76 → 30 → 6 → 1 | Retriever on main, 22 November 2026 | |
 | Cover receipt | $7.80, $3.20, $3.50, $3.50, $3.50, $3.00; total $24.50 | slides/captures/2026-11-06-plan.json | Category prices for 4 of 6 |
 | Cover tags | Chicken breast 100 g, cooked rice 220 g, vegetables 115 g | Local run, 6 November 2026 | |
@@ -62,3 +62,5 @@ They measure plans against fixed targets, not users. AMDR is a daily reference a
 | Search test by kind | served right: direct 96%, 100%, 100%; reworded 46%, 54%, 50%; diet rule 75%, 75%, 83%; off-menu 92% each (TF-IDF, embeddings, hybrid) | docs/retrieval/comparison.json (by_kind), docs/10_retrieval_quality.md §2 | 28, 28, 12 and 12 cravings |
 | Search test failure example | a vegan's "tacos": 76 recipes, 30 safe, 0 contain "tacos" (Tempeh Taco Bowl is tagged "taco"), so a standard meal is served; 2 of the 10 shared fallbacks are plurals (prawns, tacos) | backend/app/rag/retriever.py on PR #72; retrieval_eval.py output | TF-IDF; the other 8 have no shared word at all |
 | Search test, per craving | served right 60, 63, 63 of 80 (TF-IDF, embeddings, hybrid); 16 of 80 wrong in all three (13 reworded, 2 diet rule, 1 off-menu); of 68 matchable: right 49, 52, 52, wrong recipe 9, 6, 6, standard meal 10 each; 3 wrong recipes become right | docs/retrieval/comparison.json (results), PR #72 | Same 80 labelled cravings |
+| Search on the limits slide | 75% of 80 cravings served the right recipe (TF-IDF, the live version) | scripts/retrieval_eval.py; docs/10_retrieval_quality.md; DEC-46 | Labels written by the developer |
+| Deck date | December 2026 | Cover, rebuilt 29 December 2026 | |

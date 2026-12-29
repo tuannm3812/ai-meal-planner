@@ -22,7 +22,7 @@ Exact face text:
 - tested recipes; no LLM needed
 - Live
 - on Cloud Run, with Google sign-in
-- November 2026
+- December 2026
 - Chicken breast, 100 g
 - Estimated
 - Cooked rice, 220 g
@@ -69,10 +69,8 @@ Exact face text:
 - The flow
 - 6
 - Four agents
-- 7
-- Calorie target
-- 8
-- Choosing the meal
+- 7–8
+- Target and meal choice
 - 9
 - Nutrition
 - 3
@@ -91,6 +89,11 @@ Exact face text:
 - Limits
 - 15
 - Next steps
+- AFTER THE MAIN SECTIONS
+- Appendix: the app, step by step
+- 17–20
+- Appendix: workout days, USDA foods and the recipe search test
+- 21–25
 - AI Meal Planner
 - 2
 
@@ -545,7 +548,7 @@ Exact face text:
 - EVIDENCE
 - Architecture
 - One service, two clients, four agents
-- One request through the system, stage by stage.
+- One request through the system, in eight steps.
 - AI Meal Planner
 - 12
 - TAKEAWAY
@@ -555,34 +558,35 @@ Exact face text:
 - API
 - FastAPI
 - Plan
-- MealPlanningService, four agents
+- four agents
 - Answer
 - for the person
 - 1
 - ask
 - profile and craving
 - Streamlit
-- Live public demo
+- Backup demo
 - React
-- Kitchen app, run locally
+- Main kitchen app
 - 2
 - validate
-- API key and rate limit
-- typed request and / response
+- API key or sign-in
+- rate limit
+- typed JSON
 - SQLite
-- plan history, local runs
+- saved plans and ratings
 - 3
 - budget
-- trained model estimates the day; the goal sets the meal target
+- trained model estimates the day, then the meal target
 - 4
 - choose
-- rules out conflicts, then TF-IDF over 76 recipes; sizes it
+- diet rules first, then search over 76 recipes
 - 5
 - verify
-- local tables first; USDA, FatSecret with keys; estimates labelled
+- local tables first; USDA with a key
 - 6
 - balance
-- a linear programme keeps macros inside AMDR
+- portions adjusted to keep macros in range
 - 7
 - shop
 - store items, else category prices
@@ -592,18 +596,9 @@ Exact face text:
 - no plan, not a guess
 - 8
 - show
-- meal, kcal and macro balance
-- sources, estimates marked
+- meal, calories and macros
+- each number's source
 - shopping list
-- optional Gemini note
-- Typed JSON
-- never raw model text
-- Runs with no keys
-- keys only add outside checks
-- Estimates labelled
-- each ingredient shows its source
-- Health data out of traces
-- a test holds traces to an allowlist
 
 ## 13. Built like a product, not a notebook
 
@@ -632,7 +627,7 @@ Exact face text:
 - CI fails on any drift
 - docs/openapi.json
 - Tests
-- 662 Python tests
+- 780 Python tests
 - backend/tests/
 - Security
 - API keys, rate limits
@@ -646,8 +641,8 @@ Exact face text:
 - Tracing
 - Health data kept out
 - core/telemetry.py
-- 662
-- Python tests, all passing: 570 backend, 92 Streamlit
+- 780
+- Python tests, all passing in CI: 688 backend, 92 Streamlit
 - 97%
 - coverage, and CI fails below an 89% floor
 - 5
@@ -678,6 +673,7 @@ Exact face text:
 - Measured
 - •  72 of 72 offline and on USDA data
 - •  144 of 152 in the wider USDA check
+- •  75% of 80 cravings find the right recipe
 - •  But the checks guided the fixes
 - CLOSES IT
 - Check requests it was not tuned on
@@ -730,9 +726,12 @@ Exact face text:
 - 76 recipes, Cloud Run, / workout check
 - 23 Nov
 - USDA foods pinned, / accounts live
+- 29 Dec
+- Search test, 80 cravings
 - NOW
 - Use ratings in ranking
 - Review the 28% meal target
+- Fix the search word rule (A8)
 - NEXT
 - Connect live store prices
 - Ask a dietitian to review the rules
@@ -1038,7 +1037,7 @@ Exact face text:
 - Why one case fails: a vegan asks for "tacos"
 - CRAVING
 - tacos
-- Diet rule: vegan, so 30 of 76 recipes are / safe.
+- Diet rule: vegan, so 30 of 76 recipes are safe.
 - THE RIGHT RECIPE, SAFE FOR A VEGAN
 - Tempeh Taco Bowl
 - taco
