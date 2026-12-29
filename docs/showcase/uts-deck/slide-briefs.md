@@ -1017,7 +1017,47 @@ Exact face text:
 - 144 of 152
 - wider check; most of the 8 misses are Hass / avocado and store-bought hummus, kept on / purpose
 
-## 23. A7. Smarter search ranks better, but one rule still limits it
+## 23. A7. The search test: 80 cravings with known right answers
+
+Layout: mp_choosing
+
+Reader question: How do we know whether search picked the right recipe?
+
+Message: A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
+
+Exact face text:
+
+- APPENDIX
+- Recipe search
+- A7. The search test: 80 cravings with known right answers
+- Each craving was labelled with the recipes that would satisfy it before any version of search was run.
+- AI Meal Planner
+- 23
+- TAKEAWAY
+- A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
+- Why one case fails: a vegan asks for "tacos"
+- All recipes
+- 76
+- Safe for a vegan
+- 30
+- Contain the word "tacos"
+- 0: the recipe says "taco"
+- Served
+- A standard meal
+- Direct
+- Uses the recipe's words: "chicken fried / rice", "turkey chili".
+- 28 cravings
+- Reworded
+- Little word overlap: "poke bowl", "fish / and chips", or misspelt "samon".
+- 28 cravings
+- Diet rule
+- A vegan's "fried rice" must find Tofu / Fried Rice, not the chicken one.
+- 12 cravings
+- Off-menu
+- "pizza" or "ice cream" should get a / standard meal and a note.
+- 12 cravings
+
+## 24. A8. Smarter search ranks better, but one rule still limits it
 
 Layout: mp_bench
 
@@ -1029,10 +1069,10 @@ Exact face text:
 
 - APPENDIX
 - Recipe search
-- A7. Smarter search ranks better, but one rule still limits it
+- A8. Smarter search ranks better, but one rule still limits it
 - 80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.
 - AI Meal Planner
-- 23
+- 24
 - TAKEAWAY
 - One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
 - Cravings with a right recipe, out of 68
@@ -1056,3 +1096,52 @@ Exact face text:
 - off-menu cravings correctly fall back; lamb roast / gets a pork roast
 - 75% to 79%
 - of all 80 served right; the gain's 95% interval / includes zero
+
+## 25. A9. Reworded cravings are the weak spot for every version
+
+Layout: mp_bench
+
+Reader question: Where does each version of search win or lose?
+
+Message: Every version is near-perfect on direct cravings; reworded ones stay near half, so the next fix is the matching rule.
+
+Exact face text:
+
+- APPENDIX
+- Recipe search
+- A9. Reworded cravings are the weak spot for every version
+- The same 80 cravings by kind: the share served right by each version of search.
+- AI Meal Planner
+- 25
+- TAKEAWAY
+- Every version is near-perfect on direct cravings; reworded ones stay near half, so the next fix is the matching rule.
+- Served right, % of each kind
+- Hybrid
+- Embeddings
+- TF-IDF (in the app)
+- 96
+- 100
+- 100
+- Direct
+- 28 cravings
+- 46
+- 54
+- 50
+- Reworded
+- 28 cravings
+- 75
+- 75
+- 83
+- Diet rule
+- 12 cravings
+- 92
+- 92
+- 92
+- Off-menu
+- 12 cravings
+- Steak and potatoes
+- keywords serve Steak Salad Bowl; embeddings / find Steak and Potato Wedges
+- Low-sodium bowl
+- for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the / hybrid keeps it
+- 2 of 10
+- shared fallbacks are plurals: prawns against / "prawn", tacos against "taco"
