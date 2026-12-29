@@ -135,5 +135,1127 @@
       "candidate_only": 3,
       "baseline_only": 0
     }
-  }
+  },
+  "results": [
+    {
+      "craving": "chicken fried rice",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "fried rice",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "salmon",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "burrito bowl",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "chickpea curry",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "steak and potatoes",
+      "kind": "direct",
+      "correct": {
+        "tfidf": false,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "tacos",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "overnight oats",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "noodle soup",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "turkey meatballs",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "stir fry",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "pasta",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "omelette",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "pumpkin soup",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "falafel",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "tuna sushi bowl",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "peanut tofu",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "greek chicken",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "turkey chili",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "hummus wrap",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "shrimp noodles",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "cod",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "tempeh",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "couscous",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "beef mushroom rice",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "peanut butter toast",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "scrambled eggs on toast",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "quinoa salad",
+      "kind": "direct",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "something like pho",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "poke bowl",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "fish and chips",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "spaghetti bolognese",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "teriyaki chicken",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "breakfast burrito",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "porridge",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "prawns",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "seafood",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "dal",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "spicy indian food",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "mexican",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "chinese takeaway",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "japanese",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "italian",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "a roast dinner",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "brunch",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "something warm for a cold night",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "light lunch",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "post workout meal with lots of protein",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "burger",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "hamburger",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "kebab",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "eggs",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "cereal for breakfast",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": true,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "nachos",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "chiken stirfry",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "samon",
+      "kind": "paraphrase",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "fried rice (vegan)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "noodles (vegan)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "tacos (vegan)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "curry (vegan)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "pasta (vegetarian)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "breakfast (vegan)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "salmon (hypertension)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "chicken rice bowl (hypertension)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": false,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "soup (hypertension)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": false,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "noodles (gluten free)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "tacos (gluten free)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "stir fry (peanut)",
+      "kind": "constrained",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "pizza",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "chocolate dessert",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "ice cream",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "cheesecake",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "a milkshake",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "croissant",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "apple pie",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "lamb roast",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      },
+      "falls_back": {
+        "tfidf": false,
+        "embeddings": false,
+        "hybrid": false
+      }
+    },
+    {
+      "craving": "duck",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "lobster",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "donuts",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    },
+    {
+      "craving": "french fries",
+      "kind": "off_menu",
+      "correct": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      },
+      "falls_back": {
+        "tfidf": true,
+        "embeddings": true,
+        "hybrid": true
+      }
+    }
+  ]
 }

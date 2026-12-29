@@ -991,7 +991,7 @@ def mp_bench(L, p, slide):
     chart_key(L, p, c['keys'], LEFT + 14, TOP + 28, lw - 28)
     base = bottom - 50
     top = TOP + 62
-    (bench_stack if c['kind'] == 'stack' else bench_groups)(L, p, c, LEFT + 14, top, lw - 28, base)
+    {'stack': bench_stack, 'units': bench_units}.get(c['kind'], bench_groups)(L, p, c, LEFT + 14, top, lw - 28, base)
     x0 = LEFT + lw + 18
     w = RIGHT - x0
     mets = slide['metrics']
@@ -1004,6 +1004,151 @@ def mp_bench(L, p, slide):
         inked(L, p, m['label'], x0 + 50, y + 38, w - 64, 10)
 
 
+# -- appendix: recipe search -------------------------------------------------------------------
+CORAL = ACCENT['plum'][0]
+
+
+def bench_units(L, p, c, x, top, w, base):
+    """One square per case, two rows deep, in key order; the last key lines up across bars."""
+    bars = c['bars']
+    colours = [k['colour'] for k in c['keys']]
+    lw = 118
+    cols = (c['total'] + 1) // 2
+    step = (w - lw - 8) / cols
+    sq = step - 2.4
+    bh = (base - top) / len(bars)
+    gx = x + lw
+    last_col = None
+    for i, b in enumerate(bars):
+        y = top + i * bh + 14
+        put(L, p, b['label'], x, y, lw - 8, 10, 'ink', True)
+        put(L, p, b['detail'], x, y + 15, lw - 8, 8, 'body')
+        unit = 0
+        for k, n in enumerate(b['parts']):
+            first = unit // 2
+            for _ in range(n):
+                col, row = divmod(unit, 2)
+                p.rect(gx + col * step, y + row * step, sq, sq, colours[k])
+                unit += 1
+            if n:
+                span = (unit - 1) // 2 - first + 1
+                put(L, p, str(n), gx + first * step, y - 15, span * step, 9, 'ink', True, 'center')
+            if k == len(b['parts']) - 1:
+                last_col = first
+    # The last segment sits at the same columns in every bar: frame it once, across all bars.
+    note = c.get('note')
+    if note and last_col is not None:
+        fx = gx + last_col * step - 3
+        fw = (cols - last_col) * step + 3.6
+        y0 = top + 14 - 18
+        y1 = top + (len(bars) - 1) * bh + 14 + 2 * step + 4
+        L.outlined(p, fx, y0, fw, y1 - y0, 'transparent', CORAL, 1.2)
+        paint(L, p, note, fx + fw - 220, y1 + 6, 220, 9, CORAL, True, 'right')
+
+
+def mp_dotgrid(L, p, slide):
+    """Every case is a column of dots, one per version: filled when it was right, a ring when not.
+
+    Cases every version got wrong sit at the right of their group under a pale coral band.
+    """
+    bottom = band(L, p, slide) - 14
+    g = slide['grid']
+    ph = 160
+    p.rect(LEFT, TOP, W, ph, pale(slide))
+    put(L, p, g['title'], LEFT + 14, TOP + 10, 520, 12, 'ink', True)
+    lw = 128
+    groups = g['groups']
+    n = sum(len(gr['cases']) for gr in groups)
+    gap = 14
+    x0 = LEFT + 14 + lw
+    step = (RIGHT - 14 - x0 - gap * (len(groups) - 1)) / n
+    d = min(step - 1.6, 7.4)
+    rows = g['rows']
+    ry = TOP + 68
+    rh = 22
+    for r, row in enumerate(rows):
+        put(L, p, row['label'], LEFT + 14, ry + r * rh - 4, lw - 46, 10, 'ink', True)
+        paint(L, p, row['score'], LEFT + lw - 34, ry + r * rh - 4, 40, 10, row['colour'], True, 'right')
+    x = x0
+    for gr in groups:
+        put(L, p, gr['label'], x, TOP + 40, len(gr['cases']) * step + 30, 9, 'ink', True)
+        for case in gr['cases']:
+            cx = x + step / 2
+            if not any(case['correct']):
+                p.rect(x, ry - 8, step, rh * len(rows), ACCENT['plum'][1])
+            for r, ok in enumerate(case['correct']):
+                cy = ry + r * rh + 4
+                colour = rows[r]['colour']
+                if ok:
+                    p.rect(cx - d / 2, cy - d / 2, d, d, colour, 'ELLIPSE')
+                else:
+                    L.outlined(p, cx - d / 2, cy - d / 2, d, d, 'transparent', colour, 1.1, 'ELLIPSE')
+            x += step
+        x += gap
+    ly = ry + rh * len(rows) + 4
+    inked(L, p, g['caption'], LEFT + 14, ly, W - 28, 9)
+    mets = slide['metrics']
+    y = TOP + ph + 14
+    cw = (W - 16 * (len(mets) - 1)) / len(mets)
+    for i, m in enumerate(mets):
+        cx = LEFT + i * (cw + 16)
+        card(p, cx, y, cw, bottom - y, accent(slide), rule='left')
+        dot_icon(L, p, m['icon'], ACCENT[accent(slide)][0], cx + 12, y + 11, 22)
+        put(L, p, m['value'], cx + 44, y + 12, cw - 56, 12, 'ink', True)
+        inked(L, p, m['label'], cx + 14, y + 38, cw - 28, 10)
+
+
+def outcome_cards(L, p, slide, y, bottom):
+    outcomes = slide['outcomes']
+    gap = 16
+    w = (W - gap * (len(outcomes) - 1)) / len(outcomes)
+    for i, o in enumerate(outcomes):
+        x = LEFT + i * (w + gap)
+        card(p, x, y, w, bottom - y, accent(slide))
+        dot_icon(L, p, o['icon'], ACCENT[accent(slide)][0], x + 14, y + 12, 22)
+        put(L, p, o['title'], x + 40, y + 15, w - 52, 12, 'ink', True)
+        inked(L, p, o['text'], x + 14, y + 42, w - 28, 10)
+        put(L, p, o['count'], x + 14, bottom - 12 - need(L, o['count'], w - 28, 12, True), w - 28, 12, 'ink', True)
+
+
+def mp_match(L, p, slide):
+    """One failing case drawn as the match it misses: craving chip, recipe tags, what is served."""
+    bottom = band(L, p, slide) - 14
+    m = slide['match']
+    fh = 150
+    p.rect(LEFT, TOP, W, fh, pale(slide))
+    put(L, p, m['title'], LEFT + 14, TOP + 10, 600, 12, 'ink', True)
+    cy = TOP + 58
+    # 1. The craving.
+    put(L, p, m['craving_label'], LEFT + 14, cy - 16, 170, 8, 'body')
+    L.outlined(p, LEFT + 14, cy, 150, 40, WHITE, INK, 1.2)
+    paint(L, p, m['craving'], LEFT + 14, cy + 9, 150, 16, INK, True, 'center')
+    inked(L, p, m['craving_note'], LEFT + 14, cy + 48, 170, 9)
+    p.line(LEFT + 176, cy + 20, LEFT + 236, cy + 20, BODY, 1.2, end_arrow='TRIANGLE')
+    # 2. The recipe that should have matched, with its tags.
+    rx, rw = LEFT + 246, 300
+    put(L, p, m['recipe_label'], rx, cy - 16, rw, 8, 'body')
+    L.outlined(p, rx, cy, rw, 64, WHITE, HAIR, .8)
+    put(L, p, m['recipe'], rx + 12, cy + 8, rw - 24, 12, 'ink', True)
+    tx = rx + 12
+    for t in m['tags']:
+        tw = L.metrics.fonts[(True, False)].getlength(t) / 120 * 9 + 18
+        hit = t == m['near_tag']
+        L.outlined(p, tx, cy + 32, tw, 20, ACCENT['plum'][1] if hit else CARD, CORAL if hit else HAIR, 1 if hit else .6)
+        paint(L, p, t, tx, cy + 36.5, tw, 9, CORAL if hit else INK, True, 'center')
+        tx += tw + 6
+    paint(L, p, m['mismatch'], rx, cy + 72, rw, 10, CORAL, True)
+    p.line(rx + rw + 10, cy + 20, rx + rw + 70, cy + 20, BODY, 1.2, end_arrow='TRIANGLE')
+    # 3. What the planner serves.
+    sx = rx + rw + 80
+    sw = RIGHT - 14 - sx
+    put(L, p, m['result_label'], sx, cy - 16, sw, 8, 'body')
+    L.outlined(p, sx, cy, sw, 40, WHITE, CORAL, 1.2)
+    paint(L, p, m['result'], sx, cy + 11, sw, 12, CORAL, True, 'center')
+    inked(L, p, m['result_note'], sx, cy + 48, sw, 9)
+    outcome_cards(L, p, slide, TOP + fh + 14, bottom)
+
+
 LAYOUTS = {f.__name__: f for f in (mp_arch_flow, mp_cover, mp_agenda, mp_close, mp_summary, mp_problem, mp_flow, mp_agents, mp_calories, mp_choosing, mp_nutrition,
                                    mp_good, mp_results, mp_architecture, mp_engineering, mp_limits, mp_next, mp_walk,
-                                   mp_bench)}
+                                   mp_bench, mp_dotgrid, mp_match)}

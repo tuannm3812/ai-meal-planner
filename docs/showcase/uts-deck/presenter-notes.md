@@ -272,19 +272,19 @@ References:
 Appendix: the first measurement of recipe search itself, and an offline A/B of three versions.
 
 The meal-quality benchmark checks the plan, not whether search picked what the person meant. So I labelled 80 cravings with the recipes that would satisfy them: 28 that use the recipe's words, 28 reworded ones such as poke bowl or fish and chips, 12 with a diet rule, and 12 that nothing on the menu fits.
-Then I ran three versions on the same requests: today's keyword search, a sentence-embedding model, and an equal mix. Embeddings put the right recipe first for 56 of 68, up from 50.
-But the right recipe is served only slightly more often, 52 against 49, and across all 80 the gain from 75% to 79% is within chance. The same 10 reworded cravings fall back to a standard meal in every version, because a rule that keeps pizza off the menu also requires a craving word to appear in the recipe. That rule is the next thing to change, tested on new cravings it was not tuned on.
+Then I ran three versions on the same requests: today's keyword search, a sentence-embedding model, and an equal mix. Each square is one of the 68 cravings that has a right recipe. Embeddings put the right recipe first for 56 of 68, up from 50, and turn 3 wrong recipes into right ones: 49 right becomes 52.
+The framed block is what does not move: the same 10 cravings fall back to a standard meal in every version, because a rule that keeps pizza off the menu also requires a craving word to appear in the recipe. Across all 80, 75% to 79% is within chance. That rule is the next thing to change, tested on new cravings it was not tuned on.
 Sources: docs/10_retrieval_quality.md; docs/retrieval/comparison.json; DEC-46; PR #72.
 
 References:
 - sources.md
 - claims-register.md
 
-## 25. A9. Reworded cravings are the weak spot for every version
+## 25. A9. 16 cravings are wrong in every version, most of them reworded
 
 Appendix: the search test broken down by kind of craving, with examples.
 
-Split by kind, every version is near-perfect when the craving uses the recipe's words, and all three serve the right recipe for only about half of the reworded cravings: 46% for keywords, 54% for embeddings and 50% for the hybrid.
+Each column is one craving and each row one version of search: a filled dot means that version served the right recipe. Within each kind, the columns are sorted so the misses sit at the right. Direct cravings are almost all filled; 16 of 80 columns are empty in all three rows, and 13 of those are reworded cravings, such as pho, porridge and poke bowl.
 Embeddings win where meaning matters: steak and potatoes gets the potato wedges instead of a steak salad. They also lose one: under high blood pressure, a chicken rice bowl drifts away from the low-sodium recipe, which the hybrid keeps because the keywords still count.
 Two of the ten cravings that fall back in every version are only plurals, prawns and tacos, against recipe tags that say prawn and taco. That is a small fix to try first, before any new model, and it has to be checked on cravings the test was not tuned on.
 Sources: docs/10_retrieval_quality.md §2 and §3; docs/retrieval/comparison.json; DEC-46; PR #72.

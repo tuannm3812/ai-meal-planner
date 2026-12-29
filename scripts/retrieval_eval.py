@@ -139,6 +139,17 @@ def main(argv: list[str] | None = None) -> int:
                     "hybrid_weight": args.hybrid_weight,
                     "summaries": [dataclasses.asdict(s) for s in summaries],
                     "comparisons": comparisons,
+                    "results": [
+                        {
+                            "craving": row.case.label,
+                            "kind": row.case.kind,
+                            "correct": {n: rows_by_backend[n][i].correct for n in rows_by_backend},
+                            "falls_back": {
+                                n: rows_by_backend[n][i].falls_back for n in rows_by_backend
+                            },
+                        }
+                        for i, row in enumerate(baseline)
+                    ],
                 },
                 indent=2,
             )

@@ -1019,7 +1019,7 @@ Exact face text:
 
 ## 23. A7. The search test: 80 cravings with known right answers
 
-Layout: mp_choosing
+Layout: mp_match
 
 Reader question: How do we know whether search picked the right recipe?
 
@@ -1036,14 +1036,19 @@ Exact face text:
 - TAKEAWAY
 - A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
 - Why one case fails: a vegan asks for "tacos"
-- All recipes
-- 76
-- Safe for a vegan
-- 30
-- Contain the word "tacos"
-- 0: the recipe says "taco"
-- Served
+- CRAVING
+- tacos
+- Diet rule: vegan, so 30 of 76 recipes are / safe.
+- THE RIGHT RECIPE, SAFE FOR A VEGAN
+- Tempeh Taco Bowl
+- taco
+- mexican
+- rice bowl
+- vegan
+- "tacos" is not "taco": no recipe shares a craving word
+- WHAT THE PLANNER SERVES
 - A standard meal
+- with a note that nothing on the menu matched
 - Direct
 - Uses the recipe's words: "chicken fried / rice", "turkey chili".
 - 28 cravings
@@ -1075,73 +1080,66 @@ Exact face text:
 - 24
 - TAKEAWAY
 - One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
-- Cravings with a right recipe, out of 68
-- Right recipe served
-- Right recipe ranked first
-- 50
-- 49
+- 68 cravings with a right recipe: what each version serves
+- Standard meal (fell back)
+- Wrong recipe
+- Right recipe
 - TF-IDF
 - keywords, in the app
-- 56
-- 52
+- 49
+- 9
+- 10
 - Embeddings
 - MiniLM sentence model
-- 56
 - 52
+- 6
+- 10
 - Hybrid
 - equal mix of both
-- 10 of 68
-- fall back in all three, such as porridge, prawns and / pho: a craving word must appear in the recipe
+- 52
+- 6
+- 10
+- The same 10 cravings in every version
+- 56 of 68
+- ranked right first by embeddings, up from 50: better / ranking turns 3 wrong recipes into right ones
 - 11 of 12
 - off-menu cravings correctly fall back; lamb roast / gets a pork roast
 - 75% to 79%
 - of all 80 served right; the gain's 95% interval / includes zero
 
-## 25. A9. Reworded cravings are the weak spot for every version
+## 25. A9. 16 cravings are wrong in every version, most of them reworded
 
-Layout: mp_bench
+Layout: mp_dotgrid
 
 Reader question: Where does each version of search win or lose?
 
-Message: Every version is near-perfect on direct cravings; reworded ones stay near half, so the next fix is the matching rule.
+Message: Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
 
 Exact face text:
 
 - APPENDIX
 - Recipe search
-- A9. Reworded cravings are the weak spot for every version
-- The same 80 cravings by kind: the share served right by each version of search.
+- A9. 16 cravings are wrong in every version, most of them reworded
+- The same 80 cravings, one column each, grouped by kind and sorted so shared misses sit at the right.
 - AI Meal Planner
 - 25
 - TAKEAWAY
-- Every version is near-perfect on direct cravings; reworded ones stay near half, so the next fix is the matching rule.
-- Served right, % of each kind
-- Hybrid
+- Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
+- Every craving is a column: a filled dot when that version served it right
+- TF-IDF
+- 60
 - Embeddings
-- TF-IDF (in the app)
-- 96
-- 100
-- 100
-- Direct
-- 28 cravings
-- 46
-- 54
-- 50
-- Reworded
-- 28 cravings
-- 75
-- 75
-- 83
-- Diet rule
-- 12 cravings
-- 92
-- 92
-- 92
-- Off-menu
-- 12 cravings
+- 63
+- Hybrid
+- 63
+- Direct · 28
+- Reworded · 28
+- Diet rule · 12
+- Off-menu · 12
+- Shaded: wrong in all three versions (16 of 80), such as pho, poke bowl, porridge, prawns, dal, kebab, nachos and the misspelt samon. Scores at left are out of 80.
 - Steak and potatoes
-- keywords serve Steak Salad Bowl; embeddings / find Steak and Potato Wedges
+- keywords serve Steak Salad Bowl; embeddings find / Steak and Potato Wedges
 - Low-sodium bowl
-- for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the / hybrid keeps it
+- for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the hybrid / keeps it
 - 2 of 10
-- shared fallbacks are plurals: prawns against / "prawn", tacos against "taco"
+- shared fallbacks are plurals: prawns against "prawn", / tacos against "taco"
