@@ -8786,3 +8786,19 @@ second link already shown above it. Portrait architecture: the four planning sta
 and the client and API columns are wider, so the boxes fill instead of leaving white below.
 Landscape: bigger plates (38 mm), the rings at 30 mm with 18 pt centre text, results bars at 42 mm and
 app shots at 44 mm to make room for the author line. Both render with no automated problems.
+
+## 2026-12-29 — Claude — Recipe search test and an offline A/B of three search versions
+
+Mike asked for a vector database, a public demo and an A/B test; the plan
+(https://claude.ai/artifact/7fgUhUGpWKkD6BY97GdgXr) starts with a search test because nothing
+measured retrieval. Changed: `backend/app/evaluation/retrieval_cravings.json` (80 labelled
+cravings: 28 direct, 28 paraphrase, 12 constrained, 12 off-menu), `retrieval_quality.py`
+(hit@k, MRR, fallback behaviour, paired bootstrap), `scripts/retrieval_eval.py`,
+`backend="tfidf"`/`"hybrid"` in `MealVectorRetriever`, `test_retrieval_eval.py`,
+`docs/10_retrieval_quality.md`, `docs/retrieval/comparison.json`, DEC-46.
+
+Verified: TF-IDF 75% correct, embeddings and hybrid 79% each (hit@1 74% to 82%); all three wrongly
+fall back on the same 10 cravings, so the DEC-27 gate is the limit. Meal-quality baseline 72 of 72
+and wider check 152 of 152 with TF-IDF; 72 of 72 with embeddings too. `pytest`: 738 passed, 42
+skipped. With `semantic-rag` installed, four TF-IDF retrieval regression tests fail because `auto`
+switches to embeddings; CI does not install it.

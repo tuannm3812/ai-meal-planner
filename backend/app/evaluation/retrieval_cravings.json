@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "craving": "chicken fried rice",
+      "kind": "direct",
+      "relevant": [
+        "chicken_fried_rice",
+        "pork_fried_rice",
+        "tofu_fried_rice"
+      ]
+    },
+    {
+      "craving": "fried rice",
+      "kind": "direct",
+      "relevant": [
+        "chicken_fried_rice",
+        "pork_fried_rice",
+        "tofu_fried_rice"
+      ]
+    },
+    {
+      "craving": "salmon",
+      "kind": "direct",
+      "relevant": [
+        "salmon_quinoa_plate",
+        "low_sodium_salmon_salad",
+        "salmon_potato_salad",
+        "salmon_noodle_bowl"
+      ]
+    },
+    {
+      "craving": "burrito bowl",
+      "kind": "direct",
+      "relevant": [
+        "vegan_burrito_bowl",
+        "black_bean_burrito_bowl",
+        "pork_burrito_bowl"
+      ]
+    },
+    {
+      "craving": "chickpea curry",
+      "kind": "direct",
+      "relevant": [
+        "chickpea_curry_bowl",
+        "lentil_potato_curry",
+        "cashew_tofu_curry"
+      ]
+    },
+    {
+      "craving": "steak and potatoes",
+      "kind": "direct",
+      "relevant": [
+        "steak_potato_wedges",
+        "beef_potato_hash",
+        "lean_steak_rice_plate"
+      ]
+    },
+    {
+      "craving": "tacos",
+      "kind": "direct",
+      "relevant": [
+        "cod_fish_tacos",
+        "chicken_sweet_potato_tacos",
+        "shrimp_taco_bowl",
+        "tempeh_taco_bowl",
+        "beef_taco_salad"
+      ]
+    },
+    {
+      "craving": "overnight oats",
+      "kind": "direct",
+      "relevant": [
+        "almond_banana_overnight_oats",
+        "vegan_oat_bowl",
+        "banana_oat_protein_bowl"
+      ]
+    },
+    {
+      "craving": "noodle soup",
+      "kind": "direct",
+      "relevant": [
+        "tofu_mushroom_noodle_soup",
+        "chicken_soup_bowl"
+      ]
+    },
+    {
+      "craving": "turkey meatballs",
+      "kind": "direct",
+      "relevant": [
+        "turkey_meatball_rice_bowl",
+        "turkey_couscous_meatballs"
+      ]
+    },
+    {
+      "craving": "stir fry",
+      "kind": "direct",
+      "relevant": [
+        "chicken_stir_fry",
+        "cashew_chicken_stir_fry",
+        "pork_stir_fry_noodles",
+        "shrimp_noodle_stir_fry"
+      ]
+    },
+    {
+      "craving": "pasta",
+      "kind": "direct",
+      "relevant": [
+        "turkey_tomato_pasta",
+        "lentil_bolognese_pasta",
+        "turkey_zucchini_pasta",
+        "tuna_pasta_salad"
+      ]
+    },
+    {
+      "craving": "omelette",
+      "kind": "direct",
+      "relevant": [
+        "vegetarian_omelette",
+        "potato_zucchini_frittata"
+      ]
+    },
+    {
+      "craving": "pumpkin soup",
+      "kind": "direct",
+      "relevant": [
+        "pumpkin_lentil_soup",
+        "chicken_pumpkin_soup"
+      ]
+    },
+    {
+      "craving": "falafel",
+      "kind": "direct",
+      "relevant": [
+        "falafel_salad_bowl"
+      ]
+    },
+    {
+      "craving": "tuna sushi bowl",
+      "kind": "direct",
+      "relevant": [
+        "sushi_tuna_bowl",
+        "tuna_rice_bowl"
+      ]
+    },
+    {
+      "craving": "peanut tofu",
+      "kind": "direct",
+      "relevant": [
+        "peanut_tofu_bowl"
+      ]
+    },
+    {
+      "craving": "greek chicken",
+      "kind": "direct",
+      "relevant": [
+        "greek_chicken_bowl",
+        "chicken_hummus_plate"
+      ]
+    },
+    {
+      "craving": "turkey chili",
+      "kind": "direct",
+      "relevant": [
+        "turkey_chili_bowl"
+      ]
+    },
+    {
+      "craving": "hummus wrap",
+      "kind": "direct",
+      "relevant": [
+        "chickpea_hummus_wrap",
+        "chicken_hummus_plate"
+      ]
+    },
+    {
+      "craving": "shrimp noodles",
+      "kind": "direct",
+      "relevant": [
+        "shrimp_noodle_stir_fry"
+      ]
+    },
+    {
+      "craving": "cod",
+      "kind": "direct",
+      "relevant": [
+        "lemon_cod_potato_traybake",
+        "cod_fish_tacos",
+        "ginger_cod_rice_bowl"
+      ]
+    },
+    {
+      "craving": "tempeh",
+      "kind": "direct",
+      "relevant": [
+        "tempeh_quinoa_power_bowl",
+        "tempeh_taco_bowl",
+        "mushroom_tempeh_noodles"
+      ]
+    },
+    {
+      "craving": "couscous",
+      "kind": "direct",
+      "relevant": [
+        "moroccan_chicken_couscous",
+        "shrimp_couscous_bowl",
+        "turkey_couscous_meatballs",
+        "mediterranean_couscous_salad"
+      ]
+    },
+    {
+      "craving": "beef mushroom rice",
+      "kind": "direct",
+      "relevant": [
+        "beef_mushroom_rice_bowl"
+      ]
+    },
+    {
+      "craving": "peanut butter toast",
+      "kind": "direct",
+      "relevant": [
+        "peanut_banana_toast"
+      ]
+    },
+    {
+      "craving": "scrambled eggs on toast",
+      "kind": "direct",
+      "relevant": [
+        "mushroom_egg_toast",
+        "tofu_scramble_toast"
+      ]
+    },
+    {
+      "craving": "quinoa salad",
+      "kind": "direct",
+      "relevant": [
+        "chicken_quinoa_salad",
+        "black_bean_quinoa_salad"
+      ]
+    },
+    {
+      "craving": "something like pho",
+      "kind": "paraphrase",
+      "relevant": [
+        "tofu_mushroom_noodle_soup",
+        "chicken_soup_bowl"
+      ]
+    },
+    {
+      "craving": "poke bowl",
+      "kind": "paraphrase",
+      "relevant": [
+        "sushi_tuna_bowl",
+        "tuna_rice_bowl"
+      ]
+    },
+    {
+      "craving": "fish and chips",
+      "kind": "paraphrase",
+      "relevant": [
+        "lemon_cod_potato_traybake",
+        "cod_fish_tacos"
+      ]
+    },
+    {
+      "craving": "spaghetti bolognese",
+      "kind": "paraphrase",
+      "relevant": [
+        "lentil_bolognese_pasta",
+        "turkey_tomato_pasta"
+      ]
+    },
+    {
+      "craving": "teriyaki chicken",
+      "kind": "paraphrase",
+      "relevant": [
+        "chicken_thigh_rice_bowl"
+      ]
+    },
+    {
+      "craving": "breakfast burrito",
+      "kind": "paraphrase",
+      "relevant": [
+        "egg_breakfast_wrap"
+      ]
+    },
+    {
+      "craving": "porridge",
+      "kind": "paraphrase",
+      "relevant": [
+        "vegan_oat_bowl",
+        "banana_oat_protein_bowl",
+        "almond_banana_overnight_oats"
+      ]
+    },
+    {
+      "craving": "prawns",
+      "kind": "paraphrase",
+      "relevant": [
+        "shrimp_taco_bowl",
+        "shrimp_couscous_bowl",
+        "shrimp_noodle_stir_fry"
+      ]
+    },
+    {
+      "craving": "seafood",
+      "kind": "paraphrase",
+      "relevant": [
+        "shrimp_couscous_bowl",
+        "shrimp_taco_bowl",
+        "shrimp_noodle_stir_fry",
+        "salmon_quinoa_plate",
+        "lemon_cod_potato_traybake",
+        "ginger_cod_rice_bowl"
+      ]
+    },
+    {
+      "craving": "dal",
+      "kind": "paraphrase",
+      "relevant": [
+        "lentil_potato_curry",
+        "pumpkin_lentil_soup",
+        "chickpea_curry_bowl"
+      ]
+    },
+    {
+      "craving": "spicy indian food",
+      "kind": "paraphrase",
+      "relevant": [
+        "chickpea_curry_bowl",
+        "lentil_potato_curry",
+        "cashew_tofu_curry"
+      ]
+    },
+    {
+      "craving": "mexican",
+      "kind": "paraphrase",
+      "relevant": [
+        "vegan_burrito_bowl",
+        "black_bean_burrito_bowl",
+        "pork_burrito_bowl",
+        "shrimp_taco_bowl",
+        "beef_taco_salad",
+        "cod_fish_tacos",
+        "chicken_sweet_potato_tacos",
+        "tempeh_taco_bowl",
+        "black_bean_quinoa_salad"
+      ]
+    },
+    {
+      "craving": "chinese takeaway",
+      "kind": "paraphrase",
+      "relevant": [
+        "chicken_fried_rice",
+        "pork_fried_rice",
+        "tofu_fried_rice",
+        "chicken_stir_fry",
+        "cashew_chicken_stir_fry",
+        "pork_stir_fry_noodles"
+      ]
+    },
+    {
+      "craving": "japanese",
+      "kind": "paraphrase",
+      "relevant": [
+        "sushi_tuna_bowl",
+        "chicken_thigh_rice_bowl"
+      ]
+    },
+    {
+      "craving": "italian",
+      "kind": "paraphrase",
+      "relevant": [
+        "turkey_tomato_pasta",
+        "lentil_bolognese_pasta",
+        "turkey_zucchini_pasta"
+      ]
+    },
+    {
+      "craving": "a roast dinner",
+      "kind": "paraphrase",
+      "relevant": [
+        "pork_sweet_potato_plate",
+        "lemon_cod_potato_traybake",
+        "sweet_potato_chicken_plate"
+      ]
+    },
+    {
+      "craving": "brunch",
+      "kind": "paraphrase",
+      "relevant": [
+        "beef_potato_hash",
+        "potato_zucchini_frittata",
+        "turkey_sweet_potato_hash",
+        "mushroom_egg_toast"
+      ]
+    },
+    {
+      "craving": "something warm for a cold night",
+      "kind": "paraphrase",
+      "relevant": [
+        "pumpkin_lentil_soup",
+        "chicken_pumpkin_soup",
+        "chicken_soup_bowl",
+        "tofu_mushroom_noodle_soup",
+        "turkey_chili_bowl"
+      ]
+    },
+    {
+      "craving": "light lunch",
+      "kind": "paraphrase",
+      "relevant": [
+        "chicken_avocado_salad",
+        "chicken_quinoa_salad",
+        "mediterranean_couscous_salad",
+        "chickpea_hummus_wrap",
+        "chicken_wrap",
+        "falafel_salad_bowl",
+        "black_bean_quinoa_salad",
+        "edamame_noodle_salad"
+      ]
+    },
+    {
+      "craving": "post workout meal with lots of protein",
+      "kind": "paraphrase",
+      "relevant": [
+        "chicken_avocado_salad",
+        "lean_steak_rice_plate",
+        "greek_chicken_bowl",
+        "salmon_quinoa_plate",
+        "tempeh_quinoa_power_bowl",
+        "chicken_quinoa_salad",
+        "sweet_potato_chicken_plate",
+        "turkey_burger_bowl"
+      ]
+    },
+    {
+      "craving": "burger",
+      "kind": "paraphrase",
+      "relevant": [
+        "turkey_burger_bowl"
+      ]
+    },
+    {
+      "craving": "hamburger",
+      "kind": "paraphrase",
+      "relevant": [
+        "turkey_burger_bowl"
+      ]
+    },
+    {
+      "craving": "kebab",
+      "kind": "paraphrase",
+      "relevant": [
+        "greek_chicken_bowl",
+        "chicken_hummus_plate",
+        "falafel_salad_bowl"
+      ]
+    },
+    {
+      "craving": "eggs",
+      "kind": "paraphrase",
+      "relevant": [
+        "vegetarian_omelette",
+        "egg_breakfast_wrap",
+        "mushroom_egg_toast",
+        "potato_zucchini_frittata"
+      ]
+    },
+    {
+      "craving": "cereal for breakfast",
+      "kind": "paraphrase",
+      "relevant": [
+        "vegan_oat_bowl",
+        "banana_oat_protein_bowl",
+        "almond_banana_overnight_oats"
+      ]
+    },
+    {
+      "craving": "nachos",
+      "kind": "paraphrase",
+      "relevant": [
+        "beef_taco_salad",
+        "black_bean_burrito_bowl",
+        "vegan_burrito_bowl"
+      ]
+    },
+    {
+      "craving": "chiken stirfry",
+      "kind": "paraphrase",
+      "relevant": [
+        "chicken_stir_fry",
+        "cashew_chicken_stir_fry"
+      ],
+      "note": "misspelt"
+    },
+    {
+      "craving": "samon",
+      "kind": "paraphrase",
+      "relevant": [
+        "salmon_quinoa_plate",
+        "low_sodium_salmon_salad",
+        "salmon_potato_salad",
+        "salmon_noodle_bowl"
+      ],
+      "note": "misspelt"
+    },
+    {
+      "craving": "fried rice",
+      "kind": "constrained",
+      "relevant": [
+        "tofu_fried_rice"
+      ],
+      "dietary_preferences": [
+        "vegan"
+      ]
+    },
+    {
+      "craving": "noodles",
+      "kind": "constrained",
+      "relevant": [
+        "tofu_noodle_bowl",
+        "edamame_noodle_salad",
+        "tofu_mushroom_noodle_soup",
+        "mushroom_tempeh_noodles"
+      ],
+      "dietary_preferences": [
+        "vegan"
+      ]
+    },
+    {
+      "craving": "tacos",
+      "kind": "constrained",
+      "relevant": [
+        "tempeh_taco_bowl"
+      ],
+      "dietary_preferences": [
+        "vegan"
+      ]
+    },
+    {
+      "craving": "curry",
+      "kind": "constrained",
+      "relevant": [
+        "chickpea_curry_bowl",
+        "lentil_potato_curry",
+        "cashew_tofu_curry"
+      ],
+      "dietary_preferences": [
+        "vegan"
+      ]
+    },
+    {
+      "craving": "pasta",
+      "kind": "constrained",
+      "relevant": [
+        "lentil_bolognese_pasta"
+      ],
+      "dietary_preferences": [
+        "vegetarian"
+      ]
+    },
+    {
+      "craving": "breakfast",
+      "kind": "constrained",
+      "relevant": [
+        "vegan_oat_bowl",
+        "almond_banana_overnight_oats",
+        "tofu_scramble_toast",
+        "peanut_banana_toast"
+      ],
+      "dietary_preferences": [
+        "vegan"
+      ]
+    },
+    {
+      "craving": "salmon",
+      "kind": "constrained",
+      "relevant": [
+        "low_sodium_salmon_salad"
+      ],
+      "health_conditions": [
+        "hypertension"
+      ]
+    },
+    {
+      "craving": "chicken rice bowl",
+      "kind": "constrained",
+      "relevant": [
+        "low_sodium_chicken_bowl"
+      ],
+      "health_conditions": [
+        "hypertension"
+      ]
+    },
+    {
+      "craving": "soup",
+      "kind": "constrained",
+      "relevant": [
+        "chicken_pumpkin_soup"
+      ],
+      "health_conditions": [
+        "hypertension"
+      ]
+    },
+    {
+      "craving": "noodles",
+      "kind": "constrained",
+      "relevant": [
+        "salmon_noodle_bowl",
+        "edamame_noodle_salad",
+        "shrimp_noodle_stir_fry",
+        "mushroom_tempeh_noodles"
+      ],
+      "dietary_restrictions": [
+        "gluten free"
+      ]
+    },
+    {
+      "craving": "tacos",
+      "kind": "constrained",
+      "relevant": [
+        "cod_fish_tacos",
+        "chicken_sweet_potato_tacos",
+        "tempeh_taco_bowl"
+      ],
+      "dietary_restrictions": [
+        "gluten free"
+      ]
+    },
+    {
+      "craving": "stir fry",
+      "kind": "constrained",
+      "relevant": [
+        "cashew_chicken_stir_fry",
+        "chicken_stir_fry",
+        "pork_stir_fry_noodles",
+        "shrimp_noodle_stir_fry"
+      ],
+      "dietary_restrictions": [
+        "peanut"
+      ]
+    },
+    {
+      "craving": "pizza",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "chocolate dessert",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "ice cream",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "cheesecake",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "a milkshake",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "croissant",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "apple pie",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "lamb roast",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "duck",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "lobster",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "donuts",
+      "kind": "off_menu",
+      "relevant": []
+    },
+    {
+      "craving": "french fries",
+      "kind": "off_menu",
+      "relevant": []
+    }
+  ]
+}

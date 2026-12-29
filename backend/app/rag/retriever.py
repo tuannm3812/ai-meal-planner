@@ -39,10 +39,12 @@ class MealVectorRetriever:
         backend: str = "auto",
         embedding_cache_dir: Path | None = None,
         embedding_activation_size: int = 50,
+        hybrid_weight: float = 0.5,
     ):
         self.corpus_path = corpus_path
         self.min_score = min_score
         self.requested_backend = backend
+        self.hybrid_weight = hybrid_weight
         self.active_backend = "tfidf_vector_retriever_v0.1"
         self.meals = load_meal_corpus(corpus_path)
         self.documents = [meal.retrieval_text() for meal in self.meals]
@@ -145,7 +147,12 @@ class MealVectorRetriever:
         embedding_activation_size: int,
     ) -> LocalEmbeddingIndex | None:
         requested_backend = backend.strip().lower()
-        if requested_backend not in {"auto", "sentence-transformers", "sentence_transformers"}:
+        if requested_backend not in {
+            "auto",
+            "sentence-transformers",
+            "sentence_transformers",
+            "hybrid",
+        }:
             return None
         if requested_backend == "auto" and len(self.meals) < embedding_activation_size:
             return None
@@ -157,18 +164,25 @@ class MealVectorRetriever:
         if not index.available:
             return None
         self.active_backend = index.backend_name
+        if requested_backend == "hybrid":
+            self.active_backend = f"hybrid_tfidf_{index.backend_name}"
         return index
 
     def _similarities(self, expanded_query: str) -> np.ndarray:
-        if self.embedding_index:
-            embedding_results = self.embedding_index.search(expanded_query.lower(), len(self.meals))
-            similarities = np.zeros(len(self.meals), dtype="float32")
-            for result in embedding_results:
-                similarities[result.corpus_index] = result.score
-            return similarities
-
         query_vector = self.vectorizer.transform([expanded_query.lower()])
-        return cosine_similarity(query_vector, self.document_matrix).ravel()
+        tfidf = cosine_similarity(query_vector, self.document_matrix).ravel()
+        if not self.embedding_index:
+            return tfidf
+
+        embedding_results = self.embedding_index.search(expanded_query.lower(), len(self.meals))
+        similarities = np.zeros(len(self.meals), dtype="float32")
+        for result in embedding_results:
+            similarities[result.corpus_index] = result.score
+        if self.active_backend.startswith("hybrid"):
+            # A weighted mix: embeddings carry meaning ("poke bowl" near a
+            # tuna rice bowl) and TF-IDF keeps exact words decisive.
+            return self.hybrid_weight * similarities + (1 - self.hybrid_weight) * tfidf
+        return similarities
 
     def best_match(
         self,

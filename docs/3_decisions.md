@@ -859,3 +859,19 @@ look; DEC-38's single tokens file and Icon component stay.
   fills (the primary button, Save meal, coral price tags) now use `accent-fill` #D63C1A
   with white text, 4.65:1. Bright coral #FF5A36 stays for the logo and never carries text.
   This replaces DEC-44's "coral carries ink text".
+
+### DEC-46 — Recipe search is measured on a labelled craving set; TF-IDF stays the default
+
+2026-12-29. Mike asked for a plan towards a vector database, a public demo and an A/B test, and
+agreed to start with the search test and an offline comparison. Nothing measured whether search
+put the right recipe first, so `scripts/retrieval_eval.py` now scores search on 80 labelled
+cravings (`docs/10_retrieval_quality.md`), and `MealVectorRetriever` accepts `backend="tfidf"`
+and `backend="hybrid"` (an equal mix of embedding and TF-IDF similarity) next to the existing
+embedding path, so versions can be compared on the same requests.
+
+Embeddings rank better (hit@1 74% to 82%) but serve the right recipe only slightly more often
+(75% to 79% correct, interval including zero), because DEC-27's word-overlap gate sends the same
+10 paraphrased cravings to the fallback in every version. TF-IDF stays the deployed default and
+`semantic-rag` stays optional. The gate is the next thing to change, measured on a held-out set.
+A database (pgvector) is not needed for 76 recipes; it waits until search quality, not storage,
+justifies it.
