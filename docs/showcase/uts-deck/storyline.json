@@ -1,4 +1,5 @@
 {
+  "reference_style": "linked",
   "title": "AI Meal Planner",
   "identity": "uts",
   "author": "Manh Tuan (Mike) Nguyen",
@@ -1856,7 +1857,9 @@
           "font_family": "Google Sans",
           "color": "#22325A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-3",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1884,7 +1887,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-3",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1917,7 +1922,9 @@
           "font_family": "Google Sans",
           "color": "#22325A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-4",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1945,7 +1952,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-4",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2091,7 +2100,9 @@
           "font_family": "Google Sans",
           "color": "#2448C9",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-5",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2119,7 +2130,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-5",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2152,7 +2165,9 @@
           "font_family": "Google Sans",
           "color": "#2448C9",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-6",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2180,7 +2195,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-6",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2213,7 +2230,9 @@
           "font_family": "Google Sans",
           "color": "#2448C9",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-7",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2241,7 +2260,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-7",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2274,7 +2295,9 @@
           "font_family": "Google Sans",
           "color": "#2448C9",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-8",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2302,7 +2325,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-8",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2335,7 +2360,9 @@
           "font_family": "Google Sans",
           "color": "#2448C9",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-9",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2363,7 +2390,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-9",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2509,7 +2538,9 @@
           "font_family": "Google Sans",
           "color": "#C2361A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-10",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2537,7 +2568,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-10",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2570,7 +2603,9 @@
           "font_family": "Google Sans",
           "color": "#C2361A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-11",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2598,7 +2633,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-11",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2631,7 +2668,9 @@
           "font_family": "Google Sans",
           "color": "#C2361A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-12",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2659,7 +2698,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-12",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2692,7 +2733,9 @@
           "font_family": "Google Sans",
           "color": "#C2361A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-13",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2720,7 +2763,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-13",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2854,7 +2899,9 @@
           "font_family": "Google Sans",
           "color": "#6B4A00",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-14",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2882,7 +2929,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-14",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2915,7 +2964,9 @@
           "font_family": "Google Sans",
           "color": "#6B4A00",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-15",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2943,7 +2994,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
-          "bold": false
+          "bold": false,
+          "href": "#slide-15",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2999,7 +3052,7 @@
           "op": "add-textbox",
           "slide": "agenda",
           "id": "t84",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -3007,13 +3060,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t84",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -3504,7 +3557,7 @@
           "op": "add-textbox",
           "slide": "summary",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -3512,13 +3565,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -6728,7 +6781,7 @@
           "op": "add-textbox",
           "slide": "problem",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -6736,13 +6789,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -8661,7 +8714,7 @@
           "op": "add-textbox",
           "slide": "flow",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -8669,13 +8722,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -9665,7 +9718,7 @@
           "op": "add-textbox",
           "slide": "agents",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -9673,13 +9726,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -12530,7 +12583,7 @@
           "op": "add-textbox",
           "slide": "calories",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -12538,13 +12591,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -13694,7 +13747,7 @@
           "op": "add-textbox",
           "slide": "choosing",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -13702,13 +13755,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -18700,7 +18753,7 @@
           "op": "add-textbox",
           "slide": "nutrition",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -18708,13 +18761,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -20425,7 +20478,7 @@
           "op": "add-textbox",
           "slide": "good",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -20433,13 +20486,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -22498,7 +22551,7 @@
           "op": "add-textbox",
           "slide": "results",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -22506,13 +22559,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -24065,7 +24118,7 @@
           "op": "add-textbox",
           "slide": "architecture",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -24073,13 +24126,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -26712,7 +26765,7 @@
           "op": "add-textbox",
           "slide": "engineering",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -26720,13 +26773,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -28216,7 +28269,7 @@
           "op": "add-textbox",
           "slide": "limits",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -28224,13 +28277,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -29498,7 +29551,7 @@
           "op": "add-textbox",
           "slide": "next",
           "id": "t21",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -29506,13 +29559,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t21",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -31204,7 +31257,7 @@
           "op": "add-textbox",
           "slide": "walk1",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -31212,13 +31265,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -32302,7 +32355,7 @@
           "op": "add-textbox",
           "slide": "walk2",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -32310,13 +32363,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -33384,7 +33437,7 @@
           "op": "add-textbox",
           "slide": "walk3",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -33392,13 +33445,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -34474,7 +34527,7 @@
           "op": "add-textbox",
           "slide": "walk4",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -34482,13 +34535,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -35604,7 +35657,7 @@
           "op": "add-textbox",
           "slide": "workouts",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -35612,13 +35665,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {
@@ -37119,7 +37172,7 @@
           "op": "add-textbox",
           "slide": "usda",
           "id": "t12",
-          "text": "AI Meal Planner",
+          "text": "AI Meal Planner \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -37127,13 +37180,13 @@
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#14213D",
-          "bold": true
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t12",
           "start": 0,
-          "end": 15,
+          "end": 41,
           "line_spacing": 135
         },
         {

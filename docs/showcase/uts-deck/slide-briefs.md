@@ -91,7 +91,7 @@ Exact face text:
 - Limits
 - 15
 - Next steps
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 2
 
 ## 3. One craving, sized to four different people
@@ -112,7 +112,7 @@ Exact face text:
 - One-page summary
 - One craving, sized to four different people
 - Four agents and 76 curated recipes size the same chicken fried rice for each person, with no LLM key needed.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 3
 - TAKEAWAY
 - Plate area shows calories. All figures come from the project's own offline benchmark, not a user study.
@@ -164,7 +164,7 @@ Exact face text:
 - Why it matters
 - Picking a meal is easy; sizing it to you is not
 - Three questions sit between a craving and a meal you can trust.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 4
 - TAKEAWAY
 - The Today lines are this project's framing of the problem, not survey results.
@@ -229,7 +229,7 @@ Exact face text:
 - The flow
 - One craving in, one meal and a shopping list out
 - The React app, shown close up from a local run with no provider keys.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 5
 - TAKEAWAY
 - Details are asked once; after that, one search gives a sized meal, its charts and a shopping list.
@@ -261,7 +261,7 @@ Exact face text:
 - Four agents
 - Four agents work like one kitchen
 - An order comes in, each station does one job, and a planning service runs them in order.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 6
 - TAKEAWAY
 - Meals come from 76 curated recipes, not generation, so the core path needs no LLM key.
@@ -311,7 +311,7 @@ Exact face text:
 - Calorie target
 - From your body to a meal target
 - Worked example: an active woman keeping her weight. Her meal target is 28% of the daily budget.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 7
 - TAKEAWAY
 - The model's R² of 0.996 is for exercise calories only, which add just 3–10% of the day in these plans.
@@ -354,7 +354,7 @@ Exact face text:
 - Choosing the meal
 - Hard limits come first, then a relevant recipe
 - A vegan asks for chicken fried rice: the recipes narrow down to one.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 8
 - TAKEAWAY
 - Safety comes before relevance, and the profile only changes the order of safe, relevant recipes.
@@ -398,7 +398,7 @@ Exact face text:
 - Nutrition
 - Each ingredient is looked up, and estimates are labelled
 - Chicken fried rice from a local run with no USDA or FatSecret keys: 694 kcal against a 691 kcal target.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 9
 - TAKEAWAY
 - Only 3 of 6 ingredients are estimates, but they carry 66% of the calories; with no keys, nothing here is externally verified.
@@ -459,7 +459,7 @@ Exact face text:
 - What good means
 - We defined a good meal before improving one
 - A plan passes only if it clears both tests, on a fixed set of 72 requests run offline.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 10
 - TAKEAWAY
 - At the first run 68 of 72 plans hit calories, but only 10 cleared both tests.
@@ -501,7 +501,7 @@ Exact face text:
 - Results
 - Three fixes took the planner from 10 to 72 of 72
 - Plans meeting both targets on the project's own offline benchmark of 72 requests.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 11
 - TAKEAWAY
 - The 41 to 47 step moved 11 off-menu requests to fallback meals; the fixes were tuned on these 72, so the wider check matters.
@@ -546,7 +546,7 @@ Exact face text:
 - Architecture
 - One service, two clients, four agents
 - One request through the system, stage by stage.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 12
 - TAKEAWAY
 - Both clients use the same planning service, and the one trained model is 0.64 MB, so the core path needs no GPU.
@@ -623,7 +623,7 @@ Exact face text:
 - Engineering
 - Built like a product, not a notebook
 - Six production habits, in the order a change travels through them.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 13
 - TAKEAWAY
 - Health data is kept out of traces by a test, and real traces now reach Cloud Trace.
@@ -671,7 +671,7 @@ Exact face text:
 - Limits
 - What this project does not prove yet
 - The numbers are measured on fixed requests; how people use it is untested.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 14
 - TAKEAWAY
 - A planning aid, not medical advice: plans hit their targets, but nobody has used it yet.
@@ -712,7 +712,7 @@ Exact face text:
 - Next steps
 - What comes next, in priority order
 - How the project got here, and the work still ahead.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 15
 - TAKEAWAY
 - Ratings and better inputs first, then people; each step answers a limit on the previous page.
@@ -774,7 +774,7 @@ Exact face text:
 - First visit
 - A1. First visit: your details, asked once
 - Kept on this device; the Profile page can change them or forget them.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 17
 - 1
 - 2
@@ -815,7 +815,7 @@ Exact face text:
 - Home
 - A2. Home: one search box
 - After the first visit, every plan starts here; the rail on the left reaches every page.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 18
 - 1
 - 2
@@ -856,7 +856,7 @@ Exact face text:
 - Plan page
 - A3. The plan page: what it is and how it fits
 - Chicken Fried Rice for the same profile, after saving it and ticking three items.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 19
 - 1
 - 2
@@ -897,7 +897,7 @@ Exact face text:
 - After the plan
 - A4. Ingredients, the receipt total and your rating
 - The Ingredients tab, the receipt's total and the rating, on the same page.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 20
 - 1
 - 2
@@ -938,7 +938,7 @@ Exact face text:
 - Workout days
 - A5. Workout days: today's workout replaces the usual week
 - Workout check, 22 November 2026: 4 profiles × 6 workouts × 6 cravings, 144 plans, apart from the 72.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 21
 - TAKEAWAY
 - Workout days counted the usual week's exercise twice; budgets now drop by it, and plans still meet their targets.
@@ -987,7 +987,7 @@ Exact face text:
 - USDA data
 - A6. With pinned USDA foods, 72 of 72 plans meet both targets
 - The same 72 requests with ingredient nutrition from USDA FoodData Central, 23 November 2026.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 22
 - TAKEAWAY
 - The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.
