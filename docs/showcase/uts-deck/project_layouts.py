@@ -1167,6 +1167,154 @@ def mp_match(L, p, slide):
     outcome_cards(L, p, slide, TOP + fh + 14, bottom)
 
 
+
+# -- appendix: how recipe search is built, and one request through it ---------------------------
+def rag_box(L, p, b, x, y, w, h, colour, n=None, dashed=False, size=9):
+    """One stage: an optional number badge, a name, a line of text and any logos."""
+    if dashed:
+        L.outlined(p, x, y, w, h, CARD, HAIR, .8)
+    else:
+        L.outlined(p, x, y, w, h, WHITE, colour, .8)
+    if n is not None:
+        badge_n(L, p, n, x + 8, y + 8, colour)
+        paint(L, p, b['title'], x + 30, y + 9, w - 38, 12, INK, True)
+    else:
+        if b.get('icon'):
+            dot_icon(L, p, b['icon'], colour, x + 8, y + 6, 20, 18)
+        paint(L, p, b['title'], x + (32 if b.get('icon') else 10), y + 9, w - 40, 12, BODY if dashed else INK, True)
+    for k, lg in enumerate(b.get('logos', ())):
+        logo(L, p, lg, x + w - 22 - k * 17, y + 8, 14)
+    inked(L, p, b['text'], x + 10, y + 30, w - 20, size)
+
+
+def mp_rag_arch(L, p, slide):
+    """Two lanes: what is built once at start-up, and what runs for every request."""
+    bottom = band(L, p, slide) - 14
+    r = slide['rag']
+    once, each = r['once'], r['each']
+    # Lane 1: built once.
+    h1 = 112
+    p.rect(LEFT, TOP, W, h1, pale(slide))
+    put(L, p, once['title'], LEFT + 14, TOP + 10, 500, 12, 'ink', True)
+    put(L, p, once['sub'], LEFT + 14, TOP + 27, 700, 8, 'body')
+    gap = 30
+    bw = (W - 28 - gap * (len(once['steps']) - 1)) / len(once['steps'])
+    by, bh = TOP + 44, 58
+    for k, b in enumerate(once['steps']):
+        bx = LEFT + 14 + k * (bw + gap)
+        rag_box(L, p, b, bx, by, bw, bh, ACCENT['slate'][0], dashed=b.get('optional', False))
+        if k < len(once['steps']) - 1:
+            nxt = once['steps'][k + 1]
+            p.line(bx + bw + 4, by + bh / 2, bx + bw + gap - 4, by + bh / 2, BODY, 1, dash='DASH' if nxt.get('optional') else None, end_arrow='TRIANGLE')
+    index_x = LEFT + 14 + once.get('index_step', 2) * (bw + gap) + bw / 2
+    # Lane 2: every request.
+    y2 = TOP + h1 + 12
+    h2 = bottom - y2
+    p.rect(LEFT, y2, W, h2, ACCENT['blue'][1])
+    put(L, p, each['title'], LEFT + 14, y2 + 10, 500, 12, 'ink', True)
+    steps = each['steps']
+    outs = each['outcomes']
+    gap2 = 22
+    wide = 1.45   # the outcomes column is wider, so its names stay on one line
+    cw = (W - 28 - gap2 * len(steps)) / (len(steps) + wide)
+    sy = y2 + 34
+    sh = h2 - 34 - 12
+    blue = ACCENT['blue'][0]
+    for k, b in enumerate(steps):
+        bx = LEFT + 14 + k * (cw + gap2)
+        rag_box(L, p, b, bx, sy, cw, sh, blue if b.get('n') else ACCENT['slate'][0], b.get('n'), size=10)
+        p.line(bx + cw + 4, sy + 24, bx + cw + gap2 - 4, sy + 24, BODY, 1, end_arrow='TRIANGLE')
+        if b.get('uses_index'):
+            mid = bx + cw / 2
+            p.line(index_x, by + bh, index_x, y2 - 6, BODY, 1, dash='DASH')
+            p.line(index_x, y2 - 6, mid, y2 - 6, BODY, 1, dash='DASH')
+            p.line(mid, y2 - 6, mid, sy - 4, BODY, 1, dash='DASH', end_arrow='TRIANGLE')
+    ox = LEFT + 14 + len(steps) * (cw + gap2)
+    ow = RIGHT - 14 - ox
+    oh = (sh - 8) / 2
+    gate_x = ox - gap2
+    for k, o in enumerate(outs):
+        oy = sy + k * (oh + 8)
+        ink, tint = LANE_TONE[o['tone']]
+        L.outlined(p, ox, oy, ow, oh, tint, ink, .8)
+        paint(L, p, o['title'], ox + 10, oy + 8, ow - 20, 12, ink, True)
+        inked(L, p, o['text'], ox + 10, oy + 27, ow - 20, 10)
+        if k:
+            p.line(gate_x + 4, sy + 24, gate_x + 12, sy + 24, BODY, 1)
+            p.line(gate_x + 12, sy + 24, gate_x + 12, oy + 24, BODY, 1)
+            p.line(gate_x + 12, oy + 24, ox - 4, oy + 24, BODY, 1, end_arrow='TRIANGLE')
+
+
+def mp_rag_trace(L, p, slide):
+    """One request: the recipes left at each step, how the top scores add up, and what is served."""
+    bottom = band(L, p, slide) - 14
+    t = slide['trace']
+    # 1. The request and the recipes left at each step.
+    fh = 62
+    p.rect(LEFT, TOP, W, fh, pale(slide))
+    put(L, p, t['request_label'], LEFT + 14, TOP + 9, 200, 8, 'body')
+    L.outlined(p, LEFT + 14, TOP + 23, 150, 28, WHITE, INK, 1.2)
+    paint(L, p, t['craving'], LEFT + 14, TOP + 28.9, 150, 12, INK, True, 'center')
+    tw = L.metrics.fonts[(True, False)].getlength(t['diet']) / 120 * 9 + 18
+    L.outlined(p, LEFT + 172, TOP + 27, tw, 20, ACCENT['plum'][1], CORAL, 1)
+    paint(L, p, t['diet'], LEFT + 172, TOP + 31.5, tw, 9, CORAL, True, 'center')
+    fx0 = LEFT + 290
+    stages = t['funnel']
+    fw = (RIGHT - 14 - fx0 - 18 * (len(stages) - 1)) / len(stages)
+    for k, (n, label) in enumerate(stages):
+        x = fx0 + k * (fw + 18)
+        last = k == len(stages) - 1
+        paint(L, p, n, x, TOP + 10, fw, 20, CORAL if last else INK, True, 'center')
+        paint(L, p, label, x, TOP + 38, fw, 9, BODY, False, 'center')
+        if not last:
+            p.line(x + fw - 6, TOP + 23, x + fw + 24, TOP + 23, BODY, 1, end_arrow='TRIANGLE')
+    # 2. How the scores add up.
+    cy0 = TOP + fh + 12
+    cw = 560
+    p.rect(LEFT, cy0, cw, bottom - cy0, CARD)
+    put(L, p, t['chart_title'], LEFT + 14, cy0 + 10, cw - 28, 12, 'ink', True)
+    parts = t['parts']
+    lx = LEFT + 14
+    for k, (name, colour) in enumerate(parts):
+        p.rect(lx, cy0 + 33, 9, 9, colour)
+        paint(L, p, name, lx + 13, cy0 + 32, 160, 9, BODY)
+        lx += 13 + L.metrics.fonts[(False, False)].getlength(name) / 120 * 9 + 18
+    names_w = 150
+    x0 = LEFT + 14 + names_w
+    xmax = LEFT + cw - 60
+    scale = (xmax - x0) / t['max']
+    rows = t['rows']
+    ry0 = cy0 + 56
+    rh = (bottom - 30 - ry0) / len(rows)
+    for k, row in enumerate(rows):
+        y = ry0 + k * rh
+        bh = min(18, rh - 16)
+        paint(L, p, row['name'], LEFT + 14, y + 2, names_w - 8, 10, INK, True)
+        if row.get('note'):
+            paint(L, p, row['note'], LEFT + 14, y + 16, names_w - 8, 8, CORAL if row.get('cut') else BODY)
+        x = x0
+        for v, (_, colour) in zip(row['values'], parts):
+            if v > 0:
+                p.rect(x, y + 2, max(v * scale, 1.2), bh, colour)
+            x += v * scale
+        paint(L, p, row['total'], x + 6, y + 2, 60, 10, INK, True)
+    gx = x0 + t['gate'] * scale
+    p.line(gx, ry0 - 8, gx, bottom - 26, CORAL, 1, dash='DASH')
+    paint(L, p, t['gate_label'], gx + 4, bottom - 24, LEFT + cw - gx - 14, 8, CORAL, True)
+    # 3. What is served.
+    sx = LEFT + cw + 14
+    sw = RIGHT - sx
+    p.rect(sx, cy0, sw, bottom - cy0, WHITE)
+    L.outlined(p, sx, cy0, sw, bottom - cy0, WHITE, V_GREEN, 1.2)
+    p.rect(sx, cy0, sw, 3, V_GREEN)
+    put(L, p, t['served_label'], sx + 14, cy0 + 12, sw - 28, 8, 'body')
+    paint(L, p, t['served'], sx + 14, cy0 + 26, sw - 28, 16, INK, True)
+    y = cy0 + 52
+    for item in t['served_items']:
+        p.rect(sx + 14, y + 5.5, 4.5, 4.5, V_GREEN, 'ELLIPSE')
+        y += inked(L, p, item, sx + 26, y, sw - 40, 10) + 11
+
+
 LAYOUTS = {f.__name__: f for f in (mp_arch_flow, mp_cover, mp_agenda, mp_close, mp_summary, mp_problem, mp_flow, mp_agents, mp_calories, mp_choosing, mp_nutrition,
                                    mp_good, mp_results, mp_architecture, mp_engineering, mp_limits, mp_next, mp_walk,
-                                   mp_bench, mp_dotgrid, mp_match)}
+                                   mp_bench, mp_dotgrid, mp_match, mp_rag_arch, mp_rag_trace)}

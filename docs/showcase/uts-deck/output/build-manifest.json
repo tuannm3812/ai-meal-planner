@@ -52,11 +52,11 @@
     }
   },
   "inputs": {
-    "brief-content.json": "897dd9f3e44be61bbfa9bd4908feb4dabb45c3dc421f2b68831ddfa69b54aaa2",
+    "brief-content.json": "916e7add9ebf89f579ac217c9dbe2418d7fcb69beb9afa4b3da423a0ce19228f",
     "deck-kit.json": "cc60d9d241d103cd9917e7d3a3eb1a90e588673fea7be682a4af144e48bb0d6d",
-    "claims-register.md": "4c487f5b8137a2a18a356405e11ab616c7442ba5c6d22bdb893c1d923b0842bf",
+    "claims-register.md": "2c350df692882eb2f09c92d3409e7d60d43f2e9437663722fab608b4873ebb80",
     "kit-pin.json": "7291ba24473cdc01ea3d8fb4ec93f74bb74b0e31b5265f404f9008d7ed16be31",
-    "project_layouts.py": "ed475de858901d7fdb52a13caadc7346df86d309fef53ad5ff88b8409c51075e"
+    "project_layouts.py": "223374fb7ad3b2766754d0cac56dbd2ddb4189921346c21f766e4d5f3486223e"
   },
   "assets": {
     "assets/PROVENANCE.md": "5fca3195bdc91ba0f25ad38c2ab9a87f11523d9ed939e66c43699ac33d323f96",
@@ -391,8 +391,8 @@
     "assets/photos/problem-spaghetti-bolognese.provenance.json": "8495d2a79e71dd55241cc5d444b1db1ab9388e5abc31ede9ffd21dfd7155b9cd"
   },
   "outputs": {
-    "deck.html": "73ebb12e4c0625ff9a0d02c5c1bf1d577f5e719f097c35dd564620195122152d",
-    "deck.pdf": "77dd00380fe1931809e6fe4c009a412b4cfe3e23ad9488b3b0fbe80187ef5d44"
+    "deck.html": "44395d6dfb11216af86593ac65bd97c2cbf679c56d68915dff1c52f6b67f960d",
+    "deck.pdf": "3e1d04e3c21c9fae7bb8a70bae7b81b18ff63a9e5fd910c4f8451346f930fca9"
   },
-  "slide_count": 25
+  "slide_count": 27
 }

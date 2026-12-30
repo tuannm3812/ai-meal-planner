@@ -92,8 +92,8 @@ Exact face text:
 - AFTER THE MAIN SECTIONS
 - Appendix: the app, step by step
 - 17–20
-- Appendix: workout days, USDA foods and the recipe search test
-- 21–25
+- Appendix: workout days, USDA foods and how recipe search works
+- 21–27
 - AI Meal Planner
 - 2
 
@@ -1142,3 +1142,105 @@ Exact face text:
 - for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the hybrid / keeps it
 - 2 of 10
 - shared fallbacks are plurals: prawns against "prawn", / tacos against "taco"
+
+## 26. A10. How the recipe search is built
+
+Layout: mp_rag_arch
+
+Reader question: What is inside the recipe search?
+
+Message: Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.
+
+Exact face text:
+
+- APPENDIX
+- Recipe search
+- A10. How the recipe search is built
+- It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.
+- AI Meal Planner
+- 26
+- TAKEAWAY
+- Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.
+- Built once, when the service starts
+- Nothing is trained here: the index is rebuilt from the recipe file at start-up.
+- 76 tested recipes
+- Name, description, tags, diet flags and / ingredients
+- Search text
+- Each recipe's fields joined into one / lower-case text
+- Word index (TF-IDF)
+- Words and word pairs; common English / words left out
+- Embeddings, optional
+- MiniLM vectors in FAISS; off in the live app
+- For every request
+- Request
+- A craving, plus the / person's diet rules / and health / conditions
+- 1
+- Drop unsafe
+- Recipes that break a / rule are dropped by / their allergen tags
+- 2
+- Score
+- Similarity, +0.1 per / craving word (up to / 0.3), ×0.15 if none
+- 3
+- Rank
+- A diet match adds a / bonus that orders / recipes
+- 4
+- Gate
+- The top recipe must / score 0.16 on the / craving alone
+- Passes: recipe served
+- Sized to the meal target, then / checked
+- Fails: standard meal
+- A safe fallback, with a note
+
+## 27. A11. One request through the search
+
+Layout: mp_rag_trace
+
+Reader question: What happens to one real request?
+
+Message: Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.
+
+Exact face text:
+
+- APPENDIX
+- Recipe search
+- A11. One request through the search
+- A vegan asks for chicken fried rice: the real scores from the word index the live app runs.
+- AI Meal Planner
+- 27
+- TAKEAWAY
+- Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.
+- REQUEST
+- chicken fried rice
+- vegan
+- 76
+- recipes
+- 30
+- safe for a vegan
+- 6
+- pass the gate
+- 1
+- served
+- How the top scores add up
+- Similarity
+- Craving words
+- Vegan match, not counted at the gate
+- Tofu Fried Rice
+- "fried" and "rice"
+- 0.60
+- Vegan Burrito Bowl
+- "rice" only
+- 0.26
+- Edamame Brown Rice Bowl
+- "rice" only
+- 0.25
+- Vegan Oat Bowl
+- no craving word: ×0.15
+- 0.09
+- gate 0.16
+- SERVED, FOR AN AVERAGE MAN
+- Tofu Fried Rice
+- Portions ×1.28, from 633 kcal to an 809 kcal target
+- 809 kcal after the nutrition check
+- Rebalanced to protein 23%, carbs 46%, fat 31%
+- 3 of 5 ingredients estimated, and labelled
+- Shopping list $17.90

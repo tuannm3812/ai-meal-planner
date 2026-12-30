@@ -8819,3 +8819,13 @@ lays the lanes over the whole body when `guarantees` is absent); the appendix in
 endmatter; a CC0 tacos photo on A7's craving card. Verified: 25-page build, `check_deck` no
 problems, `check_markers` 0, `audit_layout` unchanged (page 1 only); image diff against the previous
 commit shows only pages 1, 2, 12 to 15 and 23 changed. QA.md has the review.
+
+## 2026-12-30 — Claude — Deck appendix A10 and A11: how recipe search works
+
+Mike asked for more walkthrough and a detailed architecture of the recipe search (RAG). Added two
+appendix slides in `docs/showcase/uts-deck`: A10 (layout `mp_rag_arch`) shows the index built at
+start-up and the request path (drop unsafe, score, rank, the DEC-27 gate, served or standard
+meal); A11 (`mp_rag_trace`) traces vegan "chicken fried rice" with real TF-IDF scores and the
+served plan. Both say plainly that it retrieves tested recipes and never generates one. Verified:
+27-page build, `check_deck` no problems, `check_markers` 0, `audit_layout` unchanged (page 1 only);
+pages 1 to 25 unchanged except the agenda line.

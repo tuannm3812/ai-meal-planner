@@ -293,3 +293,30 @@ Sources: docs/10_retrieval_quality.md §2 and §3; docs/retrieval/comparison.jso
 References:
 - sources.md
 - claims-register.md
+
+## 26. A10. How the recipe search is built
+
+Appendix: the recipe search, from the recipe file to the served meal.
+
+People call this RAG, so it is worth being exact: it retrieves a tested recipe and never generates one. The recipe, its ingredients and its numbers always come from the corpus; Gemini, when a key is set, writes one sentence about the chosen meal and is told not to add ingredients or calories.
+At start-up the 76 recipes are joined into search text and indexed by words and word pairs. An embeddings index can sit beside it, but the live app does not install it.
+For each request, unsafe recipes go first, by allergen tags. The rest are scored on the craving, with a bonus per craving word and a heavy cut when no craving word appears. A diet match orders the list but cannot carry a recipe past the gate, which needs 0.16 on the craving alone. Below that, the person gets a standard meal and a note.
+Sources: backend/app/rag/retriever.py; backend/app/agents/meal_recommendation_agent.py; DEC-27, DEC-34, DEC-46.
+
+References:
+- sources.md
+- claims-register.md
+
+## 27. A11. One request through the search
+
+Appendix: one real request, scored step by step.
+
+This is the same request as the choosing slide: a vegan asks for chicken fried rice. 30 of the 76 recipes are safe for a vegan, 6 pass the gate, and one is served.
+Tofu Fried Rice scores 0.32 on similarity, plus 0.2 for two craving words, fried and rice. That 0.52 is what the gate sees. The vegan match adds 0.08, but only to order recipes that already pass. Chicken is in no vegan recipe, so it adds nothing.
+Vegan Oat Bowl shares no craving word, so its similarity is cut to 15%: that cut is the word gate from A7 to A9, and it is also why tacos misses taco.
+Then the planner sizes the recipe to the meal target, checks each ingredient's nutrition, rebalances the macros and prices a shopping list.
+Sources: retriever run on main with backend tfidf, 30 December 2026; scripts/meal_quality_baseline.py service, average man, vegan.
+
+References:
+- sources.md
+- claims-register.md

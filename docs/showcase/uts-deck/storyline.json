@@ -1486,9 +1486,9 @@
           "through": "walk4"
         },
         {
-          "title": "Appendix: workout days, USDA foods and the recipe search test",
+          "title": "Appendix: workout days, USDA foods and how recipe search works",
           "from": "workouts",
-          "through": "search_kinds"
+          "through": "rag_trace"
         }
       ],
       "n": 2,
@@ -1665,8 +1665,8 @@
           ]
         },
         {
-          "label": "Appendix: workout days, USDA foods and the recipe search test",
-          "pages": "21\u201325",
+          "label": "Appendix: workout days, USDA foods and how recipe search works",
+          "pages": "21\u201327",
           "mid": 455,
           "label_bounds": [
             42.5,
@@ -3004,7 +3004,7 @@
           "op": "add-textbox",
           "slide": "agenda",
           "id": "t81",
-          "text": "Appendix: workout days, USDA foods and the recipe search test",
+          "text": "Appendix: workout days, USDA foods and how recipe search works",
           "x": 36.3,
           "y": 440.8,
           "width": 824.4,
@@ -3018,7 +3018,7 @@
           "op": "style-paragraph",
           "element": "t81",
           "start": 0,
-          "end": 61,
+          "end": 62,
           "line_spacing": 135
         },
         {
@@ -3036,7 +3036,7 @@
           "op": "add-textbox",
           "slide": "agenda",
           "id": "t83",
-          "text": "21\u201325",
+          "text": "21\u201327",
           "x": 867.8,
           "y": 442.3,
           "width": 58.4,
@@ -47476,6 +47476,3273 @@
           "element": "t301",
           "start": 54,
           "end": 59,
+          "bold": true,
+          "color": "#14213D"
+        }
+      ]
+    },
+    {
+      "id": "rag_arch",
+      "layout": "mp_rag_arch",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A10. How the recipe search is built",
+      "subtitle": "It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.",
+      "takeaway": "Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.",
+      "question": "What is inside the recipe search?",
+      "rag": {
+        "once": {
+          "title": "Built once, when the service starts",
+          "sub": "Nothing is trained here: the index is rebuilt from the recipe file at start-up.",
+          "index_step": 2,
+          "steps": [
+            {
+              "icon": "menu_book",
+              "title": "76 tested recipes",
+              "text": "Name, description, tags, diet flags and ingredients"
+            },
+            {
+              "icon": "receipt_long",
+              "title": "Search text",
+              "text": "Each recipe's fields joined into one lower-case text"
+            },
+            {
+              "title": "Word index (TF-IDF)",
+              "text": "Words and word pairs; common English words left out",
+              "logos": [
+                "scikitlearn"
+              ]
+            },
+            {
+              "title": "Embeddings, optional",
+              "text": "MiniLM vectors in FAISS; **off** in the live app",
+              "optional": true
+            }
+          ]
+        },
+        "each": {
+          "title": "For every request",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "Request",
+              "text": "A craving, plus the person's diet rules and health conditions"
+            },
+            {
+              "n": 1,
+              "title": "Drop unsafe",
+              "text": "Recipes that break a rule are dropped by their **allergen tags**"
+            },
+            {
+              "n": 2,
+              "title": "Score",
+              "text": "Similarity, **+0.1** per craving word (up to 0.3), **\u00d70.15** if none",
+              "uses_index": true
+            },
+            {
+              "n": 3,
+              "title": "Rank",
+              "text": "A diet match adds a bonus that **orders** recipes"
+            },
+            {
+              "n": 4,
+              "title": "Gate",
+              "text": "The top recipe must score **0.16** on the craving alone"
+            }
+          ],
+          "outcomes": [
+            {
+              "label": "PASSES",
+              "title": "Passes: recipe served",
+              "text": "Sized to the meal target, then checked",
+              "tone": "teal"
+            },
+            {
+              "label": "FAILS",
+              "title": "Fails: standard meal",
+              "text": "A safe fallback, **with a note**",
+              "tone": "ochre"
+            }
+          ]
+        }
+      },
+      "notes": {
+        "purpose": "Appendix: the recipe search, from the recipe file to the served meal.",
+        "script": [
+          "People call this RAG, so it is worth being exact: it retrieves a tested recipe and never generates one. The recipe, its ingredients and its numbers always come from the corpus; Gemini, when a key is set, writes one sentence about the chosen meal and is told not to add ingredients or calories.",
+          "At start-up the 76 recipes are joined into search text and indexed by words and word pairs. An embeddings index can sit beside it, but the live app does not install it.",
+          "For each request, unsafe recipes go first, by allergen tags. The rest are scored on the craving, with a bonus per craving word and a heavy cut when no craving word appears. A diet match orders the list but cannot carry a recipe past the gate, which needs 0.16 on the craving alone. Below that, the person gets a standard meal and a note.",
+          "Sources: backend/app/rag/retriever.py; backend/app/agents/meal_recommendation_agent.py; DEC-27, DEC-34, DEC-46."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "n": 26,
+      "takeaways": [],
+      "marker_pairs": [],
+      "ops": [
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t1",
+          "text": "APPENDIX",
+          "x": 36.3,
+          "y": 22.3,
+          "width": 66.19817708333333,
+          "height": 28.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t1",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t1",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l2",
+          "x": 101.29817708333333,
+          "y": 31,
+          "width": 0.0,
+          "height": 11,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t3",
+          "text": "Recipe search",
+          "x": 102.09817708333333,
+          "y": 22.3,
+          "width": 780.1018229166666,
+          "height": 28.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t3",
+          "start": 0,
+          "end": 13,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r4",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 43,
+          "width": 28,
+          "height": 2,
+          "background_color": "#22325A"
+        },
+        {
+          "op": "add-image",
+          "id": "im5",
+          "path": "assets/brand/uts-logo.svg",
+          "alt": "University of Technology Sydney",
+          "x": 887,
+          "y": 20,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l6",
+          "x": 879,
+          "y": 22,
+          "width": 0,
+          "height": 28,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-image",
+          "id": "im7",
+          "path": "assets/brand/ai-meal-planner-mark.svg",
+          "alt": "AI Meal Planner logo",
+          "x": 843,
+          "y": 20,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t8",
+          "text": "A10. How the recipe search is built",
+          "x": 36.3,
+          "y": 51.8,
+          "width": 889.9,
+          "height": 48.4,
+          "font_size": 24,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t8",
+          "start": 0,
+          "end": 35,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t8",
+          "start": 0,
+          "end": 35,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t9",
+          "text": "It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.",
+          "x": 36.3,
+          "y": 92.8,
+          "width": 889.9,
+          "height": 42.4,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t9",
+          "start": 0,
+          "end": 110,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l10",
+          "x": 0,
+          "y": 492,
+          "width": 960,
+          "height": 0,
+          "color": "#14213D",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r11",
+          "shape_type": "RECTANGLE",
+          "x": 0,
+          "y": 489,
+          "width": 43.5,
+          "height": 3,
+          "background_color": "#22325A"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t12",
+          "text": "AI Meal Planner",
+          "x": 36.3,
+          "y": 493.8,
+          "width": 834.4,
+          "height": 27.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t12",
+          "start": 0,
+          "end": 15,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t12",
+          "start": 0,
+          "end": 15,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t13",
+          "text": "26",
+          "x": 881.8,
+          "y": 493.8,
+          "width": 44.4,
+          "height": 27.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "right"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t13",
+          "start": 0,
+          "end": 2,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r14",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 436,
+          "width": 875.5,
+          "height": 40,
+          "background_color": "#FFF1C2"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r15",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 436,
+          "width": 3,
+          "height": 40,
+          "background_color": "#E0A100"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t16",
+          "text": "TAKEAWAY",
+          "x": 50.3,
+          "y": 444.05,
+          "width": 99.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#6B4A00",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t16",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t16",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t17",
+          "text": "Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.",
+          "x": 147.3,
+          "y": 442.05,
+          "width": 761.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t17",
+          "start": 0,
+          "end": 125,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r18",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 132.0,
+          "width": 875.5,
+          "height": 112,
+          "background_color": "#EEF1F7"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t19",
+          "text": "Built once, when the service starts",
+          "x": 50.3,
+          "y": 134.8,
+          "width": 514.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t19",
+          "start": 0,
+          "end": 35,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t19",
+          "start": 0,
+          "end": 35,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t20",
+          "text": "Nothing is trained here: the index is rebuilt from the recipe file at start-up.",
+          "x": 50.3,
+          "y": 151.8,
+          "width": 714.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t20",
+          "start": 0,
+          "end": 79,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r21",
+          "shape_type": "RECTANGLE",
+          "x": 57.5,
+          "y": 176.0,
+          "width": 189.375,
+          "height": 58,
+          "background_color": "#FFFFFF",
+          "outline": "#22325A",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-image",
+          "id": "im22",
+          "path": "assets/icons/kit/menu_book-slate.svg",
+          "alt": "",
+          "x": 66.5,
+          "y": 183.0,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t23",
+          "text": "76 tested recipes",
+          "x": 82.3,
+          "y": 177.8,
+          "width": 163.775,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t23",
+          "start": 0,
+          "end": 17,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t23",
+          "start": 0,
+          "end": 17,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t24",
+          "text": "Name, description, tags, diet flags and\ningredients",
+          "x": 60.3,
+          "y": 198.8,
+          "width": 183.775,
+          "height": 38.7,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t24",
+          "start": 0,
+          "end": 51,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l25",
+          "x": 250.875,
+          "y": 205.0,
+          "width": 22.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r26",
+          "shape_type": "RECTANGLE",
+          "x": 276.875,
+          "y": 176.0,
+          "width": 189.375,
+          "height": 58,
+          "background_color": "#FFFFFF",
+          "outline": "#22325A",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-image",
+          "id": "im27",
+          "path": "assets/icons/kit/receipt_long-slate.svg",
+          "alt": "",
+          "x": 285.875,
+          "y": 183.0,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t28",
+          "text": "Search text",
+          "x": 301.675,
+          "y": 177.8,
+          "width": 163.775,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t28",
+          "start": 0,
+          "end": 11,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t28",
+          "start": 0,
+          "end": 11,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t29",
+          "text": "Each recipe's fields joined into one\nlower-case text",
+          "x": 279.675,
+          "y": 198.8,
+          "width": 183.775,
+          "height": 38.7,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t29",
+          "start": 0,
+          "end": 52,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l30",
+          "x": 470.25,
+          "y": 205.0,
+          "width": 22.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r31",
+          "shape_type": "RECTANGLE",
+          "x": 496.25,
+          "y": 176.0,
+          "width": 189.375,
+          "height": 58,
+          "background_color": "#FFFFFF",
+          "outline": "#22325A",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t32",
+          "text": "Word index (TF-IDF)",
+          "x": 499.05,
+          "y": 177.8,
+          "width": 163.775,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t32",
+          "start": 0,
+          "end": 19,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t32",
+          "start": 0,
+          "end": 19,
+          "bold": true
+        },
+        {
+          "op": "add-image",
+          "id": "im33",
+          "path": "assets/logos/scikitlearn.png",
+          "alt": "scikitlearn logo",
+          "x": 663.625,
+          "y": 184.0,
+          "width": 14,
+          "height": 14
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t34",
+          "text": "Words and word pairs; common English\nwords left out",
+          "x": 499.05,
+          "y": 198.8,
+          "width": 183.775,
+          "height": 38.7,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t34",
+          "start": 0,
+          "end": 51,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l35",
+          "x": 689.625,
+          "y": 205.0,
+          "width": 22.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "dash_style": "DASH",
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r36",
+          "shape_type": "RECTANGLE",
+          "x": 715.625,
+          "y": 176.0,
+          "width": 189.375,
+          "height": 58,
+          "background_color": "#F4F6FB",
+          "outline": "#D5DBE8",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t37",
+          "text": "Embeddings, optional",
+          "x": 718.425,
+          "y": 177.8,
+          "width": 163.775,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t37",
+          "start": 0,
+          "end": 20,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t37",
+          "start": 0,
+          "end": 20,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t38",
+          "text": "MiniLM vectors in FAISS; off in the live app",
+          "x": 718.425,
+          "y": 198.8,
+          "width": 183.775,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t38",
+          "start": 0,
+          "end": 44,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t38",
+          "start": 25,
+          "end": 28,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r39",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 256.0,
+          "width": 875.5,
+          "height": 166.0,
+          "background_color": "#E7EDFB"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t40",
+          "text": "For every request",
+          "x": 50.3,
+          "y": 258.8,
+          "width": 514.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t40",
+          "start": 0,
+          "end": 17,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t40",
+          "start": 0,
+          "end": 17,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r41",
+          "shape_type": "RECTANGLE",
+          "x": 57.5,
+          "y": 290.0,
+          "width": 114.34108527131782,
+          "height": 120.0,
+          "background_color": "#FFFFFF",
+          "outline": "#22325A",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-image",
+          "id": "im42",
+          "path": "assets/icons/kit/person-slate.svg",
+          "alt": "",
+          "x": 66.5,
+          "y": 297.0,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t43",
+          "text": "Request",
+          "x": 82.3,
+          "y": 291.8,
+          "width": 88.74108527131783,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t43",
+          "start": 0,
+          "end": 7,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t43",
+          "start": 0,
+          "end": 7,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t44",
+          "text": "A craving, plus the\nperson's diet rules\nand health\nconditions",
+          "x": 60.3,
+          "y": 312.8,
+          "width": 108.74108527131783,
+          "height": 68.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t44",
+          "start": 0,
+          "end": 61,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l45",
+          "x": 175.8410852713178,
+          "y": 314.0,
+          "width": 14.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r46",
+          "shape_type": "RECTANGLE",
+          "x": 193.8410852713178,
+          "y": 290.0,
+          "width": 114.34108527131782,
+          "height": 120.0,
+          "background_color": "#FFFFFF",
+          "outline": "#2448C9",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r47",
+          "shape_type": "ELLIPSE",
+          "x": 201.8410852713178,
+          "y": 298.0,
+          "width": 16,
+          "height": 16,
+          "background_color": "#2448C9"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t48",
+          "text": "1",
+          "x": 194.64108527131782,
+          "y": 292.6,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t48",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t48",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t49",
+          "text": "Drop unsafe",
+          "x": 216.64108527131782,
+          "y": 291.8,
+          "width": 90.74108527131783,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t49",
+          "start": 0,
+          "end": 11,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t49",
+          "start": 0,
+          "end": 11,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t50",
+          "text": "Recipes that break a\nrule are dropped by\ntheir allergen tags",
+          "x": 196.64108527131782,
+          "y": 312.8,
+          "width": 108.74108527131783,
+          "height": 54.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t50",
+          "start": 0,
+          "end": 60,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t50",
+          "start": 47,
+          "end": 60,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l51",
+          "x": 312.1821705426356,
+          "y": 314.0,
+          "width": 14.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r52",
+          "shape_type": "RECTANGLE",
+          "x": 330.1821705426356,
+          "y": 290.0,
+          "width": 114.34108527131782,
+          "height": 120.0,
+          "background_color": "#FFFFFF",
+          "outline": "#2448C9",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r53",
+          "shape_type": "ELLIPSE",
+          "x": 338.1821705426356,
+          "y": 298.0,
+          "width": 16,
+          "height": 16,
+          "background_color": "#2448C9"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t54",
+          "text": "2",
+          "x": 330.98217054263563,
+          "y": 292.6,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t54",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t54",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t55",
+          "text": "Score",
+          "x": 352.98217054263563,
+          "y": 291.8,
+          "width": 90.74108527131783,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t55",
+          "start": 0,
+          "end": 5,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t55",
+          "start": 0,
+          "end": 5,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t56",
+          "text": "Similarity, +0.1 per\ncraving word (up to\n0.3), \u00d70.15 if none",
+          "x": 332.98217054263563,
+          "y": 312.8,
+          "width": 108.74108527131783,
+          "height": 54.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t56",
+          "start": 0,
+          "end": 60,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t56",
+          "start": 12,
+          "end": 16,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "style-text",
+          "element": "t56",
+          "start": 47,
+          "end": 52,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l57",
+          "x": 448.5232558139534,
+          "y": 314.0,
+          "width": 14.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l58",
+          "x": 590.9375,
+          "y": 234.0,
+          "width": 0.0,
+          "height": 16.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "dash_style": "DASH"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l59",
+          "x": 387.35271317829455,
+          "y": 250.0,
+          "width": 203.58478682170545,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "dash_style": "DASH"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l60",
+          "x": 387.35271317829455,
+          "y": 250.0,
+          "width": 0.0,
+          "height": 36.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "dash_style": "DASH",
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r61",
+          "shape_type": "RECTANGLE",
+          "x": 466.5232558139534,
+          "y": 290.0,
+          "width": 114.34108527131782,
+          "height": 120.0,
+          "background_color": "#FFFFFF",
+          "outline": "#2448C9",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r62",
+          "shape_type": "ELLIPSE",
+          "x": 474.5232558139534,
+          "y": 298.0,
+          "width": 16,
+          "height": 16,
+          "background_color": "#2448C9"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t63",
+          "text": "3",
+          "x": 467.32325581395344,
+          "y": 292.6,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t63",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t63",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t64",
+          "text": "Rank",
+          "x": 489.32325581395344,
+          "y": 291.8,
+          "width": 90.74108527131783,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t64",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t64",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t65",
+          "text": "A diet match adds a\nbonus that orders\nrecipes",
+          "x": 469.32325581395344,
+          "y": 312.8,
+          "width": 108.74108527131783,
+          "height": 54.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t65",
+          "start": 0,
+          "end": 45,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t65",
+          "start": 31,
+          "end": 37,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l66",
+          "x": 584.8643410852712,
+          "y": 314.0,
+          "width": 14.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r67",
+          "shape_type": "RECTANGLE",
+          "x": 602.8643410852712,
+          "y": 290.0,
+          "width": 114.34108527131782,
+          "height": 120.0,
+          "background_color": "#FFFFFF",
+          "outline": "#2448C9",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r68",
+          "shape_type": "ELLIPSE",
+          "x": 610.8643410852712,
+          "y": 298.0,
+          "width": 16,
+          "height": 16,
+          "background_color": "#2448C9"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t69",
+          "text": "4",
+          "x": 603.6643410852712,
+          "y": 292.6,
+          "width": 30.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t69",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t69",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t70",
+          "text": "Gate",
+          "x": 625.6643410852712,
+          "y": 291.8,
+          "width": 90.74108527131783,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t70",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t70",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t71",
+          "text": "The top recipe must\nscore 0.16 on the\ncraving alone",
+          "x": 605.6643410852712,
+          "y": 312.8,
+          "width": 108.74108527131783,
+          "height": 54.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t71",
+          "start": 0,
+          "end": 51,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t71",
+          "start": 26,
+          "end": 30,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l72",
+          "x": 721.2054263565891,
+          "y": 314.0,
+          "width": 14.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r73",
+          "shape_type": "RECTANGLE",
+          "x": 739.205426356589,
+          "y": 290.0,
+          "width": 165.794573643411,
+          "height": 56.0,
+          "background_color": "#E3F4E8",
+          "outline": "#2A788E",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t74",
+          "text": "Passes: recipe served",
+          "x": 742.0054263565889,
+          "y": 290.8,
+          "width": 160.19457364341102,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#2A788E",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t74",
+          "start": 0,
+          "end": 21,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t74",
+          "start": 0,
+          "end": 21,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t75",
+          "text": "Sized to the meal target, then\nchecked",
+          "x": 742.0054263565889,
+          "y": 309.8,
+          "width": 160.19457364341102,
+          "height": 41.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t75",
+          "start": 0,
+          "end": 38,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_arch",
+          "id": "r76",
+          "shape_type": "RECTANGLE",
+          "x": 739.205426356589,
+          "y": 354.0,
+          "width": 165.794573643411,
+          "height": 56.0,
+          "background_color": "#FFF1C2",
+          "outline": "#6B4A00",
+          "outline_weight": 0.8
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t77",
+          "text": "Fails: standard meal",
+          "x": 742.0054263565889,
+          "y": 354.8,
+          "width": 160.19457364341102,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#6B4A00",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t77",
+          "start": 0,
+          "end": 20,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t77",
+          "start": 0,
+          "end": 20,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_arch",
+          "id": "t78",
+          "text": "A safe fallback, with a note",
+          "x": 742.0054263565889,
+          "y": 373.8,
+          "width": 160.19457364341102,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t78",
+          "start": 0,
+          "end": 28,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t78",
+          "start": 17,
+          "end": 28,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l79",
+          "x": 721.205426356589,
+          "y": 314.0,
+          "width": 8.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l80",
+          "x": 729.205426356589,
+          "y": 314.0,
+          "width": 0.0,
+          "height": 64.0,
+          "color": "#55607A",
+          "line_weight": 1
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_arch",
+          "id": "l81",
+          "x": 729.205426356589,
+          "y": 378.0,
+          "width": 6.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        }
+      ]
+    },
+    {
+      "id": "rag_trace",
+      "layout": "mp_rag_trace",
+      "section": "Appendix",
+      "topic": "Recipe search",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "A11. One request through the search",
+      "subtitle": "A vegan asks for chicken fried rice: the real scores from the word index the live app runs.",
+      "takeaway": "Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.",
+      "question": "What happens to one real request?",
+      "trace": {
+        "request_label": "REQUEST",
+        "craving": "chicken fried rice",
+        "diet": "vegan",
+        "funnel": [
+          [
+            "76",
+            "recipes"
+          ],
+          [
+            "30",
+            "safe for a vegan"
+          ],
+          [
+            "6",
+            "pass the gate"
+          ],
+          [
+            "1",
+            "served"
+          ]
+        ],
+        "chart_title": "How the top scores add up",
+        "parts": [
+          [
+            "Similarity",
+            "#414487"
+          ],
+          [
+            "Craving words",
+            "#2A788E"
+          ],
+          [
+            "Vegan match, not counted at the gate",
+            "#22A884"
+          ]
+        ],
+        "max": 0.65,
+        "gate": 0.16,
+        "gate_label": "gate 0.16",
+        "rows": [
+          {
+            "name": "Tofu Fried Rice",
+            "values": [
+              0.315,
+              0.2,
+              0.08
+            ],
+            "total": "0.60",
+            "note": "\"fried\" and \"rice\""
+          },
+          {
+            "name": "Vegan Burrito Bowl",
+            "values": [
+              0.081,
+              0.1,
+              0.08
+            ],
+            "total": "0.26",
+            "note": "\"rice\" only"
+          },
+          {
+            "name": "Edamame Brown Rice Bowl",
+            "values": [
+              0.069,
+              0.1,
+              0.08
+            ],
+            "total": "0.25",
+            "note": "\"rice\" only"
+          },
+          {
+            "name": "Vegan Oat Bowl",
+            "values": [
+              0.0064,
+              0,
+              0.08
+            ],
+            "total": "0.09",
+            "note": "no craving word: \u00d70.15",
+            "cut": true
+          }
+        ],
+        "served_label": "SERVED, FOR AN AVERAGE MAN",
+        "served": "Tofu Fried Rice",
+        "served_items": [
+          "Portions \u00d7**1.28**, from 633 kcal to an **809 kcal** target",
+          "**809 kcal** after the nutrition check",
+          "Rebalanced to protein 23%, carbs 46%, fat 31%",
+          "**3 of 5** ingredients estimated, and labelled",
+          "Shopping list **$17.90**"
+        ]
+      },
+      "notes": {
+        "purpose": "Appendix: one real request, scored step by step.",
+        "script": [
+          "This is the same request as the choosing slide: a vegan asks for chicken fried rice. 30 of the 76 recipes are safe for a vegan, 6 pass the gate, and one is served.",
+          "Tofu Fried Rice scores 0.32 on similarity, plus 0.2 for two craving words, fried and rice. That 0.52 is what the gate sees. The vegan match adds 0.08, but only to order recipes that already pass. Chicken is in no vegan recipe, so it adds nothing.",
+          "Vegan Oat Bowl shares no craving word, so its similarity is cut to 15%: that cut is the word gate from A7 to A9, and it is also why tacos misses taco.",
+          "Then the planner sizes the recipe to the meal target, checks each ingredient's nutrition, rebalances the macros and prices a shopping list.",
+          "Sources: retriever run on main with backend tfidf, 30 December 2026; scripts/meal_quality_baseline.py service, average man, vegan."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "n": 27,
+      "takeaways": [],
+      "marker_pairs": [],
+      "ops": [
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t1",
+          "text": "APPENDIX",
+          "x": 36.3,
+          "y": 22.3,
+          "width": 66.19817708333333,
+          "height": 28.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t1",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t1",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l2",
+          "x": 101.29817708333333,
+          "y": 31,
+          "width": 0.0,
+          "height": 11,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t3",
+          "text": "Recipe search",
+          "x": 102.09817708333333,
+          "y": 22.3,
+          "width": 780.1018229166666,
+          "height": 28.4,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t3",
+          "start": 0,
+          "end": 13,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r4",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 43,
+          "width": 28,
+          "height": 2,
+          "background_color": "#22325A"
+        },
+        {
+          "op": "add-image",
+          "id": "im5",
+          "path": "assets/brand/uts-logo.svg",
+          "alt": "University of Technology Sydney",
+          "x": 887,
+          "y": 20,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l6",
+          "x": 879,
+          "y": 22,
+          "width": 0,
+          "height": 28,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-image",
+          "id": "im7",
+          "path": "assets/brand/ai-meal-planner-mark.svg",
+          "alt": "AI Meal Planner logo",
+          "x": 843,
+          "y": 20,
+          "width": 32,
+          "height": 32
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t8",
+          "text": "A11. One request through the search",
+          "x": 36.3,
+          "y": 51.8,
+          "width": 889.9,
+          "height": 48.4,
+          "font_size": 24,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t8",
+          "start": 0,
+          "end": 35,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t8",
+          "start": 0,
+          "end": 35,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t9",
+          "text": "A vegan asks for chicken fried rice: the real scores from the word index the live app runs.",
+          "x": 36.3,
+          "y": 92.8,
+          "width": 889.9,
+          "height": 42.4,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t9",
+          "start": 0,
+          "end": 91,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l10",
+          "x": 0,
+          "y": 492,
+          "width": 960,
+          "height": 0,
+          "color": "#14213D",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r11",
+          "shape_type": "RECTANGLE",
+          "x": 0,
+          "y": 489,
+          "width": 43.5,
+          "height": 3,
+          "background_color": "#22325A"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t12",
+          "text": "AI Meal Planner",
+          "x": 36.3,
+          "y": 493.8,
+          "width": 834.4,
+          "height": 27.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t12",
+          "start": 0,
+          "end": 15,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t12",
+          "start": 0,
+          "end": 15,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t13",
+          "text": "27",
+          "x": 881.8,
+          "y": 493.8,
+          "width": 44.4,
+          "height": 27.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "right"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t13",
+          "start": 0,
+          "end": 2,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r14",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 436,
+          "width": 875.5,
+          "height": 40,
+          "background_color": "#FFF1C2"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r15",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 436,
+          "width": 3,
+          "height": 40,
+          "background_color": "#E0A100"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t16",
+          "text": "TAKEAWAY",
+          "x": 50.3,
+          "y": 444.05,
+          "width": 99.4,
+          "height": 26.4,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#6B4A00",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t16",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t16",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t17",
+          "text": "Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.",
+          "x": 147.3,
+          "y": 442.05,
+          "width": 761.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t17",
+          "start": 0,
+          "end": 103,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r18",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 132.0,
+          "width": 875.5,
+          "height": 62,
+          "background_color": "#EEF1F7"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t19",
+          "text": "REQUEST",
+          "x": 50.3,
+          "y": 133.8,
+          "width": 214.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t19",
+          "start": 0,
+          "end": 7,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r20",
+          "shape_type": "RECTANGLE",
+          "x": 57.5,
+          "y": 155.0,
+          "width": 150,
+          "height": 28,
+          "background_color": "#FFFFFF",
+          "outline": "#14213D",
+          "outline_weight": 1.2
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t21",
+          "text": "chicken fried rice",
+          "x": 50.3,
+          "y": 153.70000000000002,
+          "width": 164.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t21",
+          "start": 0,
+          "end": 18,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t21",
+          "start": 0,
+          "end": 18,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r22",
+          "shape_type": "RECTANGLE",
+          "x": 215.5,
+          "y": 159.0,
+          "width": 44.234765625,
+          "height": 20,
+          "background_color": "#FFEDE7",
+          "outline": "#C2361A",
+          "outline_weight": 1
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t23",
+          "text": "vegan",
+          "x": 208.3,
+          "y": 156.3,
+          "width": 58.634765625,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#C2361A",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t23",
+          "start": 0,
+          "end": 5,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t23",
+          "start": 0,
+          "end": 5,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t24",
+          "text": "76",
+          "x": 326.3,
+          "y": 134.8,
+          "width": 143.775,
+          "height": 41.4,
+          "font_size": 20,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t24",
+          "start": 0,
+          "end": 2,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t24",
+          "start": 0,
+          "end": 2,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t25",
+          "text": "recipes",
+          "x": 326.3,
+          "y": 162.8,
+          "width": 143.775,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t25",
+          "start": 0,
+          "end": 7,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l26",
+          "x": 456.875,
+          "y": 155.0,
+          "width": 30.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t27",
+          "text": "30",
+          "x": 473.675,
+          "y": 134.8,
+          "width": 143.775,
+          "height": 41.4,
+          "font_size": 20,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t27",
+          "start": 0,
+          "end": 2,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t27",
+          "start": 0,
+          "end": 2,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t28",
+          "text": "safe for a vegan",
+          "x": 473.675,
+          "y": 162.8,
+          "width": 143.775,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t28",
+          "start": 0,
+          "end": 16,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l29",
+          "x": 604.25,
+          "y": 155.0,
+          "width": 30.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t30",
+          "text": "6",
+          "x": 621.05,
+          "y": 134.8,
+          "width": 143.775,
+          "height": 41.4,
+          "font_size": 20,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t30",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t30",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t31",
+          "text": "pass the gate",
+          "x": 621.05,
+          "y": 162.8,
+          "width": 143.775,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t31",
+          "start": 0,
+          "end": 13,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l32",
+          "x": 751.625,
+          "y": 155.0,
+          "width": 30.0,
+          "height": 0.0,
+          "color": "#55607A",
+          "line_weight": 1,
+          "end_arrow": "TRIANGLE"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t33",
+          "text": "1",
+          "x": 768.425,
+          "y": 134.8,
+          "width": 143.775,
+          "height": 41.4,
+          "font_size": 20,
+          "font_family": "Google Sans",
+          "color": "#C2361A",
+          "bold": true,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t33",
+          "start": 0,
+          "end": 1,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t33",
+          "start": 0,
+          "end": 1,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t34",
+          "text": "served",
+          "x": 768.425,
+          "y": 162.8,
+          "width": 143.775,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false,
+          "alignment": "center"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t34",
+          "start": 0,
+          "end": 6,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r35",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 206.0,
+          "width": 560,
+          "height": 216.0,
+          "background_color": "#F4F6FB"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t36",
+          "text": "How the top scores add up",
+          "x": 50.3,
+          "y": 208.8,
+          "width": 546.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t36",
+          "start": 0,
+          "end": 25,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t36",
+          "start": 0,
+          "end": 25,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r37",
+          "shape_type": "RECTANGLE",
+          "x": 57.5,
+          "y": 239.0,
+          "width": 9,
+          "height": 9,
+          "background_color": "#414487"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t38",
+          "text": "Similarity",
+          "x": 63.3,
+          "y": 230.8,
+          "width": 174.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t38",
+          "start": 0,
+          "end": 10,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r39",
+          "shape_type": "RECTANGLE",
+          "x": 124.8328125,
+          "y": 239.0,
+          "width": 9,
+          "height": 9,
+          "background_color": "#2A788E"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t40",
+          "text": "Craving words",
+          "x": 130.6328125,
+          "y": 230.8,
+          "width": 174.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t40",
+          "start": 0,
+          "end": 13,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r41",
+          "shape_type": "RECTANGLE",
+          "x": 214.3328125,
+          "y": 239.0,
+          "width": 9,
+          "height": 9,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t42",
+          "text": "Vegan match, not counted at the gate",
+          "x": 220.1328125,
+          "y": 230.8,
+          "width": 174.4,
+          "height": 26.55,
+          "font_size": 9,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t42",
+          "start": 0,
+          "end": 36,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t43",
+          "text": "Tofu Fried Rice",
+          "x": 50.3,
+          "y": 256.8,
+          "width": 156.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t43",
+          "start": 0,
+          "end": 15,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t43",
+          "start": 0,
+          "end": 15,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t44",
+          "text": "\"fried\" and \"rice\"",
+          "x": 50.3,
+          "y": 270.8,
+          "width": 156.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t44",
+          "start": 0,
+          "end": 18,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r45",
+          "shape_type": "RECTANGLE",
+          "x": 207.5,
+          "y": 264.0,
+          "width": 162.83076923076922,
+          "height": 16.5,
+          "background_color": "#414487"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r46",
+          "shape_type": "RECTANGLE",
+          "x": 370.3307692307692,
+          "y": 264.0,
+          "width": 103.38461538461539,
+          "height": 16.5,
+          "background_color": "#2A788E"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r47",
+          "shape_type": "RECTANGLE",
+          "x": 473.71538461538455,
+          "y": 264.0,
+          "width": 41.353846153846156,
+          "height": 16.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t48",
+          "text": "0.60",
+          "x": 513.8692307692306,
+          "y": 256.8,
+          "width": 74.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t48",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t48",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t49",
+          "text": "Vegan Burrito Bowl",
+          "x": 50.3,
+          "y": 289.3,
+          "width": 156.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t49",
+          "start": 0,
+          "end": 18,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t49",
+          "start": 0,
+          "end": 18,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t50",
+          "text": "\"rice\" only",
+          "x": 50.3,
+          "y": 303.3,
+          "width": 156.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t50",
+          "start": 0,
+          "end": 11,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r51",
+          "shape_type": "RECTANGLE",
+          "x": 207.5,
+          "y": 296.5,
+          "width": 41.870769230769234,
+          "height": 16.5,
+          "background_color": "#414487"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r52",
+          "shape_type": "RECTANGLE",
+          "x": 249.37076923076924,
+          "y": 296.5,
+          "width": 51.69230769230769,
+          "height": 16.5,
+          "background_color": "#2A788E"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r53",
+          "shape_type": "RECTANGLE",
+          "x": 301.06307692307695,
+          "y": 296.5,
+          "width": 41.353846153846156,
+          "height": 16.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t54",
+          "text": "0.26",
+          "x": 341.21692307692314,
+          "y": 289.3,
+          "width": 74.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t54",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t54",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t55",
+          "text": "Edamame Brown Rice Bowl",
+          "x": 50.3,
+          "y": 321.8,
+          "width": 156.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t55",
+          "start": 0,
+          "end": 23,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t55",
+          "start": 0,
+          "end": 23,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t56",
+          "text": "\"rice\" only",
+          "x": 50.3,
+          "y": 335.8,
+          "width": 156.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t56",
+          "start": 0,
+          "end": 11,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r57",
+          "shape_type": "RECTANGLE",
+          "x": 207.5,
+          "y": 329.0,
+          "width": 35.667692307692306,
+          "height": 16.5,
+          "background_color": "#414487"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r58",
+          "shape_type": "RECTANGLE",
+          "x": 243.1676923076923,
+          "y": 329.0,
+          "width": 51.69230769230769,
+          "height": 16.5,
+          "background_color": "#2A788E"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r59",
+          "shape_type": "RECTANGLE",
+          "x": 294.86,
+          "y": 329.0,
+          "width": 41.353846153846156,
+          "height": 16.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t60",
+          "text": "0.25",
+          "x": 335.0138461538462,
+          "y": 321.8,
+          "width": 74.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t60",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t60",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t61",
+          "text": "Vegan Oat Bowl",
+          "x": 50.3,
+          "y": 354.3,
+          "width": 156.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t61",
+          "start": 0,
+          "end": 14,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t61",
+          "start": 0,
+          "end": 14,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t62",
+          "text": "no craving word: \u00d70.15",
+          "x": 50.3,
+          "y": 368.3,
+          "width": 156.4,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#C2361A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t62",
+          "start": 0,
+          "end": 22,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r63",
+          "shape_type": "RECTANGLE",
+          "x": 207.5,
+          "y": 361.5,
+          "width": 3.308307692307692,
+          "height": 16.5,
+          "background_color": "#414487"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r64",
+          "shape_type": "RECTANGLE",
+          "x": 210.8083076923077,
+          "y": 361.5,
+          "width": 41.353846153846156,
+          "height": 16.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t65",
+          "text": "0.09",
+          "x": 250.96215384615385,
+          "y": 354.3,
+          "width": 74.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t65",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t65",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
+          "op": "add-line",
+          "slide": "rag_trace",
+          "id": "l66",
+          "x": 290.2076923076923,
+          "y": 254.0,
+          "width": 0.0,
+          "height": 142.0,
+          "color": "#C2361A",
+          "line_weight": 1,
+          "dash_style": "DASH"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t67",
+          "text": "gate 0.16",
+          "x": 287.0076923076923,
+          "y": 390.8,
+          "width": 313.6923076923077,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#C2361A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t67",
+          "start": 0,
+          "end": 9,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t67",
+          "start": 0,
+          "end": 9,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r68",
+          "shape_type": "RECTANGLE",
+          "x": 617.5,
+          "y": 206.0,
+          "width": 301.5,
+          "height": 216.0,
+          "background_color": "#FFFFFF"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r69",
+          "shape_type": "RECTANGLE",
+          "x": 617.5,
+          "y": 206.0,
+          "width": 301.5,
+          "height": 216.0,
+          "background_color": "#FFFFFF",
+          "outline": "#22A884",
+          "outline_weight": 1.2
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r70",
+          "shape_type": "RECTANGLE",
+          "x": 617.5,
+          "y": 206.0,
+          "width": 301.5,
+          "height": 3,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t71",
+          "text": "SERVED, FOR AN AVERAGE MAN",
+          "x": 624.3,
+          "y": 210.8,
+          "width": 287.9,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t71",
+          "start": 0,
+          "end": 26,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t72",
+          "text": "Tofu Fried Rice",
+          "x": 624.3,
+          "y": 224.8,
+          "width": 287.9,
+          "height": 36.0,
+          "font_size": 16,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t72",
+          "start": 0,
+          "end": 15,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t72",
+          "start": 0,
+          "end": 15,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r73",
+          "shape_type": "ELLIPSE",
+          "x": 631.5,
+          "y": 263.5,
+          "width": 4.5,
+          "height": 4.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t74",
+          "text": "Portions \u00d71.28, from 633 kcal to an 809 kcal target",
+          "x": 636.3,
+          "y": 250.8,
+          "width": 275.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t74",
+          "start": 0,
+          "end": 51,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t74",
+          "start": 10,
+          "end": 14,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "style-text",
+          "element": "t74",
+          "start": 36,
+          "end": 44,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r75",
+          "shape_type": "ELLIPSE",
+          "x": 631.5,
+          "y": 288.0,
+          "width": 4.5,
+          "height": 4.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t76",
+          "text": "809 kcal after the nutrition check",
+          "x": 636.3,
+          "y": 275.3,
+          "width": 275.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t76",
+          "start": 0,
+          "end": 34,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t76",
+          "start": 0,
+          "end": 8,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r77",
+          "shape_type": "ELLIPSE",
+          "x": 631.5,
+          "y": 312.5,
+          "width": 4.5,
+          "height": 4.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t78",
+          "text": "Rebalanced to protein 23%, carbs 46%, fat 31%",
+          "x": 636.3,
+          "y": 299.8,
+          "width": 275.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t78",
+          "start": 0,
+          "end": 45,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r79",
+          "shape_type": "ELLIPSE",
+          "x": 631.5,
+          "y": 337.0,
+          "width": 4.5,
+          "height": 4.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t80",
+          "text": "3 of 5 ingredients estimated, and labelled",
+          "x": 636.3,
+          "y": 324.3,
+          "width": 275.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t80",
+          "start": 0,
+          "end": 42,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t80",
+          "start": 0,
+          "end": 6,
+          "bold": true,
+          "color": "#14213D"
+        },
+        {
+          "op": "add-shape",
+          "slide": "rag_trace",
+          "id": "r81",
+          "shape_type": "ELLIPSE",
+          "x": 631.5,
+          "y": 361.5,
+          "width": 4.5,
+          "height": 4.5,
+          "background_color": "#22A884"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "rag_trace",
+          "id": "t82",
+          "text": "Shopping list $17.90",
+          "x": 636.3,
+          "y": 348.8,
+          "width": 275.9,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t82",
+          "start": 0,
+          "end": 20,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t82",
+          "start": 14,
+          "end": 20,
           "bold": true,
           "color": "#14213D"
         }
