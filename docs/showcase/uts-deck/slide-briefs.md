@@ -92,9 +92,9 @@ Exact face text:
 - AFTER THE MAIN SECTIONS
 - Appendix: the app, step by step
 - 17–20
-- Appendix: workout days, USDA foods and how recipe search works
-- 21–27
-- AI Meal Planner
+- Appendix: workout days, how search works, USDA foods, the search test and photo credits
+- 21–28
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 2
 
 ## 3. One craving, sized to four different people
@@ -115,7 +115,7 @@ Exact face text:
 - One-page summary
 - One craving, sized to four different people
 - Four agents and 76 curated recipes size the same chicken fried rice for each person, with no LLM key needed.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 3
 - TAKEAWAY
 - Plate area shows calories. All figures come from the project's own offline benchmark, not a user study.
@@ -167,7 +167,7 @@ Exact face text:
 - Why it matters
 - Picking a meal is easy; sizing it to you is not
 - Three questions sit between a craving and a meal you can trust.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 4
 - TAKEAWAY
 - The Today lines are this project's framing of the problem, not survey results.
@@ -232,7 +232,7 @@ Exact face text:
 - The flow
 - One craving in, one meal and a shopping list out
 - The React app, shown close up from a local run with no provider keys.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 5
 - TAKEAWAY
 - Details are asked once; after that, one search gives a sized meal, its charts and a shopping list.
@@ -245,6 +245,7 @@ Exact face text:
 - 3. Your plan
 - Tags, charts, a shopping list, save and rate.
 - 694 kcal, target 691
+- Details: First visit, page 17 · Home, page 18 · Plan page, page 19 · After the plan, page 20
 
 ## 6. Four agents work like one kitchen
 
@@ -264,7 +265,7 @@ Exact face text:
 - Four agents
 - Four agents work like one kitchen
 - An order comes in, each station does one job, and a planning service runs them in order.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 6
 - TAKEAWAY
 - Meals come from 76 curated recipes, not generation, so the core path needs no LLM key.
@@ -314,7 +315,7 @@ Exact face text:
 - Calorie target
 - From your body to a meal target
 - Worked example: an active woman keeping her weight. Her meal target is 28% of the daily budget.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 7
 - TAKEAWAY
 - The model's R² of 0.996 is for exercise calories only, which add just 3–10% of the day in these plans.
@@ -338,6 +339,7 @@ Exact face text:
 - kcal meal
 - One meal, 28% of her day
 - The rest of the budget stays for her other meals.
+- Details: Workout days, page 21
 
 ## 8. Hard limits come first, then a relevant recipe
 
@@ -357,7 +359,7 @@ Exact face text:
 - Choosing the meal
 - Hard limits come first, then a relevant recipe
 - A vegan asks for chicken fried rice: the recipes narrow down to one.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 8
 - TAKEAWAY
 - Safety comes before relevance, and the profile only changes the order of safe, relevant recipes.
@@ -382,6 +384,7 @@ Exact face text:
 - Or a safe swap
 - A coeliac who asks for pasta keeps the / recipe with gluten-free pasta.
 - Each swap checked against all / limits
+- Details: How search works, page 22 · One request, page 23
 
 ## 9. Each ingredient is looked up, and estimates are labelled
 
@@ -401,7 +404,7 @@ Exact face text:
 - Nutrition
 - Each ingredient is looked up, and estimates are labelled
 - Chicken fried rice from a local run with no USDA or FatSecret keys: 694 kcal against a 691 kcal target.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 9
 - TAKEAWAY
 - Only 3 of 6 ingredients are estimates, but they carry 66% of the calories; with no keys, nothing here is externally verified.
@@ -443,6 +446,7 @@ Exact face text:
 - Used only when provider keys are set.
 - 3. Local or category estimate
 - The last resort, always labelled.
+- Details: USDA data, page 24
 
 ## 10. We defined a good meal before improving one
 
@@ -462,7 +466,7 @@ Exact face text:
 - What good means
 - We defined a good meal before improving one
 - A plan passes only if it clears both tests, on a fixed set of 72 requests run offline.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 10
 - TAKEAWAY
 - At the first run 68 of 72 plans hit calories, but only 10 cleared both tests.
@@ -504,7 +508,7 @@ Exact face text:
 - Results
 - Three fixes took the planner from 10 to 72 of 72
 - Plans meeting both targets on the project's own offline benchmark of 72 requests.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 11
 - TAKEAWAY
 - The 41 to 47 step moved 11 off-menu requests to fallback meals; the fixes were tuned on these 72, so the wider check matters.
@@ -549,7 +553,7 @@ Exact face text:
 - Architecture
 - One service, two clients, four agents
 - One request through the system, in eight steps.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 12
 - TAKEAWAY
 - Both clients use the same planning service, and the one trained model is 0.64 MB, so the core path needs no GPU.
@@ -618,7 +622,7 @@ Exact face text:
 - Engineering
 - Built like a product, not a notebook
 - Six production habits, in the order a change travels through them.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 13
 - TAKEAWAY
 - Health data is kept out of traces by a test, and real traces now reach Cloud Trace.
@@ -666,7 +670,7 @@ Exact face text:
 - Limits
 - What this project does not prove yet
 - The numbers are measured on fixed requests; how people use it is untested.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 14
 - TAKEAWAY
 - A planning aid, not medical advice: plans hit their targets, but nobody has used it yet.
@@ -689,6 +693,7 @@ Exact face text:
 - •  Taste and health outcomes unknown
 - CLOSES IT
 - Test with people
+- Details: Search test, page 25 · Search results, page 26 · Search by kind, page 27
 
 ## 15. What comes next, in priority order
 
@@ -708,7 +713,7 @@ Exact face text:
 - Next steps
 - What comes next, in priority order
 - How the project got here, and the work still ahead.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 15
 - TAKEAWAY
 - Ratings and better inputs first, then people; each step answers a limit on the previous page.
@@ -731,7 +736,7 @@ Exact face text:
 - NOW
 - Use ratings in ranking
 - Review the 28% meal target
-- Fix the search word rule (A8)
+- Fix the search word rule (page 26)
 - NEXT
 - Connect live store prices
 - Ask a dietitian to review the rules
@@ -759,7 +764,7 @@ Exact face text:
 - Two people, two cravings, two different plates.
 - A study project, not medical advice.
 
-## 17. A1. First visit: your details, asked once
+## 17. First visit: your details, asked once
 
 Layout: mp_walk
 
@@ -770,10 +775,10 @@ Message: Appendix: a closer look at one screen of the React app.
 Exact face text:
 
 - APPENDIX
-- First visit
-- A1. First visit: your details, asked once
+- The flow › First visit
+- First visit: your details, asked once
 - Kept on this device; the Profile page can change them or forget them.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 17
 - 1
 - 2
@@ -799,8 +804,9 @@ Exact face text:
 - 6
 - Save and start planning
 - Keeps the details on this device and opens the search.
+- ← Back to page 5
 
-## 18. A2. Home: one search box
+## 18. Home: one search box
 
 Layout: mp_walk
 
@@ -811,10 +817,10 @@ Message: Appendix: a closer look at one screen of the React app.
 Exact face text:
 
 - APPENDIX
-- Home
-- A2. Home: one search box
+- The flow › Home
+- Home: one search box
 - After the first visit, every plan starts here; the rail on the left reaches every page.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 18
 - 1
 - 2
@@ -840,8 +846,9 @@ Exact face text:
 - 6
 - Sized for you
 - Who meals are sized for, with a link to change it.
+- ← Back to page 5
 
-## 19. A3. The plan page: what it is and how it fits
+## 19. The plan page: what it is and how it fits
 
 Layout: mp_walk
 
@@ -852,10 +859,10 @@ Message: Appendix: a closer look at one screen of the React app.
 Exact face text:
 
 - APPENDIX
-- Plan page
-- A3. The plan page: what it is and how it fits
+- The flow › Plan page
+- The plan page: what it is and how it fits
 - Chicken Fried Rice for the same profile, after saving it and ticking three items.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 19
 - 1
 - 2
@@ -881,8 +888,9 @@ Exact face text:
 - 6
 - Shopping list
 - A receipt grouped by aisle, priced per item; ticks stay as you shop.
+- ← Back to page 5
 
-## 20. A4. Ingredients, the receipt total and your rating
+## 20. Ingredients, the receipt total and your rating
 
 Layout: mp_walk
 
@@ -893,10 +901,10 @@ Message: Appendix: a closer look at one screen of the React app.
 Exact face text:
 
 - APPENDIX
-- After the plan
-- A4. Ingredients, the receipt total and your rating
+- The flow › After the plan
+- Ingredients, the receipt total and your rating
 - The Ingredients tab, the receipt's total and the rating, on the same page.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 20
 - 1
 - 2
@@ -922,8 +930,9 @@ Exact face text:
 - 6
 - How was it?
 - A 1 to 5 star rating and a note, saved with the plan.
+- ← Back to page 5
 
-## 21. A5. Workout days: today's workout replaces the usual week
+## 21. Workout days: today's workout replaces the usual week
 
 Layout: mp_bench
 
@@ -934,10 +943,10 @@ Message: Workout days counted the usual week's exercise twice; budgets now drop 
 Exact face text:
 
 - APPENDIX
-- Workout days
-- A5. Workout days: today's workout replaces the usual week
+- Calorie target › Workout days
+- Workout days: today's workout replaces the usual week
 - Workout check, 22 November 2026: 4 profiles × 6 workouts × 6 cravings, 144 plans, apart from the 72.
-- AI Meal Planner
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
 - 21
 - TAKEAWAY
 - Workout days counted the usual week's exercise twice; budgets now drop by it, and plans still meet their targets.
@@ -971,179 +980,9 @@ Exact face text:
 - for a 60-minute run, up from 238: past 30 minutes, / each minute now counts
 - 1 miss
 - Tuna Pasta Salad at a 378 kcal target: carbs 43%, / with the pasta already at its smallest portion
+- ← Back to page 7
 
-## 22. A6. With pinned USDA foods, 72 of 72 plans meet both targets
-
-Layout: mp_bench
-
-Reader question: Do the plans still hold with independent nutrition data?
-
-Message: The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.
-
-Exact face text:
-
-- APPENDIX
-- USDA data
-- A6. With pinned USDA foods, 72 of 72 plans meet both targets
-- The same 72 requests with ingredient nutrition from USDA FoodData Central, 23 November 2026.
-- AI Meal Planner
-- 22
-- TAKEAWAY
-- The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.
-- Benchmark plans, out of 72
-- Both targets met
-- Calories within 10%
-- 72
-- 72
-- Offline
-- local tables
-- 64
-- 47
-- Name search
-- energy read in kJ
-- 72
-- 50
-- Name search
-- kJ fixed
-- 72
-- 72
-- Pinned foods
-- one reviewed USDA ID each
-- 16 of 22
-- name-search misses came from one wrong match: / lean turkey mince found minced ham
-- 0 of 72
-- plans use an estimated ingredient, down from 68 / offline
-- 144 of 152
-- wider check; most of the 8 misses are Hass / avocado and store-bought hummus, kept on / purpose
-
-## 23. A7. The search test: 80 cravings with known right answers
-
-Layout: mp_match
-
-Reader question: How do we know whether search picked the right recipe?
-
-Message: A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
-
-Exact face text:
-
-- APPENDIX
-- Recipe search
-- A7. The search test: 80 cravings with known right answers
-- Each craving was labelled with the recipes that would satisfy it before any version of search was run.
-- AI Meal Planner
-- 23
-- TAKEAWAY
-- A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
-- Why one case fails: a vegan asks for "tacos"
-- CRAVING
-- tacos
-- Diet rule: vegan, so 30 of 76 recipes are safe.
-- THE RIGHT RECIPE, SAFE FOR A VEGAN
-- Tempeh Taco Bowl
-- taco
-- mexican
-- rice bowl
-- vegan
-- "tacos" is not "taco": no recipe shares a craving word
-- WHAT THE PLANNER SERVES
-- A standard meal
-- with a note that nothing on the menu matched
-- Direct
-- Uses the recipe's words: "chicken fried / rice", "turkey chili".
-- 28 cravings
-- Reworded
-- Little word overlap: "poke bowl", "fish / and chips", or misspelt "samon".
-- 28 cravings
-- Diet rule
-- A vegan's "fried rice" must find Tofu / Fried Rice, not the chicken one.
-- 12 cravings
-- Off-menu
-- "pizza" or "ice cream" should get a / standard meal and a note.
-- 12 cravings
-
-## 24. A8. Smarter search ranks better, but one rule still limits it
-
-Layout: mp_bench
-
-Reader question: Would a better search model pick better meals?
-
-Message: One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
-
-Exact face text:
-
-- APPENDIX
-- Recipe search
-- A8. Smarter search ranks better, but one rule still limits it
-- 80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.
-- AI Meal Planner
-- 24
-- TAKEAWAY
-- One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
-- 68 cravings with a right recipe: what each version serves
-- Standard meal (fell back)
-- Wrong recipe
-- Right recipe
-- TF-IDF
-- keywords, in the app
-- 49
-- 9
-- 10
-- Embeddings
-- MiniLM sentence model
-- 52
-- 6
-- 10
-- Hybrid
-- equal mix of both
-- 52
-- 6
-- 10
-- The same 10 cravings in every version
-- 56 of 68
-- ranked right first by embeddings, up from 50: better / ranking turns 3 wrong recipes into right ones
-- 11 of 12
-- off-menu cravings correctly fall back; lamb roast / gets a pork roast
-- 75% to 79%
-- of all 80 served right; the gain's 95% interval / includes zero
-
-## 25. A9. 16 cravings are wrong in every version, most of them reworded
-
-Layout: mp_dotgrid
-
-Reader question: Where does each version of search win or lose?
-
-Message: Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
-
-Exact face text:
-
-- APPENDIX
-- Recipe search
-- A9. 16 cravings are wrong in every version, most of them reworded
-- The same 80 cravings, one column each, grouped by kind and sorted so shared misses sit at the right.
-- AI Meal Planner
-- 25
-- TAKEAWAY
-- Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
-- Every craving is a column: a filled dot when that version served it right
-- TF-IDF
-- 60
-- Embeddings
-- 63
-- Hybrid
-- 63
-- Direct · 28
-- Reworded · 28
-- Diet rule · 12
-- Off-menu · 12
-- Shaded: wrong in all three versions (16 of 80), such as pho, poke bowl, porridge, prawns, dal, kebab, nachos and the misspelt samon. Scores at left are out of 80.
-- Steak and potatoes
-- keywords serve Steak Salad Bowl; embeddings find / Steak and Potato Wedges
-- Low-sodium bowl
-- for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the hybrid / keeps it
-- 2 of 10
-- shared fallbacks are plurals: prawns against "prawn", / tacos against "taco"
-
-## 26. A10. How the recipe search is built
+## 22. How the recipe search is built
 
 Layout: mp_rag_arch
 
@@ -1154,11 +993,11 @@ Message: Every meal comes from the 76 tested recipes: search only picks one, and
 Exact face text:
 
 - APPENDIX
-- Recipe search
-- A10. How the recipe search is built
+- Choosing the meal › How search works
+- How the recipe search is built
 - It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.
-- AI Meal Planner
-- 26
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 22
 - TAKEAWAY
 - Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.
 - Built once, when the service starts
@@ -1190,8 +1029,9 @@ Exact face text:
 - Sized to the meal target, then / checked
 - Fails: standard meal
 - A safe fallback, with a note
+- ← Back to page 8
 
-## 27. A11. One request through the search
+## 23. One request through the search
 
 Layout: mp_rag_trace
 
@@ -1202,11 +1042,11 @@ Message: Craving words decide whether a recipe is served; the vegan match only o
 Exact face text:
 
 - APPENDIX
-- Recipe search
-- A11. One request through the search
+- Choosing the meal › One request
+- One request through the search
 - A vegan asks for chicken fried rice: the real scores from the word index the live app runs.
-- AI Meal Planner
-- 27
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 23
 - TAKEAWAY
 - Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.
 - REQUEST
@@ -1244,3 +1084,200 @@ Exact face text:
 - Rebalanced to protein 23%, carbs 46%, fat 31%
 - 3 of 5 ingredients estimated, and labelled
 - Shopping list $17.90
+- ← Back to page 8
+
+## 24. With pinned USDA foods, 72 of 72 plans meet both targets
+
+Layout: mp_bench
+
+Reader question: Do the plans still hold with independent nutrition data?
+
+Message: The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.
+
+Exact face text:
+
+- APPENDIX
+- Nutrition › USDA data
+- With pinned USDA foods, 72 of 72 plans meet both targets
+- The same 72 requests with ingredient nutrition from USDA FoodData Central, 23 November 2026.
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 24
+- TAKEAWAY
+- The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.
+- Benchmark plans, out of 72
+- Both targets met
+- Calories within 10%
+- 72
+- 72
+- Offline
+- local tables
+- 64
+- 47
+- Name search
+- energy read in kJ
+- 72
+- 50
+- Name search
+- kJ fixed
+- 72
+- 72
+- Pinned foods
+- one reviewed USDA ID each
+- 16 of 22
+- name-search misses came from one wrong match: / lean turkey mince found minced ham
+- 0 of 72
+- plans use an estimated ingredient, down from 68 / offline
+- 144 of 152
+- wider check; most of the 8 misses are Hass / avocado and store-bought hummus, kept on / purpose
+- ← Back to page 9
+
+## 25. The search test: 80 cravings with known right answers
+
+Layout: mp_match
+
+Reader question: How do we know whether search picked the right recipe?
+
+Message: A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
+
+Exact face text:
+
+- APPENDIX
+- Limits › Search test
+- The search test: 80 cravings with known right answers
+- Each craving was labelled with the recipes that would satisfy it before any version of search was run.
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 25
+- TAKEAWAY
+- A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.
+- Why one case fails: a vegan asks for "tacos"
+- CRAVING
+- tacos
+- Diet rule: vegan, so 30 of 76 recipes are safe.
+- THE RIGHT RECIPE, SAFE FOR A VEGAN
+- Tempeh Taco Bowl
+- taco
+- mexican
+- rice bowl
+- vegan
+- "tacos" is not "taco": no recipe shares a craving word
+- WHAT THE PLANNER SERVES
+- A standard meal
+- with a note that nothing on the menu matched
+- Direct
+- Uses the recipe's words: "chicken fried / rice", "turkey chili".
+- 28 cravings
+- Reworded
+- Little word overlap: "poke bowl", "fish / and chips", or misspelt "samon".
+- 28 cravings
+- Diet rule
+- A vegan's "fried rice" must find Tofu / Fried Rice, not the chicken one.
+- 12 cravings
+- Off-menu
+- "pizza" or "ice cream" should get a / standard meal and a note.
+- 12 cravings
+- ← Back to page 14
+
+## 26. Smarter search ranks better, but one rule still limits it
+
+Layout: mp_bench
+
+Reader question: Would a better search model pick better meals?
+
+Message: One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
+
+Exact face text:
+
+- APPENDIX
+- Limits › Search results
+- Smarter search ranks better, but one rule still limits it
+- 80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 26
+- TAKEAWAY
+- One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.
+- 68 cravings with a right recipe: what each version serves
+- Standard meal (fell back)
+- Wrong recipe
+- Right recipe
+- TF-IDF
+- keywords, in the app
+- 49
+- 9
+- 10
+- Embeddings
+- MiniLM sentence model
+- 52
+- 6
+- 10
+- Hybrid
+- equal mix of both
+- 52
+- 6
+- 10
+- The same 10 cravings in every version
+- 56 of 68
+- ranked right first by embeddings, up from 50: better / ranking turns 3 wrong recipes into right ones
+- 11 of 12
+- off-menu cravings correctly fall back; lamb roast / gets a pork roast
+- 75% to 79%
+- of all 80 served right; the gain's 95% interval / includes zero
+- ← Back to page 14
+
+## 27. 16 cravings are wrong in every version, most of them reworded
+
+Layout: mp_dotgrid
+
+Reader question: Where does each version of search win or lose?
+
+Message: Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
+
+Exact face text:
+
+- APPENDIX
+- Limits › Search by kind
+- 16 cravings are wrong in every version, most of them reworded
+- The same 80 cravings, one column each, grouped by kind and sorted so shared misses sit at the right.
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 27
+- TAKEAWAY
+- Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.
+- Every craving is a column: a filled dot when that version served it right
+- TF-IDF
+- 60
+- Embeddings
+- 63
+- Hybrid
+- 63
+- Direct · 28
+- Reworded · 28
+- Diet rule · 12
+- Off-menu · 12
+- Shaded: wrong in all three versions (16 of 80), such as pho, poke bowl, porridge, prawns, dal, kebab, nachos and the misspelt samon. Scores at left are out of 80.
+- Steak and potatoes
+- keywords serve Steak Salad Bowl; embeddings find / Steak and Potato Wedges
+- Low-sodium bowl
+- for a chicken rice bowl with high blood pressure, / embeddings lose the low-sodium recipe; the hybrid / keeps it
+- 2 of 10
+- shared fallbacks are plurals: prawns against "prawn", / tacos against "taco"
+- ← Back to page 14
+
+## 28. Photo credits
+
+Layout: references
+
+Reader question: Where do the photos come from?
+
+Message: Appendix: photo credits.
+
+Exact face text:
+
+- APPENDIX
+- Photo credits
+- Photo credits
+- Every photo is CC0 1.0 from Wikimedia Commons, by Andy Li; none shows the app's own meals.
+- AI Meal Planner · Manh Tuan (Mike) Nguyen
+- 28
+- Cover: Chicken fried rice, Stir Fry by CK (2023), Andy Li, CC0 1.0
+- Why it matters: Spaghetti bolognese, Enzo's (2026), Andy Li, CC0 1.0
+- Thank you: Miso aubergine and salmon poke bowls, Island Poké (2023), Andy Li, CC0 1.0
+- Search test: Cajun cauliflower tacos, The Cow Shed (2026), Andy Li, CC0 1.0

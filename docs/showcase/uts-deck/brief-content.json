@@ -233,9 +233,9 @@
           "through": "walk4"
         },
         {
-          "title": "Appendix: workout days, USDA foods and how recipe search works",
+          "title": "Appendix: workout days, how search works, USDA foods, the search test and photo credits",
           "from": "workouts",
-          "through": "rag_trace"
+          "through": "credits"
         }
       ]
     },
@@ -1327,7 +1327,7 @@
       "notes": {
         "purpose": "Put the limits in one place.",
         "script": [
-          "Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet. Recipe search was measured on 29 December: it serves the right recipe for 75% of 80 labelled cravings, and the appendix, A7 to A9, shows where it fails.",
+          "Plans hit their targets on fixed requests, offline and on USDA data, but those requests guided the fixes. Calorie inputs are modelled. Nobody has used it yet. Recipe search was measured on 29 December: it serves the right recipe for 75% of 80 labelled cravings, and the search test pages in the appendix show where it fails.",
           "Sources: docs/4_next_steps.md §7; docs/7_meal_quality.md §5 to §7; docs/10_retrieval_quality.md; DEC-31, DEC-42, DEC-46."
         ],
         "references": [
@@ -1433,7 +1433,7 @@
           "items": [
             "Use ratings in ranking",
             "Review the 28% meal target",
-            "Fix the search word rule (A8)"
+            "Fix the search word rule (page {p:search})"
           ],
           "icons": [
             "restaurant",
@@ -1510,7 +1510,7 @@
       "topic": "First visit",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A1. First visit: your details, asked once",
+      "title": "First visit: your details, asked once",
       "subtitle": "Kept on this device; the Profile page can change them or forget them.",
       "question": "What does the app ask for, and why?",
       "image": {
@@ -1579,7 +1579,8 @@
         "references": [
           "sources.md"
         ]
-      }
+      },
+      "parent": "flow"
     },
     {
       "id": "walk2",
@@ -1588,7 +1589,7 @@
       "topic": "Home",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A2. Home: one search box",
+      "title": "Home: one search box",
       "subtitle": "After the first visit, every plan starts here; the rail on the left reaches every page.",
       "question": "Where does a person start?",
       "image": {
@@ -1657,7 +1658,8 @@
         "references": [
           "sources.md"
         ]
-      }
+      },
+      "parent": "flow"
     },
     {
       "id": "walk3",
@@ -1666,7 +1668,7 @@
       "topic": "Plan page",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A3. The plan page: what it is and how it fits",
+      "title": "The plan page: what it is and how it fits",
       "subtitle": "Chicken Fried Rice for the same profile, after saving it and ticking three items.",
       "question": "What does a plan show?",
       "image": {
@@ -1735,7 +1737,8 @@
         "references": [
           "sources.md"
         ]
-      }
+      },
+      "parent": "flow"
     },
     {
       "id": "walk4",
@@ -1744,7 +1747,7 @@
       "topic": "After the plan",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A4. Ingredients, the receipt total and your rating",
+      "title": "Ingredients, the receipt total and your rating",
       "subtitle": "The Ingredients tab, the receipt's total and the rating, on the same page.",
       "question": "What else is on the page?",
       "image": {
@@ -1813,7 +1816,8 @@
         "references": [
           "sources.md"
         ]
-      }
+      },
+      "parent": "flow"
     },
     {
       "id": "workouts",
@@ -1822,7 +1826,7 @@
       "topic": "Workout days",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A5. Workout days: today's workout replaces the usual week",
+      "title": "Workout days: today's workout replaces the usual week",
       "subtitle": "Workout check, 22 November 2026: 4 profiles × 6 workouts × 6 cravings, 144 plans, apart from the 72.",
       "takeaway": "Workout days counted the usual week's exercise twice; budgets now drop by it, and plans still meet their targets.",
       "question": "What happens when people say what exercise they did today?",
@@ -1923,7 +1927,230 @@
           "sources.md",
           "claims-register.md"
         ]
-      }
+      },
+      "parent": "calories"
+    },
+    {
+      "id": "rag_arch",
+      "layout": "mp_rag_arch",
+      "section": "Appendix",
+      "topic": "How search works",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "How the recipe search is built",
+      "subtitle": "It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.",
+      "takeaway": "Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.",
+      "question": "What is inside the recipe search?",
+      "rag": {
+        "once": {
+          "title": "Built once, when the service starts",
+          "sub": "Nothing is trained here: the index is rebuilt from the recipe file at start-up.",
+          "index_step": 2,
+          "steps": [
+            {
+              "icon": "menu_book",
+              "title": "76 tested recipes",
+              "text": "Name, description, tags, diet flags and ingredients"
+            },
+            {
+              "icon": "receipt_long",
+              "title": "Search text",
+              "text": "Each recipe's fields joined into one lower-case text"
+            },
+            {
+              "title": "Word index (TF-IDF)",
+              "text": "Words and word pairs; common English words left out",
+              "logos": [
+                "scikitlearn"
+              ]
+            },
+            {
+              "title": "Embeddings, optional",
+              "text": "MiniLM vectors in FAISS; **off** in the live app",
+              "optional": true
+            }
+          ]
+        },
+        "each": {
+          "title": "For every request",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "Request",
+              "text": "A craving, plus the person's diet rules and health conditions"
+            },
+            {
+              "n": 1,
+              "title": "Drop unsafe",
+              "text": "Recipes that break a rule are dropped by their **allergen tags**"
+            },
+            {
+              "n": 2,
+              "title": "Score",
+              "text": "Similarity, **+0.1** per craving word (up to 0.3), **×0.15** if none",
+              "uses_index": true
+            },
+            {
+              "n": 3,
+              "title": "Rank",
+              "text": "A diet match adds a bonus that **orders** recipes"
+            },
+            {
+              "n": 4,
+              "title": "Gate",
+              "text": "The top recipe must score **0.16** on the craving alone"
+            }
+          ],
+          "outcomes": [
+            {
+              "label": "PASSES",
+              "title": "Passes: recipe served",
+              "text": "Sized to the meal target, then checked",
+              "tone": "teal"
+            },
+            {
+              "label": "FAILS",
+              "title": "Fails: standard meal",
+              "text": "A safe fallback, **with a note**",
+              "tone": "ochre"
+            }
+          ]
+        }
+      },
+      "notes": {
+        "purpose": "Appendix: the recipe search, from the recipe file to the served meal.",
+        "script": [
+          "People call this RAG, so it is worth being exact: it retrieves a tested recipe and never generates one. The recipe, its ingredients and its numbers always come from the corpus; Gemini, when a key is set, writes one sentence about the chosen meal and is told not to add ingredients or calories.",
+          "At start-up the 76 recipes are joined into search text and indexed by words and word pairs. An embeddings index can sit beside it, but the live app does not install it.",
+          "For each request, unsafe recipes go first, by allergen tags. The rest are scored on the craving, with a bonus per craving word and a heavy cut when no craving word appears. A diet match orders the list but cannot carry a recipe past the gate, which needs 0.16 on the craving alone. Below that, the person gets a standard meal and a note.",
+          "Sources: backend/app/rag/retriever.py; backend/app/agents/meal_recommendation_agent.py; DEC-27, DEC-34, DEC-46."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "parent": "choosing"
+    },
+    {
+      "id": "rag_trace",
+      "layout": "mp_rag_trace",
+      "section": "Appendix",
+      "topic": "One request",
+      "accent": "slate",
+      "header_style": "appendix",
+      "title": "One request through the search",
+      "subtitle": "A vegan asks for chicken fried rice: the real scores from the word index the live app runs.",
+      "takeaway": "Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.",
+      "question": "What happens to one real request?",
+      "trace": {
+        "request_label": "REQUEST",
+        "craving": "chicken fried rice",
+        "diet": "vegan",
+        "funnel": [
+          [
+            "76",
+            "recipes"
+          ],
+          [
+            "30",
+            "safe for a vegan"
+          ],
+          [
+            "6",
+            "pass the gate"
+          ],
+          [
+            "1",
+            "served"
+          ]
+        ],
+        "chart_title": "How the top scores add up",
+        "parts": [
+          [
+            "Similarity",
+            "#414487"
+          ],
+          [
+            "Craving words",
+            "#2A788E"
+          ],
+          [
+            "Vegan match, not counted at the gate",
+            "#22A884"
+          ]
+        ],
+        "max": 0.65,
+        "gate": 0.16,
+        "gate_label": "gate 0.16",
+        "rows": [
+          {
+            "name": "Tofu Fried Rice",
+            "values": [
+              0.315,
+              0.2,
+              0.08
+            ],
+            "total": "0.60",
+            "note": "\"fried\" and \"rice\""
+          },
+          {
+            "name": "Vegan Burrito Bowl",
+            "values": [
+              0.081,
+              0.1,
+              0.08
+            ],
+            "total": "0.26",
+            "note": "\"rice\" only"
+          },
+          {
+            "name": "Edamame Brown Rice Bowl",
+            "values": [
+              0.069,
+              0.1,
+              0.08
+            ],
+            "total": "0.25",
+            "note": "\"rice\" only"
+          },
+          {
+            "name": "Vegan Oat Bowl",
+            "values": [
+              0.0064,
+              0,
+              0.08
+            ],
+            "total": "0.09",
+            "note": "no craving word: ×0.15",
+            "cut": true
+          }
+        ],
+        "served_label": "SERVED, FOR AN AVERAGE MAN",
+        "served": "Tofu Fried Rice",
+        "served_items": [
+          "Portions ×**1.28**, from 633 kcal to an **809 kcal** target",
+          "**809 kcal** after the nutrition check",
+          "Rebalanced to protein 23%, carbs 46%, fat 31%",
+          "**3 of 5** ingredients estimated, and labelled",
+          "Shopping list **$17.90**"
+        ]
+      },
+      "notes": {
+        "purpose": "Appendix: one real request, scored step by step.",
+        "script": [
+          "This is the same request as the choosing slide: a vegan asks for chicken fried rice. 30 of the 76 recipes are safe for a vegan, 6 pass the gate, and one is served.",
+          "Tofu Fried Rice scores 0.32 on similarity, plus 0.2 for two craving words, fried and rice. That 0.52 is what the gate sees. The vegan match adds 0.08, but only to order recipes that already pass. Chicken is in no vegan recipe, so it adds nothing.",
+          "Vegan Oat Bowl shares no craving word, so its similarity is cut to 15%: that cut is the word gate from the search test pages, and it is also why tacos misses taco.",
+          "Then the planner sizes the recipe to the meal target, checks each ingredient's nutrition, rebalances the macros and prices a shopping list.",
+          "Sources: retriever run on main with backend tfidf, 30 December 2026; scripts/meal_quality_baseline.py service, average man, vegan."
+        ],
+        "references": [
+          "sources.md",
+          "claims-register.md"
+        ]
+      },
+      "parent": "choosing"
     },
     {
       "id": "usda",
@@ -1932,7 +2159,7 @@
       "topic": "USDA data",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A6. With pinned USDA foods, 72 of 72 plans meet both targets",
+      "title": "With pinned USDA foods, 72 of 72 plans meet both targets",
       "subtitle": "The same 72 requests with ingredient nutrition from USDA FoodData Central, 23 November 2026.",
       "takeaway": "The early drop measured the lookup, not the recipes: pinned to the right foods, every plan meets its targets.",
       "question": "Do the plans still hold with independent nutrition data?",
@@ -2014,16 +2241,17 @@
           "sources.md",
           "claims-register.md"
         ]
-      }
+      },
+      "parent": "nutrition"
     },
     {
       "id": "search_how",
       "layout": "mp_match",
       "section": "Appendix",
-      "topic": "Recipe search",
+      "topic": "Search test",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A7. The search test: 80 cravings with known right answers",
+      "title": "The search test: 80 cravings with known right answers",
       "subtitle": "Each craving was labelled with the recipes that would satisfy it before any version of search was run.",
       "takeaway": "A case passes only if the right recipe comes first and is served; an off-menu case passes only if it falls back.",
       "question": "How do we know whether search picked the right recipe?",
@@ -2086,16 +2314,17 @@
         "result_label": "WHAT THE PLANNER SERVES",
         "result": "A standard meal",
         "result_note": "with a note that nothing on the menu matched"
-      }
+      },
+      "parent": "limits"
     },
     {
       "id": "search",
       "layout": "mp_bench",
       "section": "Appendix",
-      "topic": "Recipe search",
+      "topic": "Search results",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A8. Smarter search ranks better, but one rule still limits it",
+      "title": "Smarter search ranks better, but one rule still limits it",
       "subtitle": "80 labelled cravings, three versions of recipe search on the same requests, 29 December 2026.",
       "takeaway": "One rule, not the search engine, now limits search: the same 10 cravings fall back in every version.",
       "question": "Would a better search model pick better meals?",
@@ -2177,16 +2406,17 @@
           "sources.md",
           "claims-register.md"
         ]
-      }
+      },
+      "parent": "limits"
     },
     {
       "id": "search_kinds",
       "layout": "mp_dotgrid",
       "section": "Appendix",
-      "topic": "Recipe search",
+      "topic": "Search by kind",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A9. 16 cravings are wrong in every version, most of them reworded",
+      "title": "16 cravings are wrong in every version, most of them reworded",
       "subtitle": "The same 80 cravings, one column each, grouped by kind and sorted so shared misses sit at the right.",
       "takeaway": "Better models move a few dots; the shaded band of shared misses is what the next fix has to shrink.",
       "question": "Where does each version of search win or lose?",
@@ -2902,221 +3132,41 @@
           }
         ],
         "caption": "**Shaded: wrong in all three versions (16 of 80)**, such as pho, poke bowl, porridge, prawns, dal, kebab, nachos and the misspelt samon. Scores at left are out of 80."
-      }
+      },
+      "parent": "limits"
     },
     {
-      "id": "rag_arch",
-      "layout": "mp_rag_arch",
+      "id": "credits",
+      "layout": "references",
       "section": "Appendix",
-      "topic": "Recipe search",
+      "topic": "Photo credits",
       "accent": "slate",
       "header_style": "appendix",
-      "title": "A10. How the recipe search is built",
-      "subtitle": "It retrieves a tested recipe; it never writes one. The index is built once, then each request runs four steps.",
-      "takeaway": "Every meal comes from the 76 tested recipes: search only picks one, and a weak match gets a standard meal, not a made-up one.",
-      "question": "What is inside the recipe search?",
-      "rag": {
-        "once": {
-          "title": "Built once, when the service starts",
-          "sub": "Nothing is trained here: the index is rebuilt from the recipe file at start-up.",
-          "index_step": 2,
-          "steps": [
-            {
-              "icon": "menu_book",
-              "title": "76 tested recipes",
-              "text": "Name, description, tags, diet flags and ingredients"
-            },
-            {
-              "icon": "receipt_long",
-              "title": "Search text",
-              "text": "Each recipe's fields joined into one lower-case text"
-            },
-            {
-              "title": "Word index (TF-IDF)",
-              "text": "Words and word pairs; common English words left out",
-              "logos": [
-                "scikitlearn"
-              ]
-            },
-            {
-              "title": "Embeddings, optional",
-              "text": "MiniLM vectors in FAISS; **off** in the live app",
-              "optional": true
-            }
-          ]
+      "title": "Photo credits",
+      "subtitle": "Every photo is CC0 1.0 from Wikimedia Commons, by Andy Li; none shows the app's own meals.",
+      "question": "Where do the photos come from?",
+      "items": [
+        {
+          "label": "Cover: Chicken fried rice, Stir Fry by CK (2023), Andy Li, CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Chicken_fried_rice_-_Stir_Fry_by_CK_2023-12-02.jpg"
         },
-        "each": {
-          "title": "For every request",
-          "steps": [
-            {
-              "icon": "person",
-              "title": "Request",
-              "text": "A craving, plus the person's diet rules and health conditions"
-            },
-            {
-              "n": 1,
-              "title": "Drop unsafe",
-              "text": "Recipes that break a rule are dropped by their **allergen tags**"
-            },
-            {
-              "n": 2,
-              "title": "Score",
-              "text": "Similarity, **+0.1** per craving word (up to 0.3), **×0.15** if none",
-              "uses_index": true
-            },
-            {
-              "n": 3,
-              "title": "Rank",
-              "text": "A diet match adds a bonus that **orders** recipes"
-            },
-            {
-              "n": 4,
-              "title": "Gate",
-              "text": "The top recipe must score **0.16** on the craving alone"
-            }
-          ],
-          "outcomes": [
-            {
-              "label": "PASSES",
-              "title": "Passes: recipe served",
-              "text": "Sized to the meal target, then checked",
-              "tone": "teal"
-            },
-            {
-              "label": "FAILS",
-              "title": "Fails: standard meal",
-              "text": "A safe fallback, **with a note**",
-              "tone": "ochre"
-            }
-          ]
+        {
+          "label": "Why it matters: Spaghetti bolognese, Enzo's (2026), Andy Li, CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_bolognese_-_Enzo%27s_2026-04-21.jpg"
+        },
+        {
+          "label": "Thank you: Miso aubergine and salmon poke bowls, Island Poké (2023), Andy Li, CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Miso_Aubergine_and_California_Salmon_poke_bowls_-_Island_Pok%C3%A9_2023-08-13.jpg"
+        },
+        {
+          "label": "Search test: Cajun cauliflower tacos, The Cow Shed (2026), Andy Li, CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Cajun_Cauliflower_Tacos_-_The_Cow_Shed_2026-06-15.jpg"
         }
-      },
+      ],
       "notes": {
-        "purpose": "Appendix: the recipe search, from the recipe file to the served meal.",
+        "purpose": "Appendix: photo credits.",
         "script": [
-          "People call this RAG, so it is worth being exact: it retrieves a tested recipe and never generates one. The recipe, its ingredients and its numbers always come from the corpus; Gemini, when a key is set, writes one sentence about the chosen meal and is told not to add ingredients or calories.",
-          "At start-up the 76 recipes are joined into search text and indexed by words and word pairs. An embeddings index can sit beside it, but the live app does not install it.",
-          "For each request, unsafe recipes go first, by allergen tags. The rest are scored on the craving, with a bonus per craving word and a heavy cut when no craving word appears. A diet match orders the list but cannot carry a recipe past the gate, which needs 0.16 on the craving alone. Below that, the person gets a standard meal and a note.",
-          "Sources: backend/app/rag/retriever.py; backend/app/agents/meal_recommendation_agent.py; DEC-27, DEC-34, DEC-46."
-        ],
-        "references": [
-          "sources.md",
-          "claims-register.md"
-        ]
-      }
-    },
-    {
-      "id": "rag_trace",
-      "layout": "mp_rag_trace",
-      "section": "Appendix",
-      "topic": "Recipe search",
-      "accent": "slate",
-      "header_style": "appendix",
-      "title": "A11. One request through the search",
-      "subtitle": "A vegan asks for chicken fried rice: the real scores from the word index the live app runs.",
-      "takeaway": "Craving words decide whether a recipe is served; the vegan match only orders recipes that already pass.",
-      "question": "What happens to one real request?",
-      "trace": {
-        "request_label": "REQUEST",
-        "craving": "chicken fried rice",
-        "diet": "vegan",
-        "funnel": [
-          [
-            "76",
-            "recipes"
-          ],
-          [
-            "30",
-            "safe for a vegan"
-          ],
-          [
-            "6",
-            "pass the gate"
-          ],
-          [
-            "1",
-            "served"
-          ]
-        ],
-        "chart_title": "How the top scores add up",
-        "parts": [
-          [
-            "Similarity",
-            "#414487"
-          ],
-          [
-            "Craving words",
-            "#2A788E"
-          ],
-          [
-            "Vegan match, not counted at the gate",
-            "#22A884"
-          ]
-        ],
-        "max": 0.65,
-        "gate": 0.16,
-        "gate_label": "gate 0.16",
-        "rows": [
-          {
-            "name": "Tofu Fried Rice",
-            "values": [
-              0.315,
-              0.2,
-              0.08
-            ],
-            "total": "0.60",
-            "note": "\"fried\" and \"rice\""
-          },
-          {
-            "name": "Vegan Burrito Bowl",
-            "values": [
-              0.081,
-              0.1,
-              0.08
-            ],
-            "total": "0.26",
-            "note": "\"rice\" only"
-          },
-          {
-            "name": "Edamame Brown Rice Bowl",
-            "values": [
-              0.069,
-              0.1,
-              0.08
-            ],
-            "total": "0.25",
-            "note": "\"rice\" only"
-          },
-          {
-            "name": "Vegan Oat Bowl",
-            "values": [
-              0.0064,
-              0,
-              0.08
-            ],
-            "total": "0.09",
-            "note": "no craving word: ×0.15",
-            "cut": true
-          }
-        ],
-        "served_label": "SERVED, FOR AN AVERAGE MAN",
-        "served": "Tofu Fried Rice",
-        "served_items": [
-          "Portions ×**1.28**, from 633 kcal to an **809 kcal** target",
-          "**809 kcal** after the nutrition check",
-          "Rebalanced to protein 23%, carbs 46%, fat 31%",
-          "**3 of 5** ingredients estimated, and labelled",
-          "Shopping list **$17.90**"
-        ]
-      },
-      "notes": {
-        "purpose": "Appendix: one real request, scored step by step.",
-        "script": [
-          "This is the same request as the choosing slide: a vegan asks for chicken fried rice. 30 of the 76 recipes are safe for a vegan, 6 pass the gate, and one is served.",
-          "Tofu Fried Rice scores 0.32 on similarity, plus 0.2 for two craving words, fried and rice. That 0.52 is what the gate sees. The vegan match adds 0.08, but only to order recipes that already pass. Chicken is in no vegan recipe, so it adds nothing.",
-          "Vegan Oat Bowl shares no craving word, so its similarity is cut to 15%: that cut is the word gate from A7 to A9, and it is also why tacos misses taco.",
-          "Then the planner sizes the recipe to the meal target, checks each ingredient's nutrition, rebalances the macros and prices a shopping list.",
-          "Sources: retriever run on main with backend tfidf, 30 December 2026; scripts/meal_quality_baseline.py service, average man, vegan."
+          "All four photos are public-domain (CC0 1.0) pictures from Wikimedia Commons, cropped to fit. Their provenance files sit beside them in assets/photos."
         ],
         "references": [
           "sources.md",
@@ -3130,5 +3180,7 @@
   "partner_logo": {
     "path": "assets/brand/ai-meal-planner-mark.svg",
     "alt": "AI Meal Planner logo"
-  }
+  },
+  "public": true,
+  "reference_style": "linked"
 }

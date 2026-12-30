@@ -1315,6 +1315,24 @@ def mp_rag_trace(L, p, slide):
         y += inked(L, p, item, sx + 26, y, sw - 40, 10) + 11
 
 
-LAYOUTS = {f.__name__: f for f in (mp_arch_flow, mp_cover, mp_agenda, mp_close, mp_summary, mp_problem, mp_flow, mp_agents, mp_calories, mp_choosing, mp_nutrition,
+_LAYOUTS = {f.__name__: f for f in (mp_arch_flow, mp_cover, mp_agenda, mp_close, mp_summary, mp_problem, mp_flow, mp_agents, mp_calories, mp_choosing, mp_nutrition,
                                    mp_good, mp_results, mp_architecture, mp_engineering, mp_limits, mp_next, mp_walk,
                                    mp_bench, mp_dotgrid, mp_match, mp_rag_arch, mp_rag_trace)}
+
+
+def back_link_clear_of_logos(layout):
+    """Kit 0.15.0 ends an appendix page's "Back to page N" at x = 875, where it assumes one header logo. This deck
+    has two (AI Meal Planner and UTS), so the link would sit on the first; end it 12 pt left of that logo instead."""
+    def wrapped(L, p, slide):
+        layout(L, p, slide)
+        pairing = slide.get('pairing') or {}
+        if 'back' in pairing and not slide.get('chapter_badges'):
+            from uts_kit.appendix import draw
+            logos_x = [op['x'] for op in p.ops if op['op'] == 'add-image' and op['y'] < 60 and op['x'] > 600]
+            draw(L, p, slide, min(logos_x, default=887) - 12)
+            slide.pop('pairing')
+    wrapped.__name__ = layout.__name__
+    return wrapped
+
+
+LAYOUTS = {name: back_link_clear_of_logos(f) for name, f in _LAYOUTS.items()}

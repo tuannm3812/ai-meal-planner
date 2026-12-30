@@ -8829,3 +8829,13 @@ meal); A11 (`mp_rag_trace`) traces vegan "chicken fried rice" with real TF-IDF s
 served plan. Both say plainly that it retrieves tested recipes and never generates one. Verified:
 27-page build, `check_deck` no problems, `check_markers` 0, `audit_layout` unchanged (page 1 only);
 pages 1 to 25 unchanged except the agenda line.
+
+## 2026-12-30 — Claude — Deck on UTS deck kit 0.15.0
+
+Mike asked to follow the latest kit. Pinned kit 0.15.0 (engine unchanged); the deck built identically
+before any opt-in. Then: appendix pages name their main page (`parent`) and follow its order, no
+"A1"-style title codes, a photo credits page, linked references, the two-part footer and
+`public: true`. `project_layouts.py` wraps every layout to keep the kit's "Back to page" link clear of
+this deck's two header logos. Verified: 28 pages; check_deck, check_markers, check_references,
+text overlap, box clearance and check_public all clean; audit_layout unchanged (page 1 only);
+audit_consistency's 2 agenda-label findings kept on purpose (QA.md).
