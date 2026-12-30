@@ -43,3 +43,9 @@ Checked: built and exported on a copy, every page compared as an image with a 0.
 The owner asked for one style for notes, superscripts, links and footers in every deck. `kit-pin.json` records kit 0.12.0 (bfcb2ee) and engine 80208d7, and the brief sets `"reference_style": "linked"`. Page numbers in the text and agenda rows open their page. The footer is now the project name and the author. No slide text changes. `output/deck.pdf` and its small records are rebuilt. `output/deck.html` (15 MB) is still the earlier build, without the new links and footer.
 
 Checked: built and exported on a copy, and compared page by page with a build of the old brief. Only pages with links or reset notes change, apart from the footer. `check_deck` reports 0 problems, `check_references` 0 and `check_markers` 0 findings, and `audit_layout` 10 findings (10 before). Not checked: every changed page by eye; no external review.
+
+## 30 December 2026: new closing slide, kit 0.14.0
+
+The owner approved the closing text after seeing before and after pages. Slide 16 now uses the kit's `closing_summary` layout: the headline, one result, its limit, the next step, two links and the author. Its picture is a 400 × 540 crop, `closing-slide`, of a picture the deck already had. `kit-pin.json` records kit 0.14.0 (806a8f6) and engine c12f070; the kit's other changes since 0.12.0 are opt-in and not used here. `output/deck.html` (15 MB) is still the earlier build.
+
+Checked: built and exported in place. Only page 16 of the PDF differs from the last commit. `check_deck` reports 0 problems; `check_markers`, `check_references` and `check_text_overlap` 0 findings. The closing slide was viewed. Not checked: browser navigation; no external review.

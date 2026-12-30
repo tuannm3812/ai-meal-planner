@@ -177,12 +177,14 @@ References:
 - sources.md
 - claims-register.md
 
-## 16. Thank you
+## 16. One meal, sized to your body
+and goal
 
-Thank the audience and point to the demo and code.
+Close the main deck with the result, its limit and the next step.
 
-Thank you. That's AI Meal Planner: one craving in, one meal sized to you, with each ingredient's source shown.
-The demo and the code are linked here.
+One meal, sized to your body and goal, with each ingredient's source shown.
+All 72 plans in our own offline benchmark met the calorie and macro targets, and 144 of 152 in the wider check. Nobody has used the app yet.
+Meal ratings come next. The demo is linked here. Thank you.
 
 References:
 - sources.md

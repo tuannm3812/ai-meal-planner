@@ -30617,122 +30617,138 @@
     },
     {
       "id": "close",
-      "layout": "mp_close",
       "accent": "slate",
-      "section": "",
-      "title": "Thank you",
-      "subtitle": "",
-      "thanks": "Try the live demo, read the code, and send me your feedback.",
-      "links": [
-        [
-          "Demo",
-          "tuannm3812-ai-meal-planner.streamlit.app"
-        ],
-        [
-          "Code",
-          "github.com/tuannm3812/ai-meal-planner"
-        ]
-      ],
-      "qr_label": "Scan for the live demo",
       "image": {
-        "path": "assets/photos/close-two-bowls.jpg",
+        "path": "assets/photos/closing-slide.jpg",
         "alt": "Photo of two different poke bowls side by side on a wooden table."
       },
-      "image_caption": "Two people, two cravings, two different plates.",
       "question": "Where do I try it?",
+      "layout": "closing_summary",
+      "title": "One meal, sized to your body\nand goal",
+      "result": {
+        "text": "72 of 72 plans met the calorie and macro targets",
+        "detail": "Our own offline benchmark; 10 of 72 at the first run"
+      },
+      "evidence": {
+        "text": "144 of 152 in the wider check on USDA data",
+        "detail": "The checks guided the fixes, and nobody has used the app yet"
+      },
+      "next": {
+        "text": "Use meal ratings in the ranking",
+        "detail": "Then live store prices, and a dietitian to review the rules"
+      },
+      "links": [
+        {
+          "slide": "results"
+        },
+        {
+          "label": "Try the live demo",
+          "url": "https://tuannm3812-ai-meal-planner.streamlit.app"
+        }
+      ],
+      "contact": "A study project, not medical advice.",
       "notes": {
-        "purpose": "Thank the audience and point to the demo and code.",
+        "purpose": "Close the main deck with the result, its limit and the next step.",
         "script": [
-          "Thank you. That's AI Meal Planner: one craving in, one meal sized to you, with each ingredient's source shown.",
-          "The demo and the code are linked here."
+          "One meal, sized to your body and goal, with each ingredient's source shown.",
+          "All 72 plans in our own offline benchmark met the calorie and macro targets, and 144 of 152 in the wider check. Nobody has used the app yet.",
+          "Meal ratings come next. The demo is linked here. Thank you."
         ],
         "references": [
           "sources.md"
         ]
       },
-      "header_style": "appendix",
-      "image_note": "A study project, not medical advice.",
       "n": 16,
       "takeaways": [],
       "marker_pairs": [],
       "ops": [
         {
           "op": "add-image",
-          "id": "im12",
+          "id": "im1",
+          "path": "assets/photos/closing-slide.jpg",
+          "alt": "Photo of two different poke bowls side by side on a wooden table.",
+          "x": 560,
+          "y": 0,
+          "width": 400,
+          "height": 540
+        },
+        {
+          "op": "add-image",
+          "id": "im2",
           "path": "assets/brand/uts-logo.svg",
           "alt": "University of Technology Sydney",
           "x": 43.5,
-          "y": 39,
-          "width": 62,
-          "height": 62
+          "y": 28,
+          "width": 48,
+          "height": 48
         },
         {
           "op": "add-line",
           "slide": "close",
-          "id": "l13",
-          "x": 113.5,
-          "y": 43,
+          "id": "l3",
+          "x": 99.5,
+          "y": 31,
           "width": 0.0,
-          "height": 54,
+          "height": 42,
           "color": "#D5DBE8",
           "line_weight": 0.75
         },
         {
           "op": "add-image",
-          "id": "im14",
+          "id": "im4",
           "path": "assets/brand/ai-meal-planner-mark.svg",
           "alt": "AI Meal Planner logo",
-          "x": 121.5,
-          "y": 39,
-          "width": 62,
-          "height": 62
+          "x": 107.5,
+          "y": 28,
+          "width": 48,
+          "height": 48
         },
         {
           "op": "add-shape",
           "slide": "close",
-          "id": "r15",
+          "id": "r5",
           "shape_type": "RECTANGLE",
           "x": 0,
-          "y": 160,
-          "width": 505,
-          "height": 124,
+          "y": 92,
+          "width": 560,
+          "height": 120,
           "background_color": "#EEF1F7"
         },
         {
           "op": "add-shape",
           "slide": "close",
-          "id": "r16",
+          "id": "r6",
           "shape_type": "RECTANGLE",
           "x": 0,
-          "y": 160,
+          "y": 92,
           "width": 8,
-          "height": 124,
+          "height": 120,
           "background_color": "#22325A"
         },
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t17",
+          "id": "t7",
           "text": "Thank you",
           "x": 36.3,
-          "y": 170.8,
-          "width": 434.4,
-          "height": 63.0,
-          "font_size": 36,
+          "y": 94.8,
+          "width": 104.4,
+          "height": 33.3,
+          "font_size": 14,
           "font_family": "Google Sans",
-          "color": "#14213D",
+          "color": "#22325A",
           "bold": true
         },
         {
           "op": "style-paragraph",
-          "element": "t17",
+          "element": "t7",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t17",
+          "element": "t7",
           "start": 0,
           "end": 9,
           "bold": true
@@ -30740,32 +30756,264 @@
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t18",
-          "text": "Try the live demo, read the code, and send me your feedback.",
-          "x": 36.3,
-          "y": 232.8,
-          "width": 444.4,
-          "height": 30.6,
-          "font_size": 12,
+          "id": "t8",
+          "text": "Questions welcome",
+          "x": 115.01666666666667,
+          "y": 98.3,
+          "width": 425.6833333333333,
+          "height": 27.9,
+          "font_size": 10,
           "font_family": "Google Sans",
-          "color": "#14213D",
+          "color": "#55607A",
           "bold": false
         },
         {
           "op": "style-paragraph",
-          "element": "t18",
+          "element": "t8",
+          "start": 0,
+          "end": 17,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t9",
+          "text": "One meal, sized to your body\nand goal",
+          "x": 36.3,
+          "y": 119.8,
+          "width": 504.4,
+          "height": 85.4,
+          "font_size": 26,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t9",
+          "start": 0,
+          "end": 37,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t9",
+          "start": 0,
+          "end": 37,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t10",
+          "text": "Result",
+          "x": 36.3,
+          "y": 218.4,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#22325A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t10",
+          "start": 0,
+          "end": 6,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t10",
+          "start": 0,
+          "end": 6,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t11",
+          "text": "72 of 72 plans met the calorie and macro targets",
+          "x": 112.3,
+          "y": 216.8,
+          "width": 428.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t11",
+          "start": 0,
+          "end": 48,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t11",
+          "start": 0,
+          "end": 48,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t12",
+          "text": "Our own offline benchmark; 10 of 72 at the first run",
+          "x": 112.3,
+          "y": 235.3,
+          "width": 428.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t12",
+          "start": 0,
+          "end": 52,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "close",
+          "id": "l13",
+          "x": 43.5,
+          "y": 266,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t14",
+          "text": "Evidence",
+          "x": 36.3,
+          "y": 270.40000000000003,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#22325A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t14",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t14",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t15",
+          "text": "144 of 152 in the wider check on USDA data",
+          "x": 112.3,
+          "y": 268.8,
+          "width": 428.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#14213D",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t15",
+          "start": 0,
+          "end": 42,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t15",
+          "start": 0,
+          "end": 42,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t16",
+          "text": "The checks guided the fixes, and nobody has used the app yet",
+          "x": 112.3,
+          "y": 287.3,
+          "width": 428.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t16",
           "start": 0,
           "end": 60,
           "line_spacing": 135
         },
         {
+          "op": "add-line",
+          "slide": "close",
+          "id": "l17",
+          "x": 43.5,
+          "y": 318,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t18",
+          "text": "Next",
+          "x": 36.3,
+          "y": 322.40000000000003,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#22325A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t18",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t18",
+          "start": 0,
+          "end": 4,
+          "bold": true
+        },
+        {
           "op": "add-textbox",
           "slide": "close",
           "id": "t19",
-          "text": "Manh Tuan (Mike) Nguyen",
-          "x": 36.3,
-          "y": 298.8,
-          "width": 434.4,
+          "text": "Use meal ratings in the ranking",
+          "x": 112.3,
+          "y": 320.8,
+          "width": 428.4,
           "height": 30.6,
           "font_size": 12,
           "font_family": "Google Sans",
@@ -30776,24 +31024,24 @@
           "op": "style-paragraph",
           "element": "t19",
           "start": 0,
-          "end": 23,
+          "end": 31,
           "line_spacing": 135
         },
         {
           "op": "style-text",
           "element": "t19",
           "start": 0,
-          "end": 23,
+          "end": 31,
           "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t20",
-          "text": "TD School, University of Technology Sydney",
-          "x": 36.3,
-          "y": 316.8,
-          "width": 434.4,
+          "text": "Then live store prices, and a dietitian to review the rules",
+          "x": 112.3,
+          "y": 339.3,
+          "width": 428.4,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -30804,195 +31052,166 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 42,
+          "end": 59,
           "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "close",
+          "id": "l21",
+          "x": 43.5,
+          "y": 370,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D5DBE8",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-shape",
+          "slide": "close",
+          "id": "r22",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 384,
+          "width": 239.0,
+          "height": 30,
+          "background_color": "#F4F6FB"
         },
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t21",
-          "text": "Demo tuannm3812-ai-meal-planner.streamlit.app",
-          "x": 36.3,
-          "y": 336.8,
-          "width": 344.4,
+          "id": "t23",
+          "text": "Results, page 11",
+          "x": 48.3,
+          "y": 385.0,
+          "width": 229.4,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false
+          "color": "#22325A",
+          "bold": true,
+          "href": "#slide-11"
         },
         {
           "op": "style-paragraph",
-          "element": "t21",
+          "element": "t23",
           "start": 0,
-          "end": 45,
+          "end": 16,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t21",
+          "element": "t23",
           "start": 0,
-          "end": 4,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t22",
-          "text": "Code github.com/tuannm3812/ai-meal-planner",
-          "x": 36.3,
-          "y": 352.8,
-          "width": 344.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t22",
-          "start": 0,
-          "end": 42,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t22",
-          "start": 0,
-          "end": 4,
+          "end": 16,
           "bold": true
         },
         {
           "op": "add-shape",
           "slide": "close",
-          "id": "r23",
+          "id": "r24",
           "shape_type": "RECTANGLE",
-          "x": 383.5,
-          "y": 300,
-          "width": 96,
-          "height": 96,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-image",
-          "id": "im24",
-          "path": "assets/figures/qr.png",
-          "alt": "QR code to the live demo",
-          "x": 387.5,
-          "y": 304,
-          "width": 88,
-          "height": 88
+          "x": 294.5,
+          "y": 384,
+          "width": 239.0,
+          "height": 30,
+          "background_color": "#F4F6FB"
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t25",
-          "text": "Scan for the live demo",
-          "x": 376.3,
-          "y": 394.8,
-          "width": 110.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "text": "Try the live demo",
+          "x": 299.3,
+          "y": 385.0,
+          "width": 229.4,
+          "height": 27.9,
+          "font_size": 10,
           "font_family": "Google Sans",
-          "color": "#55607A",
-          "bold": false,
-          "alignment": "center"
+          "color": "#22325A",
+          "bold": true,
+          "href": "https://tuannm3812-ai-meal-planner.streamlit.app"
         },
         {
           "op": "style-paragraph",
           "element": "t25",
           "start": 0,
-          "end": 22,
+          "end": 17,
           "line_spacing": 135
         },
         {
-          "op": "add-image",
-          "id": "im26",
-          "path": "assets/figures/cover-motif.svg",
-          "alt": "A row of plates and grains in palette A",
-          "x": 43.5,
-          "y": 440,
-          "width": 430,
-          "height": 41
-        },
-        {
-          "op": "add-image",
-          "id": "im27",
-          "path": "assets/photos/close-two-bowls.jpg",
-          "alt": "Photo of two different poke bowls side by side on a wooden table.",
-          "x": 505,
-          "y": 0,
-          "width": 455,
-          "height": 540
-        },
-        {
-          "op": "add-shape",
-          "slide": "close",
-          "id": "r28",
-          "shape_type": "RECTANGLE",
-          "x": 599.0,
-          "y": 436,
-          "width": 320,
-          "height": 40,
-          "background_color": "#FFFFFF"
-        },
-        {
-          "op": "add-shape",
-          "slide": "close",
-          "id": "r29",
-          "shape_type": "RECTANGLE",
-          "x": 599.0,
-          "y": 436,
-          "width": 3,
-          "height": 40,
-          "background_color": "#22A884"
+          "op": "style-text",
+          "element": "t25",
+          "start": 0,
+          "end": 17,
+          "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t30",
-          "text": "Two people, two cravings, two different plates.",
-          "x": 603.8,
-          "y": 434.8,
-          "width": 310.4,
-          "height": 27.9,
-          "font_size": 10,
+          "id": "t26",
+          "text": "Manh Tuan (Mike) Nguyen",
+          "x": 36.3,
+          "y": 424.8,
+          "width": 504.4,
+          "height": 30.6,
+          "font_size": 12,
           "font_family": "Google Sans",
           "color": "#14213D",
           "bold": true
         },
         {
           "op": "style-paragraph",
-          "element": "t30",
+          "element": "t26",
           "start": 0,
-          "end": 47,
+          "end": 23,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t30",
+          "element": "t26",
           "start": 0,
-          "end": 47,
+          "end": 23,
           "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t31",
-          "text": "A study project, not medical advice.",
-          "x": 603.8,
-          "y": 450.8,
-          "width": 310.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "id": "t27",
+          "text": "TD School, University of Technology Sydney",
+          "x": 36.3,
+          "y": 444.0,
+          "width": 504.4,
+          "height": 27.9,
+          "font_size": 10,
           "font_family": "Google Sans",
           "color": "#55607A",
           "bold": false
         },
         {
           "op": "style-paragraph",
-          "element": "t31",
+          "element": "t27",
+          "start": 0,
+          "end": 42,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t28",
+          "text": "A study project, not medical advice.",
+          "x": 36.3,
+          "y": 460.5,
+          "width": 504.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#55607A",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t28",
           "start": 0,
           "end": 36,
           "line_spacing": 135

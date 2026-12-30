@@ -740,24 +740,33 @@ Exact face text:
 - Test with people
 - Run on two instances
 
-## 16. Thank you
+## 16. One meal, sized to your body
+and goal
 
-Layout: mp_close
+Layout: closing_summary
 
 Reader question: Where do I try it?
 
-Message: Thank the audience and point to the demo and code.
+Message: Close the main deck with the result, its limit and the next step.
 
 Exact face text:
 
 - Thank you
-- Try the live demo, read the code, and send me your feedback.
+- Questions welcome
+- One meal, sized to your body / and goal
+- Result
+- 72 of 72 plans met the calorie and macro targets
+- Our own offline benchmark; 10 of 72 at the first run
+- Evidence
+- 144 of 152 in the wider check on USDA data
+- The checks guided the fixes, and nobody has used the app yet
+- Next
+- Use meal ratings in the ranking
+- Then live store prices, and a dietitian to review the rules
+- Results, page 11
+- Try the live demo
 - Manh Tuan (Mike) Nguyen
 - TD School, University of Technology Sydney
-- Demo tuannm3812-ai-meal-planner.streamlit.app
-- Code github.com/tuannm3812/ai-meal-planner
-- Scan for the live demo
-- Two people, two cravings, two different plates.
 - A study project, not medical advice.
 
 ## 17. A1. First visit: your details, asked once
