@@ -301,3 +301,61 @@ def test_a_rounding_miss_is_retried_with_the_wider_margin(monkeypatch: pytest.Mo
     assert margins == [SHARE_MARGIN, RETRY_SHARE_MARGIN]
     assert result.macro_balance.outcome == "rebalanced"
     assert result.macro_balance.macros_in_range_after is True
+
+
+def test_tuna_pasta_salad_holds_between_360_and_390_kcal() -> None:
+    """The workout check's one miss (2026-11-22): at 362 to 386 kcal the solver's
+    answer rounded to 5 g took the oil from 10 g to 5 g or kept the pasta short, and
+    both margins reverted. Searching the neighbouring 5 g steps finds portions that
+    meet the targets."""
+    with tempfile.TemporaryDirectory() as data_dir:
+        service, _ = build_service(Path(data_dir))
+        profile = service.profile_repo.fetch_user_profile("user_123")
+        for target in range(356, 397, 2):
+            plan = service.meal_agent.generate_meal_payload(
+                craving="creamy pasta",
+                user_id="user_123",
+                daily_calorie_target=round(target / 0.28),
+                profile=profile,
+            )
+            assert plan.meal_definition.structured_meal_name == "Tuna Pasta Salad"
+            nutrition = service.nutrition_agent.calculate_meal_macros(
+                plan.meal_definition.ingredients
+            )
+            _, shipped, record = service._balance(plan, nutrition)
+            assert record.outcome in {"in_range", "rebalanced"}, target
+            shares = macro_percentages(
+                shipped.total_protein, shipped.total_carbs, shipped.total_fat
+            )
+            assert all(in_amdr(shares).values()), (target, shares)
+            meal_target = record.target_meal_calories
+            assert abs(shipped.total_calories - meal_target) / meal_target <= 0.10, target
+
+
+def test_whole_steps_meet_the_targets_where_nearest_rounding_misses() -> None:
+    """Tuna Pasta Salad at 356 kcal (offline values): the exact solution needs 7 g of
+    oil, and 5 g or 10 g both miss; in whole steps the solver trims the tuna instead."""
+    grams = [80, 55, 40, 40, 10]
+    meal = [
+        IngredientEnergy(92.8, 20.4, 0, 0.6),  # tuna
+        IngredientEnergy(191.4, 7.7, 38.5, 1.4),  # wholemeal pasta
+        IngredientEnergy(6.0, 0.3, 1.4, 0.0),  # cucumber
+        IngredientEnergy(7.2, 0.4, 1.6, 0.1),  # tomato
+        IngredientEnergy(88.4, 0.0, 0.0, 10.0),  # olive oil
+    ]
+    target = 356.0
+
+    portions = macro_balance.balance_steps(grams, meal, target)
+
+    assert portions is not None
+    assert all(p % 5 == 0 and p >= 5 for p in portions)
+    ratios = [p / g for p, g in zip(portions, grams, strict=True)]
+    assert all(MIN_FACTOR <= r <= MAX_FACTOR for r in ratios)
+    assert all(in_amdr(_shares(meal, ratios)).values())
+    calories = sum(item.calories * r for item, r in zip(meal, ratios, strict=True))
+    assert abs(calories - target) / target <= CALORIE_BAND
+
+
+def test_whole_steps_give_up_when_nothing_fits() -> None:
+    assert macro_balance.balance_steps([100], [CHICKEN], 330.0) is None
+    assert macro_balance.balance_steps([], [], 330.0) is None

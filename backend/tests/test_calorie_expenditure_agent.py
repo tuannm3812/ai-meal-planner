@@ -181,7 +181,7 @@ def test_missing_workout_details_are_named_as_defaults() -> None:
     """Leaving the workout out keeps the old assumption, and the response says so."""
     unknown = _model_agent().predict(_person())
     explicit = _model_agent().predict(
-        _person(duration_minutes=30, heart_rate_bpm=100, body_temp_c=37)
+        _person(duration_minutes=30, heart_rate_bpm=100, body_temp_c=40.9)
     )
 
     assert unknown.exercise.defaulted == ["duration_minutes", "heart_rate_bpm", "body_temp_c"]
@@ -221,3 +221,33 @@ def test_a_heart_rate_past_the_training_range_is_flagged() -> None:
     assert any("128 bpm" in warning for warning in hard.warnings)
     assert not any("128 bpm" in warning for warning in steady.warnings)
     assert not any("128 bpm" in warning for warning in rest.warnings)
+
+
+def test_the_default_body_temperature_follows_the_workout_length() -> None:
+    """DEC-47: the training data's median for that many minutes, never the old 37 °C,
+    which sat below the training range (37.1 to 41.5 °C)."""
+    from backend.app.agents.calorie_expenditure_agent import (
+        MEDIAN_BODY_TEMP_C_BY_MINUTE,
+        default_body_temp_c,
+    )
+
+    assert len(MEDIAN_BODY_TEMP_C_BY_MINUTE) == 30
+    assert list(MEDIAN_BODY_TEMP_C_BY_MINUTE) == sorted(MEDIAN_BODY_TEMP_C_BY_MINUTE)
+    assert all(37.1 <= t <= 41.5 for t in MEDIAN_BODY_TEMP_C_BY_MINUTE)
+    assert default_body_temp_c(1) == 37.7
+    assert default_body_temp_c(20) == 40.5
+    assert default_body_temp_c(30) == default_body_temp_c(90) == 40.9
+    assert default_body_temp_c(0) == 37.7
+
+    walk = _model_agent().predict(_person(duration_minutes=20, heart_rate_bpm=95))
+    assert walk.exercise.body_temp_c == 40.5
+    assert walk.exercise.defaulted == ["body_temp_c"]
+    unknown = _model_agent().predict(_person())
+    assert unknown.exercise.body_temp_c == 40.9
+
+
+def test_a_stated_body_temperature_is_kept() -> None:
+    response = _model_agent().predict(_person(duration_minutes=20, body_temp_c=39.0))
+
+    assert response.exercise.body_temp_c == 39.0
+    assert "body_temp_c" not in response.exercise.defaulted

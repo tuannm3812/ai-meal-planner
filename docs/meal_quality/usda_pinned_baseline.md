@@ -17,10 +17,10 @@
 - **Meeting the targets** (calories within 10%, all macros in AMDR): 72 of 72.
 - Within the 10% calorie target: 72 of 72 scaled plans.
 - Within the service's 15% retry tolerance: 72 of 72 scaled plans.
-- Calorie deviation: median 0.4%, 90th percentile 4.4%, max 9.9%.
+- Calorie deviation: median 0.5%, 90th percentile 5.3%, max 9.9%.
 - Rescaled by reconciliation: 0. First-pass scaling clamped: 27.
-- Meal target as a share of the daily budget: 18.8% to 29.2%.
-- Daily budget across profiles: 1200.0 to 4521.1 kcal.
+- Meal target as a share of the daily budget: 18.6% to 29.2%.
+- Daily budget across profiles: 1200.0 to 4566.9 kcal.
 - Macro share inside AMDR: protein 72, carbs 72, fat 72; all three 72 of 72.
 - Plans with at least one estimated ingredient: 0 of 72.
 - Plans with at least one USDA-verified ingredient: 68 of 72.
@@ -42,30 +42,30 @@
 | sushi / older sedentary woman, losing | matched | Tuna Sushi Bowl | 350 | 367.3 | 4.9% | 0.73 | 27/46/27 | 0.594 |
 | pizza / older sedentary woman, losing | fallback | High-Protein Turkey Burger Bowl | 350 | 350.5 | 0.1% | 0.82 | 27/47/27 |  |
 | chocolate dessert / older sedentary woman, losing | fallback | High-Protein Turkey Burger Bowl | 350 | 350.5 | 0.1% | 0.82 | 27/47/27 |  |
-| chicken fried rice / average man, maintaining | matched | Chicken Fried Rice | 809 | 811.2 | 0.3% | 1.11 | 30/48/22 | 0.999 |
-| high-protein burger / average man, maintaining | matched | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 | 0.656 |
-| creamy pasta / average man, maintaining | matched | Tuna Pasta Salad | 809 | 809.4 | 0.0% | 1.4 | 26/46/28 | 0.612 |
-| salmon dinner / average man, maintaining | matched | Salmon Noodle Bowl | 809 | 776.7 | 4.0% | 1.26 | 22/46/32 | 0.566 |
-| steak and rice / average man, maintaining | matched | Lean Steak Rice Plate | 809 | 810.6 | 0.2% | 1.37 | 24/46/30 | 0.864 |
-| spicy curry / average man, maintaining | matched | Chickpea Curry Bowl | 809 | 819.9 | 1.3% | 1.46 | 15/59/26 | 0.435 |
-| breakfast oats / average man, maintaining | matched | Banana Oat Protein Bowl | 809 | 771.1 | 4.7% | 1.6 | 16/63/22 | 0.594 |
-| taco bowl / average man, maintaining | matched | Shrimp Taco Bowl | 809 | 807.5 | 0.2% | 1.6 | 26/46/28 | 0.664 |
-| light soup / average man, maintaining | matched | Chicken Vegetable Soup Bowl | 809 | 808.1 | 0.1% | 1.46 | 29/46/25 | 0.742 |
-| sushi / average man, maintaining | matched | Tuna Sushi Bowl | 809 | 798.4 | 1.3% | 1.6 | 28/46/26 | 0.594 |
-| pizza / average man, maintaining | fallback | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 |  |
-| chocolate dessert / average man, maintaining | fallback | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 |  |
-| chicken fried rice / active woman, maintaining | matched | Chicken Fried Rice | 691 | 694.2 | 0.5% | 0.95 | 30/46/24 | 0.999 |
-| high-protein burger / active woman, maintaining | matched | High-Protein Turkey Burger Bowl | 691 | 687.6 | 0.5% | 1.6 | 27/46/27 | 0.656 |
-| creamy pasta / active woman, maintaining | matched | Tuna Pasta Salad | 691 | 662.5 | 4.1% | 1.19 | 27/47/26 | 0.612 |
-| salmon dinner / active woman, maintaining | matched | Salmon Noodle Bowl | 691 | 665.1 | 3.7% | 1.07 | 22/46/33 | 0.566 |
-| steak and rice / active woman, maintaining | matched | Lean Steak Rice Plate | 691 | 686.6 | 0.6% | 1.17 | 26/46/28 | 0.864 |
-| spicy curry / active woman, maintaining | matched | Chickpea Curry Bowl | 691 | 670.9 | 2.9% | 1.25 | 16/61/24 | 0.435 |
-| breakfast oats / active woman, maintaining | matched | Banana Oat Protein Bowl | 691 | 693.4 | 0.3% | 1.6 | 15/62/23 | 0.594 |
-| taco bowl / active woman, maintaining | matched | Shrimp Taco Bowl | 691 | 689.9 | 0.2% | 1.6 | 23/46/31 | 0.664 |
-| light soup / active woman, maintaining | matched | Chicken Vegetable Soup Bowl | 691 | 689.0 | 0.3% | 1.24 | 32/46/22 | 0.742 |
-| sushi / active woman, maintaining | matched | Tuna Sushi Bowl | 691 | 716.1 | 3.6% | 1.43 | 28/46/26 | 0.594 |
-| pizza / active woman, maintaining | fallback | High-Protein Turkey Burger Bowl | 691 | 687.6 | 0.5% | 1.6 | 27/46/27 |  |
-| chocolate dessert / active woman, maintaining | fallback | High-Protein Turkey Burger Bowl | 691 | 687.6 | 0.5% | 1.6 | 27/46/27 |  |
+| chicken fried rice / average man, maintaining | matched | Chicken Fried Rice | 820 | 817.7 | 0.3% | 1.13 | 30/48/22 | 0.999 |
+| high-protein burger / average man, maintaining | matched | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 | 0.656 |
+| creamy pasta / average man, maintaining | matched | Tuna Pasta Salad | 820 | 809.4 | 1.3% | 1.42 | 26/46/28 | 0.612 |
+| salmon dinner / average man, maintaining | matched | Salmon Noodle Bowl | 820 | 776.7 | 5.3% | 1.28 | 22/46/32 | 0.566 |
+| steak and rice / average man, maintaining | matched | Lean Steak Rice Plate | 820 | 818.3 | 0.2% | 1.39 | 24/46/30 | 0.864 |
+| spicy curry / average man, maintaining | matched | Chickpea Curry Bowl | 820 | 821.2 | 0.1% | 1.48 | 15/59/26 | 0.435 |
+| breakfast oats / average man, maintaining | matched | Banana Oat Protein Bowl | 820 | 771.1 | 6.0% | 1.6 | 16/63/22 | 0.594 |
+| taco bowl / average man, maintaining | matched | Shrimp Taco Bowl | 820 | 819.8 | 0.0% | 1.6 | 26/47/27 | 0.664 |
+| light soup / average man, maintaining | matched | Chicken Vegetable Soup Bowl | 820 | 820.1 | 0.0% | 1.48 | 29/46/25 | 0.742 |
+| sushi / average man, maintaining | matched | Tuna Sushi Bowl | 820 | 798.4 | 2.6% | 1.6 | 28/46/26 | 0.594 |
+| pizza / average man, maintaining | fallback | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 |  |
+| chocolate dessert / average man, maintaining | fallback | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 |  |
+| chicken fried rice / active woman, maintaining | matched | Chicken Fried Rice | 703 | 706.0 | 0.4% | 0.97 | 30/46/24 | 0.999 |
+| high-protein burger / active woman, maintaining | matched | High-Protein Turkey Burger Bowl | 703 | 708.7 | 0.8% | 1.6 | 27/46/27 | 0.656 |
+| creamy pasta / active woman, maintaining | matched | Tuna Pasta Salad | 703 | 682.9 | 2.9% | 1.22 | 26/48/26 | 0.612 |
+| salmon dinner / active woman, maintaining | matched | Salmon Noodle Bowl | 703 | 665.1 | 5.4% | 1.09 | 22/46/33 | 0.566 |
+| steak and rice / active woman, maintaining | matched | Lean Steak Rice Plate | 703 | 699.7 | 0.5% | 1.19 | 26/46/28 | 0.864 |
+| spicy curry / active woman, maintaining | matched | Chickpea Curry Bowl | 703 | 723.3 | 2.9% | 1.27 | 15/57/28 | 0.435 |
+| breakfast oats / active woman, maintaining | matched | Banana Oat Protein Bowl | 703 | 771.1 | 9.7% | 1.6 | 16/63/22 | 0.594 |
+| taco bowl / active woman, maintaining | matched | Shrimp Taco Bowl | 703 | 703.2 | 0.0% | 1.6 | 24/46/30 | 0.664 |
+| light soup / active woman, maintaining | matched | Chicken Vegetable Soup Bowl | 703 | 703.3 | 0.0% | 1.26 | 27/46/27 | 0.742 |
+| sushi / active woman, maintaining | matched | Tuna Sushi Bowl | 703 | 727.1 | 3.4% | 1.46 | 28/47/25 | 0.594 |
+| pizza / active woman, maintaining | fallback | High-Protein Turkey Burger Bowl | 703 | 708.7 | 0.8% | 1.6 | 27/46/27 |  |
+| chocolate dessert / active woman, maintaining | fallback | High-Protein Turkey Burger Bowl | 703 | 708.7 | 0.8% | 1.6 | 27/46/27 |  |
 | chicken fried rice / large athlete, gaining | matched | Chicken Fried Rice | 850 | 849.0 | 0.1% | 1.17 | 30/48/22 | 0.999 |
 | high-protein burger / large athlete, gaining | matched | High-Protein Turkey Burger Bowl | 850 | 827.5 | 2.6% | 1.6 | 27/46/27 | 0.656 |
 | creamy pasta / large athlete, gaining | matched | Tuna Pasta Salad | 850 | 834.3 | 1.8% | 1.47 | 26/47/27 | 0.612 |
@@ -78,30 +78,30 @@
 | sushi / large athlete, gaining | matched | Tuna Sushi Bowl | 850 | 798.4 | 6.1% | 1.6 | 28/46/26 | 0.594 |
 | pizza / large athlete, gaining | fallback | High-Protein Turkey Burger Bowl | 850 | 827.5 | 2.6% | 1.6 | 27/46/27 |  |
 | chocolate dessert / large athlete, gaining | fallback | High-Protein Turkey Burger Bowl | 850 | 827.5 | 2.6% | 1.6 | 27/46/27 |  |
-| chicken fried rice / average man, maintaining [vegan] | matched | Tofu Fried Rice | 809 | 810.3 | 0.2% | 1.28 | 23/46/31 | 0.637 |
-| high-protein burger / average man, maintaining [vegan] | fallback | High-Protein Asian Tofu Noodle Bowl | 809 | 809.5 | 0.1% | 1.27 | 25/52/23 |  |
-| creamy pasta / average man, maintaining [vegan] | matched | Lentil Bolognese Pasta | 809 | 840.5 | 3.9% | 1.14 | 18/62/21 | 0.37 |
-| salmon dinner / average man, maintaining [vegan] | fallback | High-Protein Asian Tofu Noodle Bowl | 809 | 809.5 | 0.1% | 1.27 | 25/52/23 |  |
-| steak and rice / average man, maintaining [vegan] | matched | Tempeh Quinoa Power Bowl | 809 | 804.2 | 0.6% | 1.41 | 21/46/33 | 0.52 |
-| spicy curry / average man, maintaining [vegan] | matched | Chickpea Curry Bowl | 809 | 819.9 | 1.3% | 1.46 | 15/59/26 | 0.484 |
-| chicken fried rice / average man, maintaining [hypertension] | matched | Chicken Fried Rice | 809 | 805.8 | 0.4% | 1.11 | 30/48/22 | 0.999 |
-| high-protein burger / average man, maintaining [hypertension] | matched | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 | 0.656 |
-| creamy pasta / average man, maintaining [hypertension] | matched | Tuna Pasta Salad | 809 | 809.4 | 0.0% | 1.4 | 26/46/28 | 0.612 |
-| salmon dinner / average man, maintaining [hypertension] | matched | Salmon Noodle Bowl | 809 | 776.7 | 4.0% | 1.26 | 22/46/32 | 0.566 |
-| steak and rice / average man, maintaining [hypertension] | matched | Lean Steak Rice Plate | 809 | 810.6 | 0.2% | 1.37 | 24/46/30 | 0.864 |
-| spicy curry / average man, maintaining [hypertension] | matched | Chickpea Curry Bowl | 809 | 819.9 | 1.3% | 1.46 | 15/59/26 | 0.435 |
-| chicken fried rice / average man, maintaining [kidney disease] | matched | Low-Sodium Chicken Rice Bowl | 809 | 808.7 | 0.0% | 1.44 | 30/46/24 | 0.511 |
-| high-protein burger / average man, maintaining [kidney disease] | matched | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 | 0.656 |
-| creamy pasta / average man, maintaining [kidney disease] | matched | Tuna Pasta Salad | 809 | 809.4 | 0.0% | 1.4 | 26/46/28 | 0.612 |
-| salmon dinner / average man, maintaining [kidney disease] | matched | Salmon Noodle Bowl | 809 | 776.7 | 4.0% | 1.26 | 22/46/32 | 0.566 |
-| steak and rice / average man, maintaining [kidney disease] | matched | Lean Steak Rice Plate | 809 | 810.6 | 0.2% | 1.37 | 24/46/30 | 0.864 |
-| spicy curry / average man, maintaining [kidney disease] | fallback | High-Protein Turkey Burger Bowl | 809 | 806.5 | 0.3% | 1.6 | 27/46/27 |  |
-| chicken fried rice / average man, maintaining [celiac] | matched | Chicken Fried Rice | 809 | 805.8 | 0.4% | 1.11 | 30/48/22 | 0.999 |
-| high-protein burger / average man, maintaining [celiac] | matched | High-Protein Turkey Burger Bowl | 809 | 804.2 | 0.6% | 1.6 | 23/46/31 | 0.656 |
-| creamy pasta / average man, maintaining [celiac] | matched | Tuna Pasta Salad | 809 | 773.4 | 4.4% | 1.39 | 21/52/28 | 0.612 |
-| salmon dinner / average man, maintaining [celiac] | matched | Salmon Noodle Bowl | 809 | 776.7 | 4.0% | 1.26 | 22/46/32 | 0.566 |
-| steak and rice / average man, maintaining [celiac] | matched | Lean Steak Rice Plate | 809 | 810.6 | 0.2% | 1.37 | 24/46/30 | 0.864 |
-| spicy curry / average man, maintaining [celiac] | matched | Chickpea Curry Bowl | 809 | 819.9 | 1.3% | 1.46 | 15/59/26 | 0.435 |
+| chicken fried rice / average man, maintaining [vegan] | matched | Tofu Fried Rice | 820 | 824.0 | 0.5% | 1.3 | 23/46/31 | 0.637 |
+| high-protein burger / average man, maintaining [vegan] | fallback | High-Protein Asian Tofu Noodle Bowl | 820 | 811.1 | 1.1% | 1.28 | 25/52/23 |  |
+| creamy pasta / average man, maintaining [vegan] | matched | Lentil Bolognese Pasta | 820 | 840.5 | 2.5% | 1.16 | 18/62/21 | 0.37 |
+| salmon dinner / average man, maintaining [vegan] | fallback | High-Protein Asian Tofu Noodle Bowl | 820 | 811.1 | 1.1% | 1.28 | 25/52/23 |  |
+| steak and rice / average man, maintaining [vegan] | matched | Tempeh Quinoa Power Bowl | 820 | 819.8 | 0.0% | 1.43 | 21/46/33 | 0.52 |
+| spicy curry / average man, maintaining [vegan] | matched | Chickpea Curry Bowl | 820 | 821.2 | 0.1% | 1.48 | 15/59/26 | 0.484 |
+| chicken fried rice / average man, maintaining [hypertension] | matched | Chicken Fried Rice | 820 | 818.8 | 0.1% | 1.13 | 29/49/22 | 0.999 |
+| high-protein burger / average man, maintaining [hypertension] | matched | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 | 0.656 |
+| creamy pasta / average man, maintaining [hypertension] | matched | Tuna Pasta Salad | 820 | 809.4 | 1.3% | 1.42 | 26/46/28 | 0.612 |
+| salmon dinner / average man, maintaining [hypertension] | matched | Salmon Noodle Bowl | 820 | 776.7 | 5.3% | 1.28 | 22/46/32 | 0.566 |
+| steak and rice / average man, maintaining [hypertension] | matched | Lean Steak Rice Plate | 820 | 818.3 | 0.2% | 1.39 | 24/46/30 | 0.864 |
+| spicy curry / average man, maintaining [hypertension] | matched | Chickpea Curry Bowl | 820 | 821.2 | 0.1% | 1.48 | 15/59/26 | 0.435 |
+| chicken fried rice / average man, maintaining [kidney disease] | matched | Low-Sodium Chicken Rice Bowl | 820 | 819.9 | 0.0% | 1.46 | 30/46/25 | 0.511 |
+| high-protein burger / average man, maintaining [kidney disease] | matched | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 | 0.656 |
+| creamy pasta / average man, maintaining [kidney disease] | matched | Tuna Pasta Salad | 820 | 809.4 | 1.3% | 1.42 | 26/46/28 | 0.612 |
+| salmon dinner / average man, maintaining [kidney disease] | matched | Salmon Noodle Bowl | 820 | 776.7 | 5.3% | 1.28 | 22/46/32 | 0.566 |
+| steak and rice / average man, maintaining [kidney disease] | matched | Lean Steak Rice Plate | 820 | 818.3 | 0.2% | 1.39 | 24/46/30 | 0.864 |
+| spicy curry / average man, maintaining [kidney disease] | fallback | High-Protein Turkey Burger Bowl | 820 | 819.9 | 0.0% | 1.6 | 27/46/27 |  |
+| chicken fried rice / average man, maintaining [celiac] | matched | Chicken Fried Rice | 820 | 818.8 | 0.1% | 1.13 | 29/49/22 | 0.999 |
+| high-protein burger / average man, maintaining [celiac] | matched | High-Protein Turkey Burger Bowl | 820 | 824.9 | 0.6% | 1.6 | 23/46/31 | 0.656 |
+| creamy pasta / average man, maintaining [celiac] | matched | Tuna Pasta Salad | 820 | 777.9 | 5.1% | 1.41 | 21/51/28 | 0.612 |
+| salmon dinner / average man, maintaining [celiac] | matched | Salmon Noodle Bowl | 820 | 776.7 | 5.3% | 1.28 | 22/46/32 | 0.566 |
+| steak and rice / average man, maintaining [celiac] | matched | Lean Steak Rice Plate | 820 | 818.3 | 0.2% | 1.39 | 24/46/30 | 0.864 |
+| spicy curry / average man, maintaining [celiac] | matched | Chickpea Curry Bowl | 820 | 821.2 | 0.1% | 1.48 | 15/59/26 | 0.435 |
 
 ## Guardrails
 

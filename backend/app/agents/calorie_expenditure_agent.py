@@ -27,8 +27,21 @@ class CalorieExpenditureRequest(BaseModel):
     health_conditions: list[str] = Field(default_factory=list)
 
 
-EXERCISE_DEFAULTS = {"duration_minutes": 30.0, "heart_rate_bpm": 100.0, "body_temp_c": 37.0}
-"""What the model assumes for a workout detail the request leaves out."""
+EXERCISE_DEFAULTS = {"duration_minutes": 30.0, "heart_rate_bpm": 100.0, "body_temp_c": None}
+"""What the model assumes for a workout detail the request leaves out. Body
+temperature has no fixed default: it follows the workout's length
+(``default_body_temp_c``, DEC-47)."""
+
+MEDIAN_BODY_TEMP_C_BY_MINUTE = (
+    37.7, 38.2, 38.6, 38.9, 39.1, 39.3, 39.5, 39.6, 39.7, 39.8,
+    39.9, 40.0, 40.1, 40.2, 40.2, 40.3, 40.3, 40.4, 40.5, 40.5,
+    40.6, 40.6, 40.7, 40.7, 40.7, 40.8, 40.8, 40.8, 40.9, 40.9,
+)  # fmt: skip
+"""Median ``Body_Temp`` for each whole minute of ``Duration``, 1 to 30, in the
+model's training data (Kaggle playground-series-s5e5 ``train.csv``, 750,000
+rows, measured 2026-12-19). Temperature tracks duration closely (r = 0.90), and
+the training range is 37.1 to 41.5 °C, so the old fixed 37 °C default sat
+below every training row for a workout of more than a few minutes."""
 
 MODEL_MAX_DURATION_MINUTES = 30.0
 """The longest workout in the model's training data (Kaggle S5E5, 1-30 minutes).
@@ -44,6 +57,21 @@ same calories for any rate above it, so a harder workout is undercounted."""
 SEDENTARY_MULTIPLIER = 1.2
 """The activity multiplier that holds no exercise. The other activity levels are
 exercise days in a usual week, so a stated workout replaces them (DEC-40)."""
+
+
+def default_body_temp_c(duration_minutes: float) -> float:
+    """The training data's median body temperature for a workout of this length.
+
+    Args:
+        duration_minutes: The workout's length; 0 is a rest day.
+
+    Returns:
+        The median for the nearest whole minute, held at 1 and 30 minutes, the
+        ends of the training range. A rest day gets the 1-minute value; it is
+        reported only, as a rest day never calls the model.
+    """
+    minute = min(max(round(duration_minutes), 1), len(MEDIAN_BODY_TEMP_C_BY_MINUTE))
+    return MEDIAN_BODY_TEMP_C_BY_MINUTE[minute - 1]
 
 
 class ExerciseEstimate(BaseModel):
@@ -125,7 +153,7 @@ class CalorieExpenditureAgent:
                             "Weight": 75.0,
                             "Duration": 30.0,
                             "Heart_Rate": 100.0,
-                            "Body_Temp": 37.0,
+                            "Body_Temp": default_body_temp_c(30.0),
                         }
                     ]
                 )
@@ -201,6 +229,8 @@ class CalorieExpenditureAgent:
             for field in EXERCISE_DEFAULTS
         }
         duration = used["duration_minutes"]
+        if used["body_temp_c"] is None:
+            used["body_temp_c"] = default_body_temp_c(duration)
         if duration == 0:
             kcal = 0.0
         else:

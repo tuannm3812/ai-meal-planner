@@ -47,6 +47,8 @@ records *what was decided and why*, briefly enough to read in one sitting.
 | 40 | A stated workout replaces the activity level's exercise | 2026-11-22 |
 | 43 | User accounts: Firebase Auth, Firestore and Firebase Hosting on free tiers | 2026-11-23 |
 | 44 | Market Receipt brand and a desktop side rail replace Kitchen green | 2026-11-23 |
+| 46 | A balance that misses after rounding is solved again in whole 5 g steps | 2026-12-19 |
+| 47 | The default body temperature is the training median for the workout's length | 2026-12-19 |
 
 ## 2026-09-10 — Refactor and standards alignment
 
@@ -859,3 +861,34 @@ look; DEC-38's single tokens file and Icon component stay.
   fills (the primary button, Save meal, coral price tags) now use `accent-fill` #D63C1A
   with white text, 4.65:1. Bright coral #FF5A36 stays for the logo and never carries text.
   This replaces DEC-44's "coral carries ink text".
+
+## 2026-12-19 — Meal quality: rounding and body temperature
+
+### DEC-46 — A balance that misses after rounding is solved again in whole 5 g steps
+
+2026-12-19, from the workout check's one miss (`docs/7_meal_quality.md` §5, §8).
+
+Portions ship in 5 g steps, but the solver answers in exact factors. On a small meal one
+step is a large share: Tuna Pasta Salad between 356 and 386 kcal needs about 7 g of oil,
+and 5 g or 10 g both miss AMDR, at either margin (DEC-28). When both rounded answers miss,
+the same linear programme is solved with each portion a whole number of 5 g steps, within
+the same factor bounds (`balance_steps`, scipy `milp`). Only plans that would otherwise
+revert reach it, so no passing plan changes. The workout check goes from 143 to 144 of 144,
+and the pinned USDA wider check from 144 to 148 of 152.
+
+Ruled out: searching only the step below and above each solved portion. It finds nothing
+for Tuna Pasta Salad, because the fix is to trim the tuna, which the exact solution had
+left alone. Changing the recipe would fix one meal, not the rounding.
+
+### DEC-47 — The default body temperature is the training median for the workout's length
+
+2026-12-19, Mike's request; replaces the fixed 37 °C of DEC-33.
+
+The model's training data (Kaggle playground-series-s5e5 `train.csv`) has body
+temperatures from 37.1 to 41.5 °C, median 40.3, and temperature follows duration closely
+(r = 0.90). 37 °C sat below every training row past a few minutes, where the model's trees
+are erratic. When a request leaves the temperature out, it is now the training median for
+the workout's whole minutes, 1 to 30 (`MEDIAN_BODY_TEMP_C_BY_MINUTE`): 37.7 °C at 1 minute,
+40.5 at 20, 40.9 at 30 and past it. A stated temperature is used as given, and
+`exercise.defaulted` still names it. Ruled out: one fixed in-range value, which is too warm
+for short workouts.

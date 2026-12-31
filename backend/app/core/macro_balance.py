@@ -22,7 +22,9 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 
 import numpy as np
-from scipy.optimize import linprog
+from scipy.optimize import Bounds, LinearConstraint, linprog, milp
+
+from .portions import GRAM_STEP
 
 AMDR_PERCENT = {"protein": (10.0, 35.0), "carbs": (45.0, 65.0), "fat": (20.0, 35.0)}
 """Adult AMDR, as a percentage of energy: macro -> (low, high)."""
@@ -110,6 +112,80 @@ def balance_factors(
     count = len(ingredients)
     if count == 0 or target_calories <= 0:
         return None
+    cost, rows, upper = _programme(ingredients, target_calories, margin)
+    result = linprog(
+        c=cost,
+        A_ub=rows,
+        b_ub=upper,
+        bounds=[(MIN_FACTOR, MAX_FACTOR)] * count + [(0, None)] * (count + 1),
+        method="highs",
+    )
+    if not result.success:
+        return None
+    return [float(factor) for factor in result.x[:count]]
+
+
+def balance_steps(
+    grams: Sequence[int],
+    ingredients: Sequence[IngredientEnergy],
+    target_calories: float,
+    share_margin: float | None = None,
+) -> list[int] | None:
+    """Solve the same programme in whole 5 g steps, so nothing is rounded afterwards.
+
+    ``balance_factors`` answers in exact factors that ship rounded to 5 g. On a
+    small meal one step is a large share: at a 356 to 386 kcal target, Tuna
+    Pasta Salad's solved 7 g of oil ships as 5 g or 10 g, and either misses AMDR
+    (2026-11-22 workout check). Here each portion is a whole number of steps
+    within the same factor bounds, and the solver may move a different
+    ingredient instead, such as less tuna with the 10 g of oil.
+
+    Args:
+        grams: Each ingredient's current portion in grams, all above zero.
+        ingredients: Each ingredient's energy at its current portion.
+        target_calories: The meal's calorie target.
+        share_margin: Points inside each AMDR bound; ``SHARE_MARGIN`` when omitted.
+
+    Returns:
+        Portions in grams, each a multiple of 5 g and at least 5 g, or None when
+        no such portions satisfy every constraint.
+    """
+    margin = SHARE_MARGIN if share_margin is None else share_margin
+    count = len(ingredients)
+    if count == 0 or target_calories <= 0 or len(grams) != count or min(grams) <= 0:
+        return None
+    cost, rows, upper = _programme(ingredients, target_calories, margin)
+    # Substitute factor_i = GRAM_STEP * steps_i / grams_i.
+    per_step = np.array([GRAM_STEP / portion for portion in grams])
+    rows = rows.copy()
+    rows[:, :count] *= per_step
+    low = [max(1, int(np.ceil(MIN_FACTOR * g / GRAM_STEP - 1e-9))) for g in grams]
+    high = [int(np.floor(MAX_FACTOR * g / GRAM_STEP + 1e-9)) for g in grams]
+    if any(lo > hi for lo, hi in zip(low, high, strict=True)):
+        return None
+    result = milp(
+        c=cost,
+        constraints=LinearConstraint(rows, -np.inf, upper),
+        integrality=np.concatenate([np.ones(count), np.zeros(count + 1)]),
+        bounds=Bounds(
+            np.concatenate([low, np.zeros(count + 1)]),
+            np.concatenate([high, np.full(count + 1, np.inf)]),
+        ),
+    )
+    if not result.success:
+        return None
+    return [int(round(steps)) * GRAM_STEP for steps in result.x[:count]]
+
+
+def _programme(
+    ingredients: Sequence[IngredientEnergy], target_calories: float, margin: float
+) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """The balance as ``cost @ x`` minimised subject to ``rows @ x <= upper``.
+
+    Variables: the factors f, slacks d_i >= |f_i - 1|, and u >= the calorie
+    deviation as a fraction of the target. Calories are scaled by the target.
+    """
+    count = len(ingredients)
     calories = np.array([item.calories for item in ingredients]) / target_calories
     macro_kcal = {
         "protein": np.array([item.protein_g for item in ingredients]) * KCAL_PER_GRAM["protein"],
@@ -117,9 +193,6 @@ def balance_factors(
         "fat": np.array([item.fat_g for item in ingredients]) * KCAL_PER_GRAM["fat"],
     }
     energy = sum(macro_kcal.values())
-
-    # Variables: the factors f, slacks d_i >= |f_i - 1|, and u >= the calorie
-    # deviation as a fraction of the target. Calories are scaled by the target.
     rows: list[np.ndarray] = []
     upper: list[float] = []
 
@@ -141,14 +214,5 @@ def balance_factors(
     for index in range(count):
         add(identity[index], 1.0, -identity[index])  # f - d <= 1
         add(-identity[index], -1.0, -identity[index])  # -f - d <= -1
-
-    result = linprog(
-        c=np.concatenate([np.zeros(count), np.ones(count), [CALORIE_WEIGHT]]),
-        A_ub=np.vstack(rows),
-        b_ub=np.array(upper),
-        bounds=[(MIN_FACTOR, MAX_FACTOR)] * count + [(0, None)] * (count + 1),
-        method="highs",
-    )
-    if not result.success:
-        return None
-    return [float(factor) for factor in result.x[:count]]
+    cost = np.concatenate([np.zeros(count), np.ones(count), [CALORIE_WEIGHT]])
+    return cost, np.vstack(rows), np.array(upper)

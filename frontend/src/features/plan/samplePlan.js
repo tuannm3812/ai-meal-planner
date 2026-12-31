@@ -28,7 +28,7 @@ export const SAMPLE_PLAN = {
     "exercise": {
       "duration_minutes": 30.0,
       "heart_rate_bpm": 100.0,
-      "body_temp_c": 37.0,
+      "body_temp_c": 40.9,
       "kcal": 125.0,
       "defaulted": ["duration_minutes", "heart_rate_bpm", "body_temp_c"]
     }
